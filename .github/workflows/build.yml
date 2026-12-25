@@ -1,0 +1,120 @@
+# Tests the game in both languages, builds the APK, releases it when the version number (android/AndroidManifest.xml) is new,
+# and puts the website and the browser version online.
+name: Build
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: "build-${{ github.ref }}", cancel-in-progress: "${{ github.event_name == 'pull_request' }}" }
+
+jobs:
+  test:
+    name: Tests (${{ matrix.langue }}, ${{ matrix.nom }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        langue: [en, fr]
+        nom: [content and sound, full games, touch 1, touch 2, resume and layout]
+        include:
+          - { nom: content and sound, series: "moteurs;divers;sons" }
+          - { nom: full games, series: "parties 0/1" }
+          - { nom: touch 1, series: "doigt 0/2" }
+          - { nom: touch 2, series: "doigt 1/2" }
+          - { nom: resume and layout, series: "reprise 0/1;ecrans 0/1" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - run: npm run construire
+      - name: Start the server and the browser
+        run: |
+          nohup node outils/serveur.mjs 8123 > /dev/null 2>&1 &
+          nohup google-chrome --headless=new --no-sandbox --remote-debugging-port=9333 --no-first-run --hide-scrollbars --mute-audio \
+            --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --disable-renderer-backgrounding \
+            --disable-backgrounding-occluded-windows --user-data-dir="$RUNNER_TEMP/chrome" about:blank > /dev/null 2>&1 &
+          curl -s --retry 30 --retry-delay 1 --retry-connrefused -o /dev/null http://127.0.0.1:9333/json/version
+          curl -s --retry 30 --retry-delay 1 --retry-connrefused -o /dev/null http://127.0.0.1:8123/
+      - name: Test
+        env: { LANGUE: "${{ matrix.langue }}", SERIES: "${{ matrix.series }}", PATIENCE: "60000" }
+        run: |
+          rate=0; IFS=';' read -ra L <<< "$SERIES"
+          for s in "${L[@]}"; do node outils/tester.mjs $s || rate=1; done
+          exit $rate
+
+  build:
+    name: Build the APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs: { version: "${{ steps.version.outputs.version }}", signed: "${{ steps.key.outputs.signed }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 17 }
+      - run: npm ci --no-audit --no-fund
+      - name: Android SDK
+        run: |
+          [ -d "$ANDROID_HOME/build-tools/34.0.0" ] && [ -d "$ANDROID_HOME/platforms/android-34" ] && exit 0
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;34.0.0" "platforms;android-34" > /dev/null
+      - id: version
+        run: echo "version=$(sed -n 's/.*android:versionName="\([^"]*\)".*/\1/p' android/AndroidManifest.xml)" >> "$GITHUB_OUTPUT"
+      # Without the real key (pull requests), build.sh makes a temporary one: that APK is only for testing and is never released.
+      - name: Signing key
+        id: key
+        if: github.event_name != 'pull_request'
+        env: { KEY: "${{ secrets.SIGNING_KEY }}", PASSWORD: "${{ secrets.SIGNING_KEY_PASSWORD }}" }
+        run: |
+          if [ -z "$KEY" ] || [ -z "$PASSWORD" ]; then echo "::warning::No SIGNING_KEY and SIGNING_KEY_PASSWORD secrets: test APK only, nothing will be released."; exit 0; fi
+          mkdir -p android/cle; chmod 700 android/cle
+          printf '%s' "$KEY" | base64 -d > android/cle/buissonniere.jks; printf '%s' "$PASSWORD" > android/cle/mot-de-passe.txt; chmod 600 android/cle/*
+          echo "signed=yes" >> "$GITHUB_OUTPUT"
+      - run: ./build.sh
+      - name: Forget the key
+        if: always()
+        run: rm -rf android/cle
+      # Android refuses an update that is not signed with the same key.
+      - name: Check the signature
+        if: steps.key.outputs.signed == 'yes'
+        run: |
+          "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --print-certs --min-sdk-version 24 Linotte.apk \
+            | grep -q 4af875c747ff7c25c569087ef4f85d03e3e3cbf7b4dce135d143f79149e7269b || { echo "::error::This is not the usual key."; exit 1; }
+      - uses: actions/upload-artifact@v7
+        with: { name: Linotte, path: Linotte.apk, if-no-files-found: error }
+
+  release:
+    name: Release
+    needs: [test, build]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.build.outputs.signed == 'yes'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/download-artifact@v8
+        with: { name: Linotte }
+      - env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", V: "v${{ needs.build.outputs.version }}" }
+        run: |
+          if gh release view "$V" > /dev/null 2>&1; then echo "::notice::$V is already released. Raise versionCode and versionName to release another one."; exit 0; fi
+          sha256sum Linotte.apk | tee Linotte.apk.sha256
+          gh release create "$V" Linotte.apk Linotte.apk.sha256 --target "$GITHUB_SHA" --title "Linotte ${V#v}" --generate-notes \
+            --notes "Download **Linotte.apk** on your phone (Android 7 or later) and open it. It installs over an earlier version and keeps your settings and games. English and French: the game follows your phone."
+
+  website:
+    name: Website
+    needs: [test, release]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write, contents: read }
+    environment: { name: github-pages, url: "${{ steps.pages.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund && npm run construire
+      - run: mkdir -p _site && cp -r site/. _site/ && cp -r web _site/play && cp -r docs/screenshots _site/screenshots && cp android/icone-512.png _site/icon.png
+      - uses: actions/upload-pages-artifact@v5
+      - id: pages
+        uses: actions/deploy-pages@v5

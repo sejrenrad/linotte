@@ -1,0 +1,353 @@
+1|shadow|I follow you everywhere by day, stretch in the evening without a yawn, and vanish in the dark.|I need light to exist.|Sundials rely on me.
+1|echo|I have no mouth, yet I always answer. With me, you will never have the last word.|It is your voice that brings me to life.|Mountains and caves are good places to meet me.
+1|candle|The older I get, the shorter I grow. One birthday puff and I’m gone.|My tears are made of wax.|I often stand on a cake.
+2|hole|The more you take away from me, the bigger I get.|Mice live in me, and doughnuts are proud of me.|Better not to fall in.
+1|egg|I have no door and no window, yet someone will come out of me one day.|I may be white, blue or speckled.|Some like me boiled, with toast soldiers.
+1|cloud|I fly without wings and I weep without eyes.|The wind decides where I go.|Lie on the grass and you may see a sheep in me.
+2|silence|Say my name, and I’m gone.|Libraries are fond of me.|They say I am golden.
+2|tomorrow|I am always coming, but I never arrive: by the time I do, I’m called today.|People give me all the jobs they don’t fancy doing.|I begin at midnight.
+1|snail|I take my house on every journey, and I am never early.|My eyes are on stalks.|When it rains, out I come.
+1|hedgehog|I carry thousands of prickles, and not a single rose.|In winter I sleep under the leaves.|At the first sign of danger, I roll into a ball.
+1|snow|I fall without a sound, tuck in the whole village, and melt in your hand.|I am water in its best white coat.|You can build a man out of me.
+1|mirror|I hang on the wall and show everyone a different face: their own.|Vampires have no use for me.|A wicked queen asked me who was the fairest.
+1|wind|I slam doors without hands, and nobody has ever seen me.|Sailing boats wait for me.|I ruffle the trees and your hair.
+1|river|I have a bed, but I never sleep. I have a mouth, but I never eat.|My bed is full of pebbles.|I always end up at the sea, or nearly always.
+1|sponge|I am full of holes, and still I hold water.|Squeeze me and I cry.|I live beside the kitchen sink.
+1|book|I have leaves but I’m no tree, and a spine that never aches.|People devour me, but only with their eyes.|You should not judge me by my cover.
+2|needle|I have one eye and cannot see, but I can mend your coat.|I am thin and very sharp.|Good luck finding me in a haystack.
+1|feather|First I helped a bird to fly, then I helped a poet to write.|I’m so light that one breath carries me off.|Pillows are sometimes stuffed with me.
+1|nest|A house with no roof, built without hands, and left as soon as the children can fly.|I’m made of grass, moss and twigs.|The cuckoo never builds one.
+2|root|I drink in the dark without a mouth, and I hold the tree upright.|Teeth have me too.|Carrots and parsnips are just me, grown fat.
+1|moon|I change shape almost every night, yet I am always the same.|The tides obey me.|A cow once jumped over me, or so the rhyme says.
+1|sun|I go to bed every evening without ever sleeping, and nobody can stare me out.|Lizards adore me.|I am a star, the nearest one of all.
+1|umbrella|I open when the sky frowns, and close when it smiles.|I have ribs, but no heart.|People are always leaving me on trains.
+1|sock|There were two of us. The washing machine gave only one back.|I have a heel, but I can’t walk by myself.|I spend my days inside a shoe.
+2|key|You will find me on a piano, on a map and on a ring.|Without me, you’re stuck on the doorstep.|I am always at the very bottom of the bag.
+1|clock|I have a face but no eyes, and hands but no fingers.|I say tick, then I say tock.|A mouse once ran up me, and ran down again at one.
+1|mushroom|I have a cap but no head, and I only stand on one leg.|I spring up after rain.|Fairies sit on my cousin, the toadstool.
+1|spider|I spin without getting dizzy, and I’m happiest when guests drop in for dinner.|I have eight legs.|My work looks lovely covered in dew.
+1|bee|I dance to give directions, and I make gold that you can eat.|I work for a queen.|I’m said to be very busy.
+1|butterfly|I crawled, then I slept for a long time, and one morning I flew away.|Swimmers have a stroke named after me.|I used to be a caterpillar.
+1|caterpillar|I eat my house leaf by leaf, and dream of having wings.|I have a lot of legs, and a bright future.|One day I’ll be a butterfly.
+2|owl|I get up when you go to bed, and people say I’m wise because I ask the same question all night.|I can turn my head almost right round.|I went to sea with a pussycat.
+1|stork|I have my feet in the marsh and my nest on the roof. I’m said to deliver babies.|I clap my bill to say hello.|I’m tall and white, with long red legs.
+2|cuckoo|I say my own name all day long, and let others bring up my children.|My call means spring is here.|I pop out of a clock on the hour.
+2|blackbird|Four and twenty of us were baked in a pie, and we still sang.|I have an orange beak and a dark suit.|The Beatles heard me singing in the dead of night.
+1|peacock|I have a hundred eyes behind me, and not one of them can see.|I’m said to be very proud.|My tail opens like a fan.
+1|ostrich|I’m a bird, but don’t ask me to fly. A race, on the other hand…|They wrongly say I bury my head in the sand.|I lay the biggest egg in the world.
+1|oak|I began as an acorn. One day I may be five hundred years old.|My leaves have wavy edges.|Jays plant me without meaning to.
+2|tree|The older I grow, the more rings I have, and yet I have never been married.|I have a trunk, but I’m no elephant.|Your family may have one too.
+1|leaf|I am green, then gold, then on the ground.|The November wind pulls me down.|In spring, I’m back.
+1|rain|I fall often, I sing in the gutters, and I never hurt myself.|Snails are glad to see me.|I’m said to fall in cats and dogs.
+2|rainbow|I have seven colours and not a single paintbrush. No one has ever reached my end.|I need sun and showers at the same time.|There is a pot of gold at my foot, they say.
+2|puddle|The sky looks at itself in me, and children jump on it.|I’m what the shower left behind.|Wellington boots were made for me.
+2|fog|When I am here, I’m all you can see.|I am a cloud that came down for a walk.|Ships sound their horns at me.
+1|star|I’m there all day long, but you only see me at night.|You wish on me when I shoot.|I twinkle, twinkle.
+2|dew|Every morning I cover the grass with pearls, and nobody ever steals them.|I’m gone before noon.|Say my name aloud and it sounds like a debt.
+1|ice cube|I’m made of water, and in water I disappear.|I like tall glasses and dread the summer.|I go clink.
+2|salt|I come from the sea, and I get lost in the soup.|Without me, everything tastes dull.|I sit next to the pepper.
+2|smoke|I climb to the sky with no wings and no ladder, and I tell tales on the fire.|I leave the house without using the door.|There is none of me without fire.
+2|name|It belongs to you, but other people use it far more than you do.|You were given it without being asked.|It is called out in the playground.
+2|time|I fly without wings, people waste me, spend me and even kill me, and I never stop.|The clock cuts me into slices.|I’m a great healer, they say.
+2|road|I run through woods and villages without ever moving.|I bend, I climb, I dip.|The chicken crossed me.
+2|bridge|I cross the river without moving, and without getting wet.|In London, one of me is falling down.|Trolls like to live underneath.
+2|letter|The alphabet has twenty-six, but one is enough for an envelope.|The postman knows me well.|You sign me at the end.
+2|stamp|I travel round the world without leaving my corner.|I’m stuck at the top on the right.|I’m also what a cross foot does.
+1|comb|I have plenty of teeth, but I never bite.|I live in the bathroom.|I fight with tangles.
+2|scissors|We are two, joined for life. Each time we meet, we come between others.|Paper loses to us, and rock wins.|We are never to be run with.
+2|button|You’ll find me on a shirt, on a lift and on a snowman’s tummy.|You can sew me on, or press me.|I have my own little slit in the cloth.
+2|ice|Skaters love me, drivers don’t, and penguins slide over me on their tummies.|I’m hard, but I melt.|I am water that has stopped moving.
+2|date|You can eat me, or circle me on the calendar.|I’m sweet, brown and sticky.|I grow on palm trees, and I change at midnight.
+1|mouse|The cat is after me, and the computer needs me too.|I’m said to love cheese.|I’m small and grey, and sometimes I click.
+2|crane|I dance in the marshes, or I lift beams on a building site.|You can fold me out of paper.|I have a very long neck, and a very long arm.
+2|moss|I carpet the woods without a loom, and stones that never settle down never have me.|I am soft and green.|I like the damp side of the tree.
+1|wave|I come running, I crash, and I start again.|Surfers wait for me.|You also do it with your hand, to say goodbye.
+2|tide|Twice a day I give the beach back, and twice a day I take it away.|The Moon is my boss.|I’m high, or I’m low.
+2|seashell|Hold me to your ear and you’ll hear waves, though I’m empty.|You bring me home from holidays.|She sells me by the shore, and it’s hard to say.
+2|hourglass|I measure time with a little piece of beach.|I have a very slim waist.|When I’ve finished, you turn me upside down.
+2|compass|I can only think of north.|My needle doesn’t sew.|Without me, explorers would go round in circles.
+2|map|I have towns without houses, forests without trees and rivers without water.|Unfolding me is easy. Folding me is another story.|Pirates put a cross on me.
+1|ladder|I have plenty of rungs, but I ring no bells.|I lean on the cherry tree at picking time.|Some people won’t walk under me.
+2|weathercock|I turn my head at the slightest breeze, and I have never once crowed.|I live at the very top of the steeple.|I’m made of metal, but I have a comb and a tail.
+1|scarecrow|I wear a hat and coat, and my arms are wide open, but I don’t want visitors.|I’m stuffed with straw.|I stand guard in the middle of the field.
+1|cherry|I often come in pairs, I make fine earrings, and blackbirds adore me.|I ripen in early summer.|I sit on the very top of the cake.
+1|hazelnut|I have a shell, but I don’t live in the sea. Squirrels hide me for winter.|Some eyes are my colour.|I’m in the chocolate spread.
+2|pumpkin|I was a coach for one night. At midnight sharp, I was a vegetable again.|Mice pulled me to the palace.|I’m hollowed out at the end of October.
+1|onion|I make everyone cry, though I never say anything sad.|I wear several coats, one over the other.|You mostly meet me in the kitchen.
+2|artichoke|You have to undress me leaf by leaf to reach my heart.|After you’ve eaten me, your plate looks fuller than before.|I am a big green thistle, really.
+1|honey|Thousands of flowers went into me, and I’m gone in one slice of toast.|I am golden and I stick to your fingers.|Winnie the Pooh is very fond of me.
+2|violin|I have a bow but no arrows, and four strings but no kite.|I’m tucked under the chin.|I’m the smallest in the string quartet.
+2|broom|I go all round the house, then stand in a corner for a rest.|Dust runs away from me.|Witches borrow me to go out.
+2|pillow|I listen to your dreams all night, and the tooth fairy knows where to find me.|Feathers fly when you fight with me.|In the morning, I still have the shape of your head.
+2|dream|You see me with your eyes shut, and lose me when you open them.|I can last a minute and tell a whole life.|When I go wrong, I’m called a nightmare.
+2|smile|I can be given without a word, and I’m very often given back.|I need no translation.|Photographers ask for me, and say “cheese”.
+2|secret|If you keep me, you have me. If you share me, you don’t.|I am whispered in ears.|A certain garden, in a book, was one.
+2|age|I always go up, and I never come down.|I’m celebrated once a year.|You can count me in candles.
+1|firefly|I go out at night with my own lamp, and I’ve never changed the battery.|You see me on warm summer evenings.|I’m a flying cousin of the glow-worm.
+1|bat|I sleep upside down, I fly without feathers, and I see with my ears.|I am a mammal.|I like caves and old attics.
+1|frog|As I grew up, I lost my tail and gained four legs.|I’m good at jumping, and I croak.|A princess once kissed me.
+1|giraffe|I have my breakfast on the first floor.|My neck has only seven bones, just like yours.|I’m patchy from top to toe.
+1|zebra|I look as if I’ve run away in my pyjamas.|I’m related to the horse.|In Britain, you cross the street on me.
+1|kangaroo|I have a pocket, but never any change in it.|I live in Australia.|I get about in leaps.
+1|beaver|Lumberjack, builder and swimmer, I have only my teeth for tools.|I stop streams.|My tail is as flat as a paddle.
+1|fox|I’m red, I’m crafty, and I tricked a bird out of some cheese.|I live in a den, and sometimes in town.|I said the grapes were sour anyway.
+1|crow|I sang to show off my lovely voice, and dropped my cheese.|I’m black from beak to claw.|Farmers dress up a straw man to frighten me.
+2|page|You turn me with one finger, and I never get dizzy.|I always have a number.|Please don’t fold down my corner.
+2|well|The deeper I am, the more people look down on me.|Drop a coin in me and make a wish.|If you’re in good health, you are this too.
+2|roof|I shelter the whole family, and I sleep outside.|Cats stroll about on me.|I carry the chimney.
+1|pine|The whole forest undresses for winter, but I keep my needles on.|My cones are good for lighting fires.|To miss someone badly is to do this.
+1|sledge|I go down all by myself, but you always have to pull me back up.|I only like snow.|You sit on me to slide.
+1|mitten|In my house, four fingers share a room, and the thumb sleeps alone.|I only go out when it’s freezing.|Three little kittens lost theirs.
+1|glove|I have five fingers, but no bones and no nails.|I usually come in pairs.|Something that suits you perfectly fits like me.
+2|hat|I’m always on top of your ideas.|Magicians keep rabbits in me.|It’s polite to take me off indoors.
+1|shoe|I have a tongue, but I never say a word.|Cinderella lost one of me.|An old woman and all her children lived in one.
+2|shoelace|You tie me in the morning and undo me at night, and I like to do it myself in between.|I end in a bow, but I’m not a present.|Step on me, and down you go.
+1|calendar|I lose a page every month, and I retire on the thirty-first of December.|All the days live with me.|In December, mine has little doors.
+1|year|I have twelve children, and each of them has about thirty.|I begin in the middle of winter.|People wish you a happy new one.
+2|week|I have seven children, always in the same order, and the last ones get to lie in.|I often start with a sigh.|Fifty-two of me, and it’s Christmas again.
+2|night|I fall every evening, and I never get hurt.|The owl can’t wait for me.|People wish you a good one at bedtime.
+1|storm|I growl very loudly, though I have no teeth.|I like hot summer evenings.|There is one in a teacup, now and then.
+2|lightning|I cross the whole sky in an instant, and they say I never strike twice in the same place.|I draw zigzags.|Count the seconds after me, until the rumble.
+1|thunder|I make a lot of noise, and I always arrive later than the light.|You hear me, but you never see me.|I roll without wheels.
+2|parasol|I throw shade on everyone, and everyone thanks me for it.|My cousin prefers wet days.|I’m planted in the sand.
+1|volcano|I’m a mountain that smokes.|I sometimes sleep for centuries.|Vesuvius is one of us.
+1|island|I’m surrounded by water, and I can’t swim.|Robinson Crusoe found me very quiet.|Ireland is one, and so is Malta.
+2|sea|All the rivers pour me a drink, and I never overflow.|I’m far too salty.|I’m seven in number, if you ask a sailor.
+2|mountain|I have a foot but no leg, and a peak but no cap.|Don’t make one of me out of a molehill.|Marmots live up here with me.
+1|beach|I have plenty of castles, but not one king.|The tide tidies me up twice a day.|You come to me with a bucket and spade.
+1|lighthouse|All night long, I wink at the ships.|I’m tall, and I live by the sea.|My keeper had a great many stairs to climb.
+2|anchor|You throw me out when you need me, and pull me in when you’ve finished.|I’m heavy, and I like the bottom.|Some sailors wear me on their arm.
+1|boat|I have a deck but no cards, and I’m very much afraid of holes.|I leave a wake behind me.|Row, row, row me, gently down the stream.
+2|sail|I puff out my chest without being proud, and I pull the ship along.|Without wind, I hang sadly.|I’m often a white triangle.
+2|windmill|I have sails, but I’ve never been to sea.|Don Quixote took me for a giant.|I turn wheat into flour.
+1|aeroplane|I have a nose and two wings, but no beak and no feathers.|I draw long white lines across the sky.|Please fasten your seat belt.
+1|kite|You hold me on a string, and it’s the wind that plays with me.|I have a long tail and no paws.|I’m also a bird of prey with a forked tail.
+1|football|You kick me, and I bounce right back.|I’m full of air, but not conceited.|Eleven against eleven, and just one of me for everyone.
+1|train|I run on time, or so they say, and I never leave my tracks.|I start from a platform.|Leaves on the line upset me.
+2|tunnel|People go into me only to come out the other side.|Moles dig very small ones.|I cross the mountain without climbing.
+1|bicycle|I have two wheels and a saddle, and I fall over if you stop.|I’ve never needed petrol.|Every July, I race around France.
+2|wheel|I go round all day and never feel dizzy.|I was invented more than five thousand years ago.|A barrow has just one.
+1|suitcase|You fill me before you leave, and empty me when you’re home.|I have a handle, and often little wheels.|I get packed the night before the holidays.
+1|door|I open and close all day long, and never leave the house.|People knock on me, and I don’t mind.|I have a handle and a lock.
+2|window|Thanks to me, you can see through walls.|I have panes, but nothing hurts.|You open me to hear the birds.
+1|stairs|We go up and down without ever moving.|We are taken one at a time, or two if you’re late.|A lift can replace us, but your legs like us better.
+2|chimney|I’ve smoked all my life, and I’ve never coughed.|Storks sometimes nest on me.|One visitor a year comes down me, with a sack.
+2|fire|Give me food and I live. Give me a drink and I die.|I’m red, orange and blue.|There’s no smoke without me.
+2|match|I lose my head as soon as I’m struck.|I live in a little box with my sisters.|I’m also a game of tennis.
+2|light bulb|When you have a bright idea, I appear above your head.|I’m made of glass, and I screw in.|How many people does it take to change me?
+1|tap|If you don’t turn me off properly, I weep drop by drop.|One of me runs hot, the other cold.|I live above the sink.
+2|soap|The harder I work, the smaller I get.|I slip through your hands like a fish.|I’m known for my bubbles.
+2|towel|The more I dry, the wetter I get.|People throw me in when they give up.|I’m waiting when you get out of the bath.
+1|bubble|I’m round and light, and one finger is enough to finish me.|I’m made of water, soap and a puff of breath.|In comics, I’m full of words.
+2|bed|I have four legs, but you do your travelling lying down.|A river has one, and so does a flower.|You make me in the morning, or you don’t.
+1|chair|I have four legs and a back, and I’ve never once lain down.|I’m pulled out for guests.|When the music stops, there is one too few of me.
+2|table|I’m laid every day, but I’m not an egg.|I have legs, and sometimes a cloth.|You meet me in sums too, two times two and so on.
+1|plate|I’m always served first, and I never eat.|I like to spin on a juggler’s stick.|I sit between the knife and fork.
+1|fork|I have several teeth, but it’s you who does the eating.|I’m on the left, and the knife is on the right.|Spaghetti winds itself round me.
+2|spoon|Look into my hollow: you’re upside down.|I go round and round in teacups.|I ran away with the dish.
+2|knife|I’m good at sharing out the cake, but never lick me.|I have a handle and a blade.|I’m not much use for soup.
+2|bottle|I have a neck but no head, and sometimes I carry a message out to sea.|A cork keeps me quiet.|I’m made of glass or plastic.
+2|bread|The baker kneads me, and so do you.|I have a crust and I love butter.|Ducks shouldn’t really have me.
+1|cheese|I may have holes or a rind, and people say the Moon is made of me.|I begin as milk.|Mice are blamed for liking me.
+2|milk|I moustache you a question: what white drink leaves its mark on your lip?|I was the first thing you ever drank.|There’s no use crying over me once I’m spilt.
+2|jam|I keep summer in a jar until the middle of winter.|I need fruit, sugar and patience.|You can spread me, or be stuck in me on the motorway.
+1|pancake|I jump in the air and land on my back.|I’m round, thin and very fond of lemon and sugar.|Shrove Tuesday is my great day.
+2|cake|The more guests there are, the smaller my slices.|I’m iced, but not cold.|You can’t have me and eat me too.
+1|walnut|I look like a little brain shut up in a box.|Crows drop me on the road to crack me.|Half of my name keeps the house up.
+1|chestnut|I sleep in a prickly ball, and end up hot in a paper bag.|I fall in October.|I’m roasted on an open fire at Christmas.
+2|acorn|I’m tiny, but I have a whole oak inside me.|I wear a little cap.|The jay buries me, then forgets.
+1|apple|I fell near Newton, and Snow White should have been more careful with me.|I can be crumble, juice or sauce.|One of me a day keeps the doctor away.
+1|orange|I’m a fruit and a colour, and I wear mine on my skin.|I come in segments.|You squeeze me at breakfast.
+2|strawberry|I wear my seeds on the outside, and I never miss Wimbledon.|I’m red and heart-shaped.|With cream, I’m perfect.
+1|watermelon|I’m green outside, pink inside, and full of pips.|One of me is enough for the whole family.|I’m almost all liquid, as my name says.
+2|carrot|I keep my head in the ground and my hair in the wind.|The snowman borrows me for a nose.|I’m often dangled on the end of a stick.
+2|radish|I’m small, pink and round, and I bite back.|I like salads, and I’m crunchy.|I’m ready to pull three weeks after sowing.
+2|bean|Jack climbed me all the way to a giant’s castle.|I can be green, broad or baked.|Be careful not to spill me if you know a secret.
+2|leek|I sound like a dripping pipe, but I’m good in soup.|I’m white at one end and green at the other.|The Welsh wear me on Saint David’s Day.
+2|nettle|I have no teeth and no claws, but touch me and you’ll know it.|Dock leaves are said to put things right after me.|Peacock caterpillars love me, and I make good soup.
+1|rose|I have thorns, and still everyone wants to give me away.|I’m a flower, and it seems I’m red when violets are blue.|Sleeping Beauty was sometimes called Briar me.
+2|dandelion|I’m gold when I’m young, white when I’m old, and one puff blows me away.|You can tell the time with me, or pretend to.|There’s a big cat in my name.
+2|poppy|I’m red and crumpled like tissue paper, and I wilt as soon as I’m picked.|I grow at the edge of cornfields.|I’m worn in November, to remember.
+2|sunflower|Van Gogh put me in a vase, and I’m taller than most gardeners.|Blue tits adore my seeds.|While I’m young, I follow the light all day.
+1|daisy|My petals are pulled off one by one: loves me, loves me not.|I have a yellow heart.|String me with my friends and we make a chain.
+2|seed|I’m tiny, and yet I already know all about the tree.|I need earth, water and time.|The goldfinch looks for me in the thistles.
+2|bush|A bird in the hand is worth two in me.|I’m too small to be a tree.|Don’t beat about me, just say it.
+2|forest|You can’t see me for the trees.|Robin Hood lived in one.|I’m full of trunks, moss and little noises.
+2|squirrel|My tail is my balancing pole, my sunshade and my blanket.|I live high up, in a drey.|I hide nuts, and forget where some of them are.
+1|mole|I dig without a spade, and the gardener says I work too hard.|I wear a black velvet coat.|I was spring-cleaning when I met Ratty.
+2|rabbit|Magicians pull me out by the ears, and Alice followed me down a hole.|I have a little white tail.|I’m fond of Mr McGregor’s lettuces.
+2|hare|I was much the faster, and I still lost.|In March, they say I’m mad.|I sleep in a hollow in the grass, not in a burrow.
+1|tortoise|Slow and steady, I won the most famous race of all.|I carry my shell everywhere.|I can live for more than a hundred years.
+2|horse|I wear four iron shoes, and none of them has laces.|I walk, I trot, I gallop.|On old roundabouts, I’m made of wood.
+1|sheep|You count me to fall asleep.|I give away my coat every spring.|Little Bo Peep mislaid some of us.
+1|cow|I spend all day chewing, and I never swallow for good the first time.|My little one is a calf.|Your milk came from me.
+2|chicken|Did I come before the egg? They’re still arguing about it.|Everyone asks why I crossed the road.|If you’re scared, you are one.
+1|cockerel|I wake the whole farm, and nobody ever thanks me.|I wear a red comb, but I never use it.|I say cock-a-doodle-doo.
+2|duck|I’m a bird, I’m a score of nought in cricket, and I’m what you should do under low beams.|I waddle when I walk.|Rain runs straight off my back.
+2|swan|When I was little, everyone thought I was ugly.|Tchaikovsky gave me a lake.|My neck draws a figure two on the water.
+2|goose|I saved Rome, I lent my quills to writers, and once I laid golden eggs.|I honk.|My husband is called the gander.
+1|pigeon|I always find my way home, even with a message on my leg.|I nod my head as I walk.|Town squares belong to me.
+1|parrot|I repeat all that I’m told, without always understanding.|I ride on pirates’ shoulders.|I have a hooked beak and bright feathers.
+2|swallow|One of me doesn’t make a summer.|My nest is built of mud.|I spend the winter in Africa, and I’m also a gulp.
+2|magpie|One of me for sorrow, two for joy.|I’m black and white, with a long tail.|I’m unfairly accused of stealing jewels.
+1|sparrow|The crumbs on the café terrace are mine.|I get about in little hops.|I’m small and brown, and Londoners are cheery like me.
+2|nightingale|I sing after dark, and once, they say, in Berkeley Square.|I’m brown and shy, but my voice is famous.|I share my name with a nurse called Florence.
+1|penguin|I wear evening dress all year round, and I’ve never flown.|I’d rather swim.|I have a biscuit named after me.
+2|flamingo|I sleep on one leg, and I take my colour from my lunch.|I’m pink.|Alice tried to play croquet with me.
+2|eagle|My eye is famous, and my nest is called an eyrie.|Roman legions carried me on top of a pole.|I’m golden, and I soar above the mountains.
+2|barn owl|I fly without a sound over the evening fields, and I’m sometimes taken for a ghost.|My face is a white heart.|I don’t hoot, I screech, often among the hay bales.
+1|dragonfly|I’m a little helicopter over the pond.|I have four see-through wings.|Half of me breathes fire, but only in my name.
+2|ladybird|People count my spots to guess my age, and they’re wrong.|I eat the greenfly on the roses.|I’m told to fly away home.
+2|ant|I’m tiny, yet I lift far more than my own weight, and I never miss a picnic.|I live with thousands of sisters.|I had saved up when the grasshopper had not.
+1|grasshopper|I sang all summer, and I put nothing by.|I live in the meadow, and I leap very well.|The ant wouldn’t lend me a thing.
+2|mosquito|At night I sing in your ear, and you clap to make me stop.|Only the females bite.|I love still water.
+2|fly|I’d like to be on the wall when secrets are told.|I walk on the ceiling.|I have two wings, enormous eyes, and a taste for jam.
+2|flea|I jump a hundred times my own height, and I once had my own circus.|The cat doesn’t like me at all.|People look for bargains at my market.
+2|worm|It’s better to find a whole one in your apple than half of one.|The blackbird tugs me out of the lawn.|The early bird catches me.
+1|fish|I’m never thirsty, and I sleep with my eyes open.|I have scales, but I don’t weigh a thing with them.|On Fridays, I’m fond of chips.
+2|whale|I’m the biggest of all, I sing underwater, and I’m not a fish.|I come up for air with a great spout.|Jonah spent three days inside me.
+2|crab|I walk sideways, and it seems perfectly normal to me.|I have two pincers.|I hide under the rocks at low tide.
+1|octopus|I have eight arms and not a single sleeve.|I hide behind a cloud of ink.|I have three hearts.
+2|jellyfish|I look like an umbrella, but don’t take me by the handle.|I’m almost entirely made of water.|I sound like a wobbly pudding, and I sting.
+2|crocodile|Nobody believes my tears.|I swallowed a clock, and Captain Hook hears me coming.|See you later, alligator. In a while…
+1|dragon|I breathe fire, I guard treasure, and no one has ever found my bones.|I dance at Chinese New Year.|Saint George and I did not get on.
+1|ghost|I walk through walls without a bump.|A white sheet is enough to draw me.|I haunt old castles.
+2|photograph|I stop time without stopping the clocks.|Say cheese!|People look at me years later, in an album.
+2|music|I’m written on five lines, and best heard with your eyes shut.|If I be the food of love, play on.|Chairs are a party game with me.
+2|piano|I have eighty-eight keys, and not one of them opens a door.|In Italian, my name means “softly”.|I’m grand, or upright.
+1|drum|You beat me, and it’s all in fun.|My skin is stretched tight.|I march at the front of the band.
+1|pencil|The more I write, the shorter I get.|I’m said to be full of lead, but it isn’t true.|A rubber puts my mistakes right.
+2|rubber|I live on other people’s mistakes, and they wear me away.|I live in the pencil case.|I’m also what tyres and ducks in the bath are made of.
+2|dictionary|In me, Friday comes first and Wednesday comes last.|I know nearly all the words.|I go from A to Z.
+2|riddle|You are reading me at this very moment.|I ask a question while pretending not to.|The Sphinx had one for every traveller.
+2|promise|You give me, and then you still have to keep me.|I’m made of nothing but words.|If you break me, no glue will do.
+2|laugh|I’m catching, and nobody wants to be cured.|Tickling brings me on.|The green woodpecker seems to do it as it flies off.
+2|yawn|I’m so catching that sometimes it’s enough to read my name.|I’m hidden behind a hand.|I come out when you’re sleepy.
+2|nail|I may be painted on a finger, or hit on the head.|You have twenty of me.|The hammer is my best enemy.
+1|tooth|You lose me when you’re small, and a fairy pays for me.|I may wear a crown, but I’m no queen.|I can be wobbly, sweet or wise.
+2|tongue|I’m always wet, and when you can’t answer, the cat has got me.|I help you taste.|Your mother’s one is the language you grew up with.
+2|ear|My sister lives on the other side of the head, and we have never met.|Walls are said to have us too.|I hide the smallest bone in the body.
+2|nose|I’m in the middle of your face, and sometimes I run.|Pinocchio had trouble hiding his.|Rudolph has a very bright one.
+1|birthday|I come once a year, and I never forget to add a candle.|The same song is sung to everyone.|I’m the day you were born, all over again.
+2|present|I’m wrapped with care, so that someone can tear me open.|I wait for you under the Christmas tree.|I’m also this very moment, between past and future.
+2|estuary|I’m where the river can’t decide whether it’s the sea.|My water is half fresh, half salt.|Waders love my mud when the tide is out.
+2|geyser|I’m a kettle with no lid, forgotten under the ground.|I hiss, I steam, then up I go.|The most famous one in America is Old Faithful.
+2|waterfall|I’m a river that took the stairs.|I make a great roar, and rainbows too.|Niagara is one.
+2|iceberg|I only show a little of myself. The rest is under water.|The Titanic saw me too late.|Some lettuces share my name.
+2|frost|I draw ferns on the windows without a pencil.|I come on clear, cold nights.|I’m called Jack, and I nip your nose.
+2|autumn|I set fire to the trees without burning them.|I’m the season of mushrooms and conkers.|Keats called me a time of mists and mellow fruitfulness.
+2|reflection|Lean over the pond, and I’ll lean too.|Narcissus fell in love with me.|Mirrors are full of me.
+2|horizon|Walk towards me all your life: I’ll always be just as far away.|The sun slips behind me every evening.|I’m the line between sky and sea.
+2|maze|It’s very easy to come in. To get out, you may need a ball of string.|The Minotaur lived in one.|I can be cut into a hedge, or a field of maize.
+1|treasure|You look for me with a map, and I often sleep under a cross.|Pirates bury me.|I’m in a chest, and I glitter.
+2|magnet|Nails can’t resist me, but wood doesn’t care.|I have a north and a south.|I hold your drawings on the fridge.
+2|spinning top|I can only stand up if I go round.|I start with a twist of the fingers.|When I’m tired, I lie down.
+2|jigsaw|I was cut to pieces on purpose, for the pleasure of mending me.|People often start with my edges.|There is always a piece missing, under the sofa.
+2|chess|Kings, queens and castles, all on a little table, and no one says a word.|Half of us are black, the other half white.|The knight never goes straight.
+2|thread|I go through the eye without hurting it.|I live wound on a reel.|If you lose me, you no longer know what you were saying.
+2|ball|The cat plays with me, and Cinderella danced at me.|I can be made of wool, or bounce.|I had to end at midnight.
+2|tent|I’m a house that fits in a bag.|I have pegs and poles, but no walls to speak of.|You sleep in me when you’re camping.
+1|hammock|I’m a bed slung between two trees.|Climbing into me isn’t always easy.|I rock gently at nap time.
+1|rocket|I always leave after counting backwards.|I’m not afraid of the stars.|I took people to the Moon, and I’m good in salads.
+2|comet|I have a very long tail, and I don’t call often.|The most famous of us is Halley’s.|I’m a ball of ice and dust going round the Sun.
+1|telescope|With me, the Moon comes nearly close enough to touch.|I’m a tube with glass at both ends.|Galileo pointed me at the sky.
+2|comma|I’m very small, and I give you time to breathe.|I have a tail, and I live in sentences.|The full stop ends things, but I carry on.
+2|address|I’m written on the envelope, and I tell the postman where to go.|I have a number and a street.|I’m also a speech, if you are important.
+2|ticket|Without me, you can’t board the train or see the show.|I’m a small piece of paper, or a picture on a phone.|You need to buy me to win the lottery.
+1|lullaby|I’m sung to you so that you’ll stop listening.|I’m very soft, and good for babies.|“Rock-a-bye baby, on the treetop…”
+2|library|In my house, thousands of heroes sleep standing up.|You’re asked to whisper.|You may borrow, but you must bring it back.
+2|metronome|I wag my finger all through the piano lesson, and I’m never out of time.|I say tock, tock, tock, but I can’t tell you the hour.|I can go slow or fast for you, but always steady.
+2|cocoon|I’m a bedroom you spin yourself, and leave with wings on.|The silkworm’s one gives us silk.|On cold days, people like to make one of blankets.
+2|bud|I’m a leaf or a flower that hasn’t opened its eyes yet.|I swell on the twig at the end of winter.|To stop something early is to nip it in me.
+2|stem|I hold the flower up by its foot.|I’m often green and straight.|I stand in the vase, and I drink for the petals.
+2|wolf|I’m the big bad one in the stories, and yet I run away from everyone.|I live in a pack.|A boy cried my name once too often.
+2|bear|I sleep all winter, I love honey, and children go to bed with me.|One of us came from Peru, with a suitcase.|Goldilocks ate my porridge.
+1|elephant|I never forget, and I drink with my nose.|I trumpet, but not in a band.|My tusks are made of ivory.
+2|memory|I’m in your head, and I grow fonder as the years go by.|An elephant has a very good one.|I’m also a game of pairs, played with cards.
+1|screw|I go into the wood by turning round and round.|I have a slot or a cross on my head.|I need a driver, but not a car.
+1|hammer|I have a hard head and a long handle, and I spend my life knocking.|Nails are afraid of me.|I live in the toolbox.
+1|lift|I go up and down all day, without taking a step.|People share me and stare at their shoes.|My buttons have numbers on them.
+1|curtain|I open in the morning and close in the evening, with no handle and no lock.|At the theatre, I go up.|I live by the window.
+1|blanket|I keep you warm at night, and somebody always takes more than their half.|I’m often made of wool.|I live on the bed, or go on picnics.
+1|carpet|I’m walked on all day, and I never complain.|In fairy tales, I sometimes fly.|The vacuum cleaner knows me well.
+1|saucepan|I have a handle and a lid, and I’m not afraid of the heat.|Milk warms up inside me.|I live in the kitchen, near the hob.
+2|teapot|I have a spout but I’m no whale, and a handle but I’m no door.|Leaves steep in my tummy.|I’m short and stout, says the song.
+2|sieve|I’m full of holes, and that’s just what people like about me.|Flour falls through me like snow.|A memory like me forgets everything.
+1|skeleton|You’ve never seen me, and yet I’m the one who keeps you standing.|Without me, you’d be all floppy.|I have about two hundred parts, and a skull.
+1|heart|I beat all day long, and I never win a prize.|I race when you run.|I’m drawn on Valentine’s cards.
+1|foot|I have a sole, but I’m not a fish.|I spend my days in a shoe.|I have five toes.
+1|hand|You shake me to say hello, and wave me to say goodbye.|I have four fingers and a thumb.|I hold the pencil.
+2|eye|I see everything except myself.|I close to go to sleep.|I’m blue, green, grey or brown.
+1|tear|I’m salty, though I don’t come from the sea.|I roll down when you’re sad, or when you laugh too much.|Onions know how to bring me out.
+1|voice|You can hear me, but never see me. A simple cold is enough to lose me.|On the telephone, people know you by me.|You need me to sing.
+1|back|I’m always right behind you, and you’ve never seen me face to face.|You turn me when you’re cross.|Your school bag hangs on me.
+1|stomach|I rumble when I’m empty.|Sometimes there are butterflies in me.|Your dinner goes down to me.
+2|footprint|The more you walk, the more of me you leave behind.|Snow keeps me beautifully.|Robinson Crusoe was amazed to find one of me.
+1|alphabet|I have twenty-six children, always lined up in the same order.|Every book is written with them.|I start with A.
+1|zero|On my own, I’m worth nothing. Behind another, I make it ten times bigger.|I’m quite round.|Rockets leave when the countdown gets to me.
+2|question|I can be popped, but I’m not a balloon.|I’m always waiting for an answer.|I end with a hook and a dot.
+2|yesterday|I was tomorrow, then I was today. I won’t be back.|The newspaper tells you what happened in me.|I’m not far off: just one night ago.
+1|seasons|We are four sisters, and we follow one another in a ring.|One of us is white, another is russet.|Vivaldi set us to music.
+1|spring|I wake the buds and bring the swallows home.|I arrive in March, and I also bounce in mattresses.|Lambs are born in me.
+2|summer|Shakespeare said you were lovelier than one of my days.|My evenings are long.|I’m the season of sandals and ice cream.
+1|winter|I dress people up, and I undress the trees.|I set the chimneys smoking.|I arrive in December.
+1|sleigh|I glide without wheels, and reindeer pull me.|My bells jingle all the way.|Father Christmas parks me on the roof.
+1|snowflake|I have six arms, and I melt in your hand.|They say I have no twin.|I drift down without a sound.
+1|log|In winter, I end up in the fire, or covered in chocolate.|I crackle.|You can sleep like me.
+2|mince pie|My name says meat, my filling says fruit, and I’m eaten in December.|I’m small and round, with a pastry lid.|I’m left out for Father Christmas, with a drink.
+2|eggshell|The first thing a chick ever breaks, and nobody tells it off.|I’m hard and fragile at once.|To tread very carefully is to walk on me.
+2|pearl|A speck of grit may start me, and an oyster dresses me.|I’m threaded on a necklace.|Sailors look for a black one, and wisdom has some too.
+2|bench|I’m long enough for several people, a sandwich and a few pigeons.|You’ll find me in the park.|Football substitutes wait on me.
+1|domino|When the first of us falls, all the others follow.|I have spots, twelve at the most.|I’m black and white.
+1|swing|I come and go, and never get anywhere.|I hang from a big branch.|Give me a push and I go higher.
+1|slide|You climb me by a ladder, and come down sitting.|I live in the playground.|At the swimming pool, I end with a splash.
+1|scooter|I have two wheels, but no saddle.|You push me along with one foot.|I fold up and come home under your arm.
+1|armchair|I have two arms and four legs, but I can’t wave or walk.|People sink into me with a book.|I live in the sitting room.
+1|wardrobe|I’m full of clothes, and I never wear any.|My doors creak a little.|At the back of one, there was a snowy wood and a lamp post.
+1|drawer|You pull me out, but I never go very far.|I live in a chest, but I’m no pirate’s treasure.|Your socks sleep in me.
+1|telephone|I’ve no ears, and yet people talk to me all day.|I ring, or I buzz.|I used to live in a red box in the street.
+1|newspaper|I’m born each morning, and by evening I’m already old.|I’m read over breakfast.|I’m black and white and read all over.
+1|pen|I run across the paper, and my blood is often blue.|I have a cap, but I’m not cold.|They say I’m mightier than the sword.
+2|ruler|I’m perfectly straight, I can count to thirty, and sometimes I wear a crown.|I live in the pencil case.|I’m good at drawing lines, or at governing a country.
+1|blackboard|I’m covered in white writing, and wiped clean every evening.|I hang on the classroom wall.|Chalk knows me well, and sometimes squeaks on me.
+2|bell|I’ve no mouth, but I have a tongue, and the whole village can hear me.|I live at the top of the church tower.|A small one hangs round the cat’s neck.
+1|guitar|I have a neck but no head for hats, and I sing when I’m plucked.|I have six strings.|I like campfires.
+2|accordion|I breathe without lungs, and I fold without creasing.|I have keys and buttons.|I’m squeezed, and people dance.
+2|ash|I’m what is left when the fire has gone.|I’m grey and light.|I’m also a tall tree, with winged keys.
+2|wood|I’m a small forest, or what’s left of one when the carpenter calls.|You touch me for luck.|I burn well when I’m dry.
+1|bark|I’m the coat of the tree, in winter and in summer.|On the birch, I’m white.|The dog has one too, and it’s louder.
+2|fern|I unroll my fronds in spring, and I’ve never had a flower.|I like shady woods.|I was here before the dinosaurs.
+1|ivy|I climb walls without a ladder, and stay green all winter.|Blackbirds eat my dark berries.|In the carol, I come after the holly.
+1|holly|My leaves prickle, my berries are red, and I’m invited in at Christmas.|I’m green all winter.|The robin often poses with me on cards.
+2|mistletoe|I grow up in the trees, and never touch the ground.|People kiss under me at Christmas.|I have white berries.
+1|bluebell|I carpet the woods in spring, but I never ring.|I nod my head, and I smell sweet.|My name is a colour and something that chimes.
+1|daffodil|I carry a trumpet, but I’ve never played a note.|I’m all yellow, and Wales is proud of me.|Wordsworth saw a host of us.
+1|lavender|I turn whole fields purple, and I scent the linen cupboard.|Bees adore me.|I’m often in soap, and little bags for your pillow.
+1|water lily|I’m the frogs’ raft.|I have my feet in the pond and my flower in the sun.|Monet painted me for years and years.
+2|reed|I bend, but I don’t break.|I grow at the water’s edge, and warblers nest in me.|An oboe can’t sing without me.
+1|sweetcorn|I’ve got ears, but I can’t hear a thing.|I’m yellow, and I’m eaten off the cob.|When I get too hot, my cousin goes pop.
+1|grape|I’m picked in bunches, and trodden on to make a drink.|Leave me in the sun and I’ll wrinkle into a raisin.|The fox decided I was sour.
+1|lemon|I’m often squeezed, but never hugged.|I make people pull faces.|I’m yellow, and very good on pancakes.
+1|banana|You take off my yellow coat before you bite me.|In films, people slip on my skin.|Monkeys are said to love me.
+1|pear|There’s a partridge in my tree.|I’m a neighbour of the apple, but with a bigger bottom.|My name sounds just like two of something.
+1|melon|At the market, people sniff me, weigh me in their hands and knock on me, but no one is in.|I’m a round fruit, and often orange inside.|I’m good with a slice of ham.
+1|sugar|I disappear into the tea, but everyone can tell I’ve been there.|One lump, or two?|Ants always find me.
+1|butter|I’m cream that has been shaken for a long time.|I melt in the frying pan.|In the morning, I’m spread on toast.
+1|sand|Castles are built with me, but nobody lives in them.|I’m made of millions of grains.|I hide in your shoes after the beach.
+1|seagull|Watch your chips: I’m watching them too.|I’m white and grey, and I shout above the harbour.|I follow the fishing boats home.
+2|heron|I fish standing up, without a rod and without a word.|I’m often taken for an old post.|I’m tall and grey, with a dagger for a beak.
+2|raven|If I ever leave the Tower of London, they say the kingdom will fall.|I’m big and black, and I croak.|“Nevermore,” I told Mr Poe.
+2|woodpecker|I have a hammer on the end of my nose, and I carve my home in a trunk.|I drum in spring.|I may be green, or spotted.
+1|blue tit|I eat upside down, hanging from a ball of fat.|I’m small and yellow, with a sky-coloured cap.|The nest boxes in the garden are for me.
+1|robin|I always look as if I’d spilt orange juice down my shirt.|I sing even in winter.|I follow the gardener’s fork, and I love Christmas cards.
+2|pelican|I always have my fishing net under my chin.|I’m big and white.|They say my beak can hold more than my belly can.
+1|chick|I leave my first home by breaking it.|I’m yellow and fluffy.|My mother clucks.
+1|cat|I have whiskers, and I always land on my feet.|I’m said to have nine lives.|I purr.
+1|dog|I guard the house without having the key.|I wag my tail when you come home.|I’m crazy about bones.
+1|pig|I have a corkscrew tail, and I may keep your pennies safe.|I like to roll in the mud.|A wolf huffed and puffed at my house.
+2|donkey|I carry children along the beach, and I won’t be hurried.|I have very long ears.|One of us, called Eeyore, is rather gloomy.
+1|lion|I have a mane, but nobody puts a saddle on me.|I’m called the king of the beasts.|I sleep up to twenty hours a day.
+2|snake|I have no arms and no legs, and I change my skin when I grow.|I often stick out my tongue.|You climb the ladders and slide down me.
+2|dolphin|I live in the sea, but I come up to breathe, and I always seem to be smiling.|I leap out of the water.|I talk in whistles and clicks.
+2|seahorse|I have never galloped, and nobody has ever ridden me.|I swim standing up.|In our family, it’s Dad who carries the babies.
+2|sardine|In a tin, we’re packed very tight.|I’m a small silver fish.|I’m good on toast, and there’s a hiding game named after me.

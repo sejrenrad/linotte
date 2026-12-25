@@ -1,5 +1,7 @@
 # Product
 
+Français : [docs/fr/PRODUCT.md](docs/fr/PRODUCT.md)
+
 <!-- impeccable:product-schema 1 -->
 
 ## Platform
@@ -8,50 +10,51 @@ android
 
 ## Stack
 
-JavaScript sans bibliothèque, assemblé par esbuild, affiché dans une WebView par une seule activité Java. Choix fait pendant la réalisation : le même jeu se joue dans un navigateur, et l'application tient en moins de 25 Mo, sans permission.
+JavaScript with no libraries, bundled by esbuild and shown in a WebView by a single Java activity. This was decided during development: the same game runs in a browser, and the app stays under 25 MB, with no permissions.
 
 ## Users
 
-Demandé : quelqu'un qui aime Triviascapes, WordPix, Fluffy Drop, Rotate Rings, le jeu du baccalauréat, la logique et les énigmes, et qui veut stimuler son cerveau dans une ambiance tranquille. Demandé ensuite : des jeux tournés vers les oiseaux eux-mêmes (cris, plumes, indices), un mah-jong, un puzzle, du troc, des oiseaux à nourrir, et des réserves de questions bien fournies.
+Requested: someone who likes Triviascapes, WordPix, Fluffy Drop, Rotate Rings, the pen-and-paper game Categories, logic and riddles, and who wants to exercise their brain in a peaceful setting. Requested later: games about the birds themselves (calls, feathers, clues), a mah-jong, a jigsaw, some bartering, birds to feed, and well-stocked sets of questions.
 
-Supposé, à confirmer : des adultes francophones qui jouent d'une main, dix minutes à la fois, à la maison ou dans les transports, sans forcément connaître les oiseaux.
+Assumed, to be confirmed: French- or English-speaking adults who play one-handed, ten minutes at a time, at home or on public transport, and who don’t necessarily know much about birds.
 
 ## Product Purpose
 
-Faire travailler la mémoire, les mots, les nombres, la logique et la curiosité, sans retenir personne. C'est réussi si l'on referme le jeu content de ses dix minutes, et non parce qu'on n'a plus de vies.
+To exercise memory, words, numbers, logic and curiosity, without holding on to anyone. It succeeds if people close the game happy with their ten minutes, not because they have run out of lives.
 
 ## Positioning
 
-Un recueil de jeux d'esprit qui propose lui-même de s'arrêter : la promenade du jour a une fin, et la pause nature invite à lever le nez.
+A collection of brain games that itself suggests stopping: the daily walk has an end, and the nature break invites you to look up.
 
 ## Capabilities and Constraints
 
-- Vingt-huit jeux, seize contre un robot. Les robots n'ont que les informations que l'on a ; seule leur attention varie.
-- Hors connexion, sans permission, sans compte. Rien ne quitte le téléphone.
-- Android 7 minimum, moteur web version 88 minimum. Téléphone tenu droit.
-- Aucune partie n'est perdue : tout est gardé dès qu'on quitte un cahier.
-- Non décidé : publication sur le Play Store (demanderait un paquet .aab et une version cible d'Android plus récente), autres langues, tablette couchée.
+- Twenty-eight games, sixteen of them against a robot. The robots know only what the player knows; the only thing that varies is how attentive they are.
+- Linotte, first public version 1.0.0. In French and English, following the phone’s language.
+- Offline, no permissions, no account. Nothing leaves the phone.
+- Android 7 or later, web engine version 88 or later. Phone held upright.
+- No game is ever lost: everything is saved as soon as you leave a notebook.
+- Undecided: release on the Play Store (this would need an .aab bundle and a more recent Android target version), tablets in landscape.
 
 ## Brand Commitments
 
-Thème imposé : les oiseaux, la nature. Ton imposé : tranquille, pas addictif. Le nom, les cahiers d'école et les planches anciennes sont des choix de réalisation, modifiables.
+Required theme: birds and nature. Required tone: calm, not addictive. The name, the school notebooks and the antique plates are choices made during development and can be changed.
 
 ## Evidence on Hand
 
-72 planches d'oiseaux, 69 voix, 80 plumes, 40 tableaux, 1 120 questions, 353 devinettes, 216 intrus, 720 indices, 565 rondes de lettres, 460 territoires, 237 nids, 107 motifs à broder, 46 thèmes de mots mêlés : tout est dans l'application, avec ses sources dans les crédits. Aucun avis de joueur, aucun essai sur un vrai téléphone à ce jour : ne pas en inventer.
+72 bird plates, 69 voices, 80 feathers, 40 paintings, 1,120 questions, 353 riddles, 216 odd-one-out puzzles, 720 clues, 565 letter wheels (438 in English), 460 Territories grids, 237 nest puzzles, 107 cross-stitch patterns, 46 word search themes: everything is in the app, with its sources in the credits. No player reviews and no tests on a real phone so far: do not make any up.
 
 ## Product Principles
 
-0. Un jeu se comprend en le regardant : demandé par la personne qui l'a commandé, « compréhensible du premier coup d'œil et aussi plus joli ». Démonstration animée, consigne d'un verbe, premier geste montré.
-1. Ne jamais punir une absence, ni récompenser une présence quotidienne.
-2. Une aide est toujours disponible, gratuite et sans reproche.
-3. Une réponse fausse apprend quelque chose : l'explication vient avec.
-4. Le temps ne presse que si on l'a demandé.
-5. L'adversaire est un compagnon : il ne triche pas et il ne nargue pas.
+0. A game explains itself at a glance: requested by the person who commissioned it, “understandable at first glance and prettier too”. An animated demonstration, a one-verb instruction, the first move shown.
+1. Never punish an absence, and never reward daily attendance.
+2. Help is always available, free and without reproach.
+3. A wrong answer teaches something: the explanation comes with it.
+4. Time only presses if you asked it to.
+5. The opponent is a companion: it doesn’t cheat and it doesn’t gloat.
 
 ## Accessibility & Inclusion
 
-- Tutoiement, sans accord de genre pour la personne qui joue.
-- Texte de 14 px au moins (sauf les numéros de cases du jeu de l'oie) ; le texte agrandi du téléphone est suivi jusqu'à 115 %.
-- La couleur n'est jamais seule à porter une information (coche, croix, contour ou texte en plus).
-- Animations réduites si le téléphone le demande ; sons et vibrations désactivables ; L'écho se joue aussi sans le son, et « Qui chante ? » montre chaque chant sur une portée et sait l'écrire en mots.
+- The player is addressed as “you” (the informal “tu” in French), and the wording never assumes their gender.
+- Text of at least 14 px (except the square numbers in The goose game); the phone’s enlarged text setting is followed up to 115%.
+- Colour is never the only carrier of information (there is also a tick, a cross, an outline or some text).
+- Animations are reduced if the phone asks for it; sounds and vibrations can be turned off; Echo can also be played without sound, and “Who’s singing?” shows each song on a stave and can put it into words.

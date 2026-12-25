@@ -1,0 +1,216 @@
+Oak|Beech|Ash|Blackbird|The blackbird likes to sing in the other three.
+Swallow|Swift|Cuckoo|Sparrow|The sparrow stays here all year. The others leave for Africa.
+Magpie|Crow|Jay|Gull|The other three are corvids, a very clever family.
+Ostrich|Penguin|Emu|Pelican|The pelican is the only one that can fly.
+Fox|Hedgehog|Dormouse|Chaffinch|The other three are mammals.
+Tawny owl|Barn owl|Eagle owl|Buzzard|The buzzard hunts by day, the other three by night.
+Severn|Mersey|Tyne|Windermere|Windermere is a lake. The other three are rivers, on their way to the sea.
+Flute|Oboe|Clarinet|Violin|The violin has strings, the others need plenty of breath.
+Violin|Harp|Guitar|Drum|The drum has no strings to pluck or bow.
+Monet|Renoir|Degas|Chopin|Chopin wrote music, the others painted.
+Mozart|Ravel|Bizet|Cézanne|Cézanne painted, the others composed.
+Square|Rhombus|Rectangle|Triangle|It is one side short.
+4|9|16|20|The other three are squares: 2 × 2, 3 × 3 and 4 × 4.
+8|14|36|7|Seven is the only odd number.
+5|11|13|9|Nine can be divided by three. The others are prime numbers.
+10|25|40|32|The other three can be divided by five.
+Mars|Venus|Jupiter|Moon|The Moon is not a planet.
+April|June|September|March|March has thirty-one days, the others thirty.
+Bee|Ant|Ladybird|Spider|The spider has eight legs. Insects have six.
+Salmon|Trout|Pike|Dolphin|The dolphin is a mammal, not a fish.
+Cherry|Peach|Plum|Strawberry|The strawberry has no stone.
+Carrot|Radish|Turnip|Lettuce|We eat the leaves of the lettuce, and the roots of the others.
+Paris|Madrid|Rome|Barcelona|Barcelona is not the capital of its country.
+Spring|Summer|Autumn|January|January is a month, not a season.
+Blue tit|Chaffinch|Blackcap|Dragonfly|The dragonfly is an insect.
+Pen|Pencil|Chalk|Rubber|The rubber takes away what the others write.
+Beak|Wing|Feather|Snout|No bird has a snout.
+Duck|Swan|Goose|Heron|The heron does not have webbed feet.
+Fir|Spruce|Pine|Birch|The birch has no needles.
+Daffodil|Tulip|Snowdrop|Daisy|The other three grow from bulbs.
+Chanterelle|Penny bun|Morel|Fern|The fern is not a mushroom.
+Fox|Wolf|Dog|Cat|The cat is a feline, the others belong to the dog family.
+Dickens|Hugo|Balzac|Matisse|Matisse painted. The others wrote, and wrote a lot.
+Kayak|Radar|Level|Canoe|The other three read the same in both directions.
+Owl|Buzzard|Falcon|Pigeon|The other three are birds of prey.
+Cow|Sheep|Goat|Horse|The horse does not chew the cud.
+Rose|Violet|Orange|Daisy|The other three are also names of colours.
+Burrow|Hive|Nest|River|The other three are homes.
+Skylark|Nightingale|Chaffinch|Pike|The pike is a fish, and it does not sing.
+Frog|Toad|Newt|Lizard|The lizard is a reptile, the others are amphibians.
+Goldfinch|Nuthatch|Woodcock|Shuttlecock|The shuttlecock has feathers, but somebody else has to do the flying.
+Barn owl|Tawny owl|Snowy owl|Night owl|A night owl is a person who likes to stay up late. The others have feathers.
+Heron|Stork|Crane|Duck|The other three stand on very long legs.
+Sparrowhawk|Goshawk|Kite|Starling|The other three are birds of prey.
+Sparrow|Pigeon|Swallow|Bat|The bat is a mammal: it has fur and feeds its young on milk.
+Puffin|Gannet|Herring gull|Jay|The jay lives in the woods, the others by the sea.
+Hummingbird|Toucan|Condor|Ostrich|The ostrich lives in Africa, the other three in the Americas.
+Hen|Turkey|Guineafowl|Parakeet|The other three live in the farmyard.
+Gosling|Duckling|Cygnet|Kitten|No kitten ever came out of an egg.
+Coo|Warble|Whistle|Bark|No bird barks. Unless it is a starling, imitating the dog.
+Nest|Eyrie|Nest box|Kennel|The kennel is the dog’s house.
+Crop|Gizzard|Beak|Mane|Manes are for horses and lions.
+Quill|Plume|Down|Fur|The other three are all feathers.
+Lay|Brood|Hatch|Graze|Nobody grazes in a nest.
+Ostrich|Kiwi|Rhea|Swift|The swift lives in the air. The others cannot fly.
+Goldcrest|Wren|Blue tit|Buzzard|One buzzard weighs more than a hundred goldcrests. The others are tiny.
+Pip|Maggie|Polly|Rover|Pip is a sparrow, Maggie a magpie and Polly a parrot. Rover is a dog.
+Golden oriole|Greenfinch|Bullfinch|Butterfly|The butterfly flies too, but without feathers.
+Oak|Maple|Beech|Lily of the valley|Lily of the valley grows at their feet.
+Poppy|Cornflower|Daisy|Fern|The fern never has any flowers.
+Red deer|Reindeer|Elk|Wild boar|The wild boar has no antlers on its head.
+Lynx|Lion|Panther|Wolf|The wolf belongs to the dog family, the others are cats.
+Python|Adder|Boa|Slow worm|The slow worm is a lizard that has lost its legs.
+Butterfly|Dragonfly|Mosquito|Scorpion|The scorpion has no wings, and it has eight legs.
+Whale|Dolphin|Orca|Shark|The shark is a fish, the others are mammals.
+Crab|Lobster|Shrimp|Octopus|The octopus has no shell.
+Raspberry|Blackberry|Bilberry|Hazelnut|The hazelnut has a shell. The others stain your fingers.
+Lemon|Orange|Grapefruit|Banana|The banana is not a citrus fruit.
+Walnut|Almond|Hazelnut|Cherry|We eat the seed of the others. With the cherry, we eat the flesh.
+Tomato|Courgette|Aubergine|Carrot|The carrot is a root. The others are fruits, to a botanist.
+Mint|Thyme|Basil|Cinnamon|Cinnamon is a bark. With the others, we eat the leaves.
+Wheat|Rye|Oats|Lentils|The other three are cereals.
+Rain|Snow|Hail|Wind|Wind does not fall from the sky. Well, it does drop, but only when it stops.
+Cumulus|Cirrus|Stratus|Papyrus|Papyrus is a plant. The others are clouds.
+Lake|Pond|Pool|Hill|Nobody goes swimming in a hill.
+Granite|Marble|Slate|Ebony|Ebony is a wood, the others are rocks.
+Ruby|Sapphire|Emerald|Pearl|The pearl comes from an oyster, the others come out of the ground.
+Gold|Silver|Copper|Glass|The other three are metals.
+Saturn|Neptune|Mercury|Pluto|Since 2006, Pluto has been classed as a dwarf planet.
+Sun|Sirius|Betelgeuse|Venus|Venus is a planet. The others are stars.
+France|Spain|Italy|Africa|Africa is a continent, not a country.
+Alps|Pyrenees|Andes|Thames|The Thames runs down. The others go up.
+Nile|Danube|Amazon|Sahara|The Sahara is a desert. The Nile flows across it.
+Corsica|Sicily|Crete|Brittany|You can walk to Brittany without getting your feet wet.
+London|Berlin|Lisbon|Milan|The other three are capital cities.
+Japan|China|India|Peru|Peru is in South America, the others are in Asia.
+Marseille|Lyon|Lille|Geneva|Geneva is in Switzerland, the others are in France.
+Atlantic|Pacific|Arctic|Baltic|The Baltic is a sea. The others are oceans.
+Etna|Vesuvius|Stromboli|Matterhorn|The other three are volcanoes.
+Brazil|Argentina|Chile|Portugal|Portugal is in Europe.
+France|Belgium|Canada|Mexico|In Mexico, people speak Spanish. In the other three, French is an official language.
+Thames|Severn|Trent|Danube|The Danube never comes anywhere near England.
+Cornwall|Devon|Kent|Derbyshire|Derbyshire has no coast. The other three have plenty of beaches.
+Shakespeare|Molière|Chekhov|Vivaldi|Vivaldi wrote music, the others wrote plays.
+Piano|Organ|Harpsichord|Trumpet|The trumpet has no keyboard.
+Waltz|Tango|Samba|Sonata|You can dance the other three.
+Louis XIV|Henry VIII|Charles I|Napoleon|Napoleon was an emperor, the others were kings.
+Asterix|Tintin|Charlie Brown|Pinocchio|Pinocchio comes from an Italian novel, the others from comics.
+Cinderella|Puss in Boots|Bluebeard|Rapunzel|We know Rapunzel from the Brothers Grimm, the other three from Perrault.
+Zeus|Athena|Hermes|Cleopatra|Cleopatra was a real queen. The others are Greek gods.
+Matisse|Monet|Cézanne|Rodin|Rodin was above all a sculptor. The others were painters.
+Circle|Square|Oval|Cube|The cube has depth. The others lie flat on the page.
+Watercolour|Gouache|Pastel|Bolero|A bolero is for dancing, or for wearing.
+Fox|Crow|Tortoise|Unicorn|Aesop never gave the unicorn a part in his fables.
+3|6|9|10|Ten cannot be divided by three.
+12|24|36|40|Forty is not an exact number of dozens.
+11|22|33|46|The other three can be divided by eleven.
+2|4|8|15|The numbers double each time: 2, 4, 8, then 16.
+1|8|27|30|The other three are cubes: 1 × 1 × 1, 2 × 2 × 2 and 3 × 3 × 3.
+7|14|21|30|The other three are in the seven times table.
+121|232|454|123|The other three read the same in both directions.
+Four|Eight|Twelve|Fifteen|Fifteen is the only odd number.
+50|100|150|75|The other three end in a zero.
+Mouse|Goose|Tooth|House|One house, two houses. The others become mice, geese and teeth.
+Sheep|Deer|Salmon|Rabbit|One rabbit, two rabbits. The others stay the same in the plural.
+Sing|Fly|Swim|Walk|Walk simply becomes walked. The others change: sang, flew, swam.
+And|But|Or|With|With is a preposition. The others are conjunctions, which join things up.
+Quickly|Often|Never|Rapid|Rapid is an adjective. The others are adverbs.
+Parasol|Umbrella|Awning|Paradise|The other three shelter you. Paradise comes from an old Persian word, “walled garden”.
+Thermometer|Barometer|Speedometer|Kilometre|The other three are measuring instruments.
+Suitcase|Bookcase|Pillowcase|Staircase|You cannot put anything away in a staircase.
+Hammer|Saw|Screwdriver|Fork|The fork is kept in another drawer.
+Spade|Rake|Watering can|Vacuum cleaner|The vacuum cleaner never goes out into the garden.
+Bicycle|Scooter|Roller skates|Sledge|The sledge slides. The others roll.
+Woolly hat|Scarf|Mittens|Sandals|We put the sandals away when the other three come out.
+Drum|Cymbals|Triangle|Whistle|You blow a whistle. You strike the others.
+Butter|Cream|Cheese|Honey|Honey comes from bees. The others come from milk.
+Watch|Clock|Hourglass|Compass|The compass shows north, not the time.
+Wool|Silk|Cashmere|Cotton|Cotton comes from a plant, the others from an animal.
+Book|Newspaper|Letter|Radio|We listen to the radio. We read the others.
+Dawn|Daybreak|Sunrise|Dusk|Dusk is at the other end of the day.
+Century|Year|Month|Litre|The litre does not measure time.
+Femur|Tibia|Humerus|Biceps|The biceps is a muscle. The others are bones.
+Heart|Liver|Lung|Elbow|The other three are organs.
+Birch|Poplar|Willow|Rose bush|The rose bush is a shrub, the others are tall trees.
+Tadpole|Caterpillar|Maggot|Frog|The frog has finished changing. The others still have a transformation to come.
+Daffodil|Chick|Canary|Poppy|The poppy is red. The others are yellow.
+Pack ice|Glacier|Iceberg|Dune|The dune is made of sand, not ice.
+Beehive|Anthill|Termite mound|Spider’s web|A spider lives alone in its web. In the others, thousands live together.
+Lock|Bridge|Quay|Steeple|You will not find a steeple on the river.
+Sweet|Salty|Bitter|Rough|Rough is for your fingers to feel. The others are tastes.
+Laugh|Smile|Giggle|Sulk|You have to cheer up before you can join the others.
+Mallard|Teal|Eider|Coot|The coot is a cousin of the moorhen. The other three are ducks.
+Bee-eater|Kingfisher|Roller|Crow|The crow is black all over. The others are among Europe’s most colourful birds.
+Kestrel|Merlin|Hobby|Buzzard|The other three are falcons.
+Vulture|Condor|Lammergeier|Swan|The swan eats water plants. The others feed on dead animals.
+Penguin|Razorbill|Puffin|Flamingo|The flamingo does not wear black and white, and does not dive.
+Cockerel|Pheasant|Peacock|Swallow|The other three are cousins: they scratch the ground and fly very little.
+Talon|Claw|Hoof|Fin|The other three are found at the end of a leg.
+Neigh|Bray|Moo|Chirp|Birds chirp. The other sounds come from animals with hooves.
+Foal|Calf|Lamb|Vixen|The vixen is a grown-up fox. The others are young animals.
+Mare|Ewe|Sow|Ram|The ram is a male, the other three are females.
+Otter|Beaver|Coypu|Badger|The badger prefers the woods. The others live by the water.
+Hedgehog|Porcupine|Sea urchin|Mole|The mole is velvety soft, the others are prickly.
+Kangaroo|Koala|Wombat|Zebra|The zebra lives in Africa. The others are marsupials from Australia.
+Giraffe|Zebra|Hippopotamus|Tiger|The tiger lives in Asia, the other three in Africa.
+Camel|Alpaca|Llama|Giraffe|The other three belong to the same family, the camelids.
+Fir|Holly|Ivy|Lime tree|The lime tree loses its leaves in winter, the others stay green.
+Oak|Hazel|Walnut|Willow|The willow gives no acorns, no hazelnuts and no walnuts.
+Rose|Bramble|Thistle|Tulip|The tulip does not prickle.
+Sunflower|Dandelion|Buttercup|Poppy|The poppy is red, the others are yellow.
+Cornflower|Forget-me-not|Periwinkle|Daffodil|Three blue flowers, and a yellow one.
+Onion|Leek|Garlic|Carrot|The other three are close cousins, with a rather strong smell.
+Strawberry|Raspberry|Blackcurrant|Apricot|The apricot hides a big stone.
+Bread|Bun|Croissant|Yoghurt|The yoghurt does not come from the baker’s.
+Chair|Stool|Armchair|Wardrobe|Nobody sits on a wardrobe.
+Fork|Knife|Spoon|Plate|The other three are cutlery.
+Everest|Mont Blanc|Kilimanjaro|Amazon|The Amazon is a river, the others are mountains.
+Ottawa|Canberra|Brasília|New York|New York is huge, but it is not a capital city.
+Oslo|Stockholm|Copenhagen|Athens|The other three are Nordic capitals.
+Po|Tiber|Arno|Tagus|The Tagus flows through Spain and Portugal, the others through Italy.
+Burgundy|Brittany|Normandy|Bavaria|Bavaria is in Germany, the others are in France.
+Madagascar|Iceland|Cuba|Switzerland|Switzerland is not an island. It does not even have a sea.
+Portuguese|Spanish|Italian|Russian|The other three languages come from Latin.
+Euro|Dollar|Yen|Kilo|You cannot spend a kilo, only weigh it.
+Keats|Byron|Wordsworth|Elgar|Elgar was a composer, the others were poets.
+Picasso|Dalí|Miró|Monet|Monet was French, the other three were born in Spain.
+Harp|Guitar|Piano|Clarinet|The clarinet has no strings.
+Sonnet|Haiku|Limerick|Novel|The other three are kinds of poem.
+Comedy|Tragedy|Farce|Watercolour|A watercolour is painted, the others are acted.
+Thomson|Thompson|Calculus|Obelix|Obelix goes with Asterix. The others are friends of Tintin.
+Snowy|Dogmatix|Snoopy|Garfield|Garfield is a cat, the others are dogs.
+Nautilus|Titanic|Santa Maria|Concorde|Concorde flew, the others went to sea.
+Hamlet|Othello|Macbeth|Cyrano|Cyrano comes from Edmond Rostand, the others from Shakespeare.
+13|17|19|21|21 is 3 times 7. The others are prime numbers.
+1789|1830|1848|1969|Three years of revolution in France. In 1969, people walked on the Moon.
+One half|0.5|50%|0.25|0.25 is a quarter. The others all mean a half.
+Trio|Triangle|Tricycle|Quartet|In a quartet, you count up to four.
+Centimetre|Metre|Kilometre|Kilogram|The kilogram does not measure length.
+Cube|Sphere|Cylinder|Triangle|The triangle is flat, the others are solid shapes.
+Iron|Copper|Zinc|Quartz|Quartz is a mineral, the others are metals.
+Oxygen|Nitrogen|Helium|Mercury|Mercury is a liquid metal, the others are gases.
+Newton|Galileo|Marie Curie|Victor Hugo|Victor Hugo wrote novels, the others studied nature.
+Spades|Hearts|Clubs|Jacks|Jacks are picture cards, the others are suits.
+Rook|Bishop|Knight|Jack|The jack lives in a pack of cards, the others on a chessboard.
+Football|Handball|Basketball|Swimming|You can swim without a ball.
+Fencing|Judo|Boxing|Rowing|In rowing, you pull on an oar. In the other sports, you face an opponent.
+Hello|Good morning|Hi|Thank you|The other three are greetings.
+Happy|Cheerful|Glad|Cross|The other three are smiling.
+Rain|Reign|Rein|Ruin|The other three sound exactly the same.
+Two|Too|To|Toe|The other three sound exactly the same.
+Pair|Pear|Pare|Poor|The other three sound exactly the same.
+Sent|Scent|Cent|Sand|The other three sound exactly the same.
+Stop|Post|Spot|Step|The other three are spelt with exactly the same letters.
+We|You|They|The|“The” is an article, the others are pronouns.
+Knee|Knight|Knot|Kite|You can hear the k in kite, which is also a bird. In the others, it is silent.
+Wolf|Leaf|Loaf|Chief|One chief, two chiefs. The others become wolves, leaves and loaves.
+Owl|Howl|Growl|Bowl|The other three rhyme. Bowl rhymes with mole.
+English|French|Spanish|Belgian|In Belgium, people mostly speak Dutch and French. There is no Belgian language.
+Crocus|Snowdrop|Primrose|Dahlia|The dahlia waits for summer. The others come out as winter ends.
+Lizard|Snake|Tortoise|Salamander|The salamander is an amphibian, the others are reptiles.
+Crab|Shrimp|Woodlouse|Spider|The woodlouse really is a crustacean. The spider is not.
+Cricket|Cicada|Grasshopper|Butterfly|The butterfly does not sing. The others give concerts all summer long.
+Glow-worm|Ladybird|Scarab|Bumblebee|The bumblebee is a cousin of the honeybee. The others are beetles.
+Marmot|Hedgehog|Dormouse|Squirrel|The red squirrel stays active in winter, the others hibernate.
+Whale|Bat|Otter|Ostrich|The ostrich lays eggs. The others feed their young on milk.

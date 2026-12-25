@@ -11,7 +11,7 @@ import android.os.Looper;
 import android.view.*;
 import android.webkit.*;
 import android.widget.FrameLayout;
-import fr.buissonniere.jeux.MainActivity;
+import fr.linotte.jeux.MainActivity;
 import java.lang.reflect.Method;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -66,7 +66,7 @@ public class CoquilleTest {
     private static int cadre0(MainActivity a) { return cadre(a).getChildCount(); }
 
     @Test @Config(sdk = {24, 34}, qualifiers = "night") public void demarrage_sombre() throws Exception {
-        MainActivity a = Robolectric.buildActivity(MainActivity.class).setup().get(); assertEquals(true, pont(web(a), "nuit", null, null)); assertEquals(0xFF1E2B27, a.getColor(a.getResources().getIdentifier("page", "color", a.getPackageName()))); assertEquals("Buissonnière", a.getString(a.getApplicationInfo().labelRes));
+        MainActivity a = Robolectric.buildActivity(MainActivity.class).setup().get(); assertEquals(true, pont(web(a), "nuit", null, null)); assertEquals(0xFF1E2B27, a.getColor(a.getResources().getIdentifier("page", "color", a.getPackageName()))); assertEquals("Linotte", a.getString(a.getApplicationInfo().labelRes));
     }
 
     private static WebResourceRequest requete(final String u) {

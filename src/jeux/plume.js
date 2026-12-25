@@ -1,5 +1,5 @@
 import './plume.css';
-import {h,image,anime,sprite,svg} from '../noyau/dom.js'; import {son} from '../noyau/son.js'; import {piocher,lire,ecrire} from '../noyau/memoire.js'; import {OISEAUX,OISEAU} from '../donnees/oiseaux.js'; import {LOUPES,PROCHES} from '../donnees/loupes.js'; import {PLUMES} from '../donnees/plumes.js'; import {quizOiseaux,demoQuiz} from '../noyau/quizoiseaux.js'; import {voisins} from '../noyau/portraits.js';
+import {h,image,anime,sprite,svg,ANGLAIS} from '../noyau/dom.js'; import {son} from '../noyau/son.js'; import {piocher,lire,ecrire} from '../noyau/memoire.js'; import {OISEAUX,OISEAU} from '../donnees/oiseaux.js'; import {LOUPES,PROCHES} from '../donnees/loupes.js'; import {PLUMES} from '../donnees/plumes.js'; import {quizOiseaux,demoQuiz} from '../noyau/quizoiseaux.js'; import {voisins} from '../noyau/portraits.js';
 const MANCHE=()=>svg('<path d="M8 8 52 52" stroke="#5A3412" stroke-width="15" stroke-linecap="round"/><path d="M9 7 50 48" stroke="#A5703A" stroke-width="5" stroke-linecap="round"/><path d="M2 2 11 11" stroke="#C9A24B" stroke-width="11" stroke-linecap="round"/>','0 0 60 60','manche-pl');
 // La loupe posée sur une planche : on ne voit qu'un détail du plumage. Reculer agrandit le champ.
 function loupe(q){ const [x,y,r]=LOUPES[q.id][q.v||0], img=h('img',{src:image(q.id),alt:'Détail de plumage vu à la loupe',draggable:'false'}), repere=h('i.repere-pl'), verre=h('div.verre-pl',img,repere), el=h('div.loupe-pl',verre,MANCHE(),h('span.dit-pl',h('i'),'le détail vu à la loupe')); let recul=1,ouvert=false;
@@ -17,7 +17,7 @@ export function feuillePlume(p){ const img=h('img.vraie-pl',{src:`img/plumes/${p
 function herbier(q){ const p=PLUMES[q.id][q.f||0], F=feuillePlume(p), {el,etq}=F; let ouvert=false,vu=p.t?0:1; el.firstChild.alt='Plume trouvée';
   return {el,pose(){F.poser();requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('vive-pl')))},ranger:F.ranger,
     // Premier indice : la place de la plume sur l'oiseau, si on la connaît. Second : l'endroit où l'on croise l'oiseau.
-    indices:[{icone:'indice',nom:'Indice',f(b,dire){ if(ouvert||vu>1)return; son.crayon(); if(!vu++)dire(`C’est une plume *${p.t.slice(5).trim()}*.`); else {dire(`*${LIEU[OISEAU[q.id].milieu]}.*`);b.disabled=true} }}],
+    indices:[{icone:'indice',nom:'Indice',f(b,dire){ if(ouvert||vu>1)return; son.crayon(); if(!vu++)dire(`C’est une plume *${ANGLAIS?p.t.toLowerCase():p.t.slice(5).trim()}*.`); else {dire(`*${LIEU[OISEAU[q.id].milieu]}.*`);b.disabled=true} }}],
     reveler(){ ouvert=true; const o=sprite(q.id,{petit:false}); el.append(o); F.partager(.5); anime(o,[{opacity:0,transform:'translateX(30px)'},{opacity:1,transform:'none'}],420) }} }
 export default {
   enjeu:court=>court?'Quatre plumes :\nqui en reconnaît le plus gagne.':'Huit plumes, les mêmes pour vous deux.\nQui en reconnaît le plus gagne.',

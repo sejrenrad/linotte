@@ -73,7 +73,7 @@ L2|Quel petit animal se cache dans le mot « muscle » ?|Une souris|Un ver|Une p
 L2|Que voulait dire « formidable », autrefois ?|Qui fait peur|Très beau|Tout petit|Qui a une forme|On parlait d’une armée formidable. Personne n’avait envie d’applaudir.
 L1|Complète le proverbe : faute de grives, on mange des…|Merles|Cerises|Pigeons|Escargots|En clair : on se contente de ce qu’on a.
 L1|Complète le proverbe : une hirondelle ne fait pas…|Le printemps|Le nid|La pluie|Le voyage|On le trouve déjà chez Aristote, il y a plus de deux mille trois cents ans.
-L1|Que veut dire « avoir une tête de linotte » ?|Être tête en l’air|Avoir les cheveux courts|Chanter juste|Se lever tôt|La linotte est un petit oiseau chanteur, pas plus distrait qu’un autre.
+L1|Que veut dire « avoir une tête de linotte » ?|Être tête en l’air|Avoir les cheveux courts|Chanter juste|Se lever tôt|La linotte est un petit oiseau chanteur, pas plus distrait qu’un autre. Ce jeu porte son nom.
 L2|Qu’appelle-t-on « le chant du cygne » ?|Une dernière œuvre|Une chanson triste|Un appel au secours|Un air d’opéra|Dans l’Antiquité, on racontait que le cygne chantait merveilleusement avant de mourir.
 L2|Que veut dire « voler dans les plumes » de quelqu’un ?|L’attaquer brusquement|Lui prendre son oreiller|L’imiter|Le féliciter|Merles et rouges-gorges le font pour de vrai, au printemps.
 L1|Une famille « huppée », c’est une famille…|Riche|Nombreuse|Bruyante|Matinale|Comme l’oiseau qui porte fièrement sa huppe.
@@ -159,7 +159,7 @@ S1|Qu’est-ce qui soulève un cerf-volant ?|Le vent|Un gaz|Sa ficelle|Sa queue|
 S2|Quel est le nombre suivant : 1, 4, 9, 16… ?|25|20|24|32|Ce sont les carrés : 1 × 1, 2 × 2, 3 × 3, 4 × 4, 5 × 5.
 S1|En combien de triangles les deux diagonales partagent-elles un carré ?|Quatre|Deux|Six|Huit|Essaie en pliant une serviette en papier.
 S2|À quoi sert la rétine ?|À capter la lumière dans l’œil|À fermer les paupières|À produire les larmes|À colorer les yeux|L’image s’y forme à l’envers. Le cerveau s’en arrange : il sait où est le haut.
-L1|Que fait-on quand on fait l’école buissonnière ?|On se promène au lieu d’aller en classe|On étudie les buissons|On fait l’école à la maison|On plante des haies|L’expression a donné son nom à ce jeu.
+L1|Que fait-on quand on fait l’école buissonnière ?|On se promène au lieu d’aller en classe|On étudie les buissons|On fait l’école à la maison|On plante des haies|Autrefois, « buissonnière » voulait dire : qui se cache dans les buissons.
 L1|Que veut dire « prendre la mouche » ?|Se vexer d’un rien|Attraper froid|Partir très vite|Faire la chasse|Comme un animal piqué qui s’agite tout à coup.
 L1|Que veut dire « avoir des fourmis dans les jambes » ?|Sentir des picotements|Courir très vite|Porter des bas troués|Être affamé|Un nerf ou un vaisseau a été comprimé. Il suffit de bouger un peu.
 L1|Que veut dire « donner sa langue au chat » ?|Renoncer à deviner|Se taire toute la journée|Nourrir un animal|Dire un secret|On disait autrefois « jeter sa langue aux chiens ».

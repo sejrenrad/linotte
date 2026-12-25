@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Fabrique Buissonniere.apk à partir des sources. Sans Gradle : aapt2, javac, d8, zipalign, apksigner.
+# Fabrique Linotte.apk à partir des sources. Sans Gradle : aapt2, javac, d8, zipalign, apksigner.
 #   ./build.sh            (SDK Android cherché dans $ANDROID_HOME, sinon dans ../android-sdk)
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -18,8 +18,8 @@ javac -nowarn -encoding UTF-8 -source 8 -target 8 -Xlint:-options -bootclasspath
 # Clé de signature : créée une fois, à garder (sans elle, impossible de mettre à jour le jeu déjà installé).
 C=android/cle; if [ ! -f "$C/buissonniere.jks" ]; then echo "· Nouvelle clé de signature dans $C"; mkdir -p "$C"; chmod 700 "$C"
   head -c 24 /dev/urandom | base64 | tr -dc 'A-Za-z0-9' | head -c 24 > "$C/mot-de-passe.txt"; chmod 600 "$C/mot-de-passe.txt"
-  keytool -genkeypair -keystore "$C/buissonniere.jks" -storetype PKCS12 -storepass:file "$C/mot-de-passe.txt" -alias buissonniere -keyalg RSA -keysize 3072 -validity 20000 -dname "CN=Buissonniere" 2>/dev/null; chmod 600 "$C/buissonniere.jks"; fi
+  keytool -genkeypair -keystore "$C/buissonniere.jks" -storetype PKCS12 -storepass:file "$C/mot-de-passe.txt" -alias buissonniere -keyalg RSA -keysize 3072 -validity 20000 -dname "CN=Linotte" 2>/dev/null; chmod 600 "$C/buissonniere.jks"; fi
 echo "· Signature";  "$BT/zipalign" -f -p 4 "$S/base.apk" "$S/aligne.apk"
-"$BT/apksigner" sign --ks "$C/buissonniere.jks" --ks-pass "file:$C/mot-de-passe.txt" --ks-key-alias buissonniere --out Buissonniere.apk "$S/aligne.apk"; rm -f Buissonniere.apk.idsig
-"$BT/apksigner" verify --min-sdk-version 24 Buissonniere.apk; "$BT/zipalign" -c -p 4 Buissonniere.apk
-echo "Terminé : $PWD/Buissonniere.apk ($(du -h Buissonniere.apk | cut -f1))"
+"$BT/apksigner" sign --ks "$C/buissonniere.jks" --ks-pass "file:$C/mot-de-passe.txt" --ks-key-alias buissonniere --out Linotte.apk "$S/aligne.apk"; rm -f Linotte.apk.idsig
+"$BT/apksigner" verify --min-sdk-version 24 Linotte.apk; "$BT/zipalign" -c -p 4 Linotte.apk
+echo "Terminé : $PWD/Linotte.apk ($(du -h Linotte.apk | cut -f1))"

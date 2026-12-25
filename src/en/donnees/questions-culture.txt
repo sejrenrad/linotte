@@ -1,0 +1,387 @@
+G1|Which is the longest river in Europe?|The Volga|The Danube|The Rhine|The Thames|It flows some 3,500 kilometres through Russia, down to the Caspian Sea.
+G2|What is the capital of Australia?|Canberra|Sydney|Melbourne|Perth|A city built on purpose, to settle the argument between Sydney and Melbourne.
+G1|What is the capital of Canada?|Ottawa|Toronto|Montreal|Vancouver|Yet Toronto and Montreal are both much bigger.
+G2|What is the capital of Turkey?|Ankara|Istanbul|Izmir|Antalya|It took over from Istanbul in 1923.
+G1|Which is the smallest country in the world?|Vatican City|Monaco|San Marino|Malta|Less than half a square kilometre, right in the heart of Rome.
+G1|Which is the largest country in the world?|Russia|Canada|China|The United States|It stretches across eleven time zones.
+G1|Which is the largest ocean?|The Pacific|The Atlantic|The Indian Ocean|The Arctic Ocean|It is bigger than all the land on Earth put together.
+G2|Which is the largest desert in the world, cold ones included?|Antarctica|The Sahara|The Gobi|The Atacama|A desert is a place where almost no rain or snow falls. The Sahara is the largest hot one.
+G1|Which is the highest mountain in Africa?|Kilimanjaro|Mount Kenya|Toubkal|Mount Cameroon|5,895 metres, with snow at the top, very close to the Equator.
+G1|In which country is Machu Picchu?|Peru|Mexico|Chile|Bolivia|The Inca city sits more than 2,400 metres up.
+G2|Which country does Easter Island belong to?|Chile|France|Peru|New Zealand|Yet it lies more than 3,500 kilometres off the Chilean coast.
+G2|Which country is completely surrounded by South Africa?|Lesotho|Eswatini|Botswana|Namibia|A mountain kingdom: every bit of it lies more than 1,000 metres up.
+G1|Which is the largest island in the world?|Greenland|Madagascar|Borneo|Iceland|Australia is bigger, but it counts as a continent.
+G2|Which is the largest island in the Mediterranean?|Sicily|Corsica|Sardinia|Cyprus|Sardinia comes a close second, and Corsica fourth.
+G1|Which river flows through Vienna, Budapest and Belgrade?|The Danube|The Rhine|The Volga|The Elbe|It rises in the Black Forest and ends in the Black Sea, among the pelicans.
+G2|Which country has the most people?|India|China|The United States|Indonesia|It overtook China in 2023.
+G1|Which language is spoken in Brazil?|Portuguese|Spanish|Brazilian|Italian|No other country has as many Portuguese speakers.
+G2|Which is the highest mountain in South America?|Aconcagua|Chimborazo|Cotopaxi|Huascarán|6,961 metres, in Argentina. No mountain outside Asia is higher.
+G2|Which is the highest mountain in North America?|Denali|Mount Logan|Pico de Orizaba|Mount Rainier|6,190 metres, in Alaska. Its name means something like “the tall one”.
+G1|On which island is Mount Etna?|Sicily|Sardinia|Crete|Malta|It is one of the most active volcanoes in the world. Vines grow on its slopes all the same.
+G1|Which city is known as the Big Apple?|New York|Chicago|Boston|Los Angeles|A reporter made the nickname popular in the 1920s, writing about horse racing.
+G1|Which country is known as the Land of the Rising Sun?|Japan|China|South Korea|Thailand|Seen from China, that is indeed where the sun comes up.
+G1|How many states are there in the United States?|Fifty|Forty-eight|Thirteen|Fifty-two|One for each star on the flag. The thirteen stripes stand for the first colonies.
+G2|Which country has a flag that is neither a rectangle nor a square?|Nepal|Switzerland|Bhutan|Sri Lanka|Two triangles, one above the other, like the peaks of the Himalayas.
+G1|Which strait do storks cross between Spain and Morocco?|Gibraltar|The Bosphorus|The Strait of Dover|The Bering Strait|Only fourteen kilometres at its narrowest. When you glide, that matters.
+G2|What is the capital of New Zealand?|Wellington|Auckland|Christchurch|Queenstown|Auckland has more people, but Wellington is in the middle of the country.
+G2|Which is the deepest lake in the world?|Lake Baikal|Lake Geneva|Lake Tanganyika|Lake Superior|Over 1,600 metres deep. It holds about a fifth of the world’s unfrozen fresh surface water.
+G1|Which city lies on two continents?|Istanbul|Cairo|Athens|Moscow|Cross a bridge, and you go from Europe to Asia.
+G2|Apart from Vatican City, which small country is entirely surrounded by Italy?|San Marino|Monaco|Andorra|Liechtenstein|It says it is the oldest republic in the world.
+G1|What is the capital of Morocco?|Rabat|Casablanca|Marrakesh|Fez|Casablanca is bigger, but the government sits in Rabat.
+G2|Which country is Zanzibar part of?|Tanzania|Kenya|Mozambique|Madagascar|Its islands are famous for cloves. The “zan” in the country’s name comes from there.
+G1|Which country grows the most coffee?|Brazil|Colombia|Italy|Ethiopia|About a third of the world’s coffee. The plant itself comes from Ethiopia.
+G2|Which mountains are said to separate Europe from Asia?|The Urals|The Carpathians|The Alps|The Himalayas|A very old range, more than two thousand kilometres long.
+G2|Which country do the Galápagos Islands belong to?|Ecuador|Peru|Costa Rica|Chile|Darwin brought back birds whose beaks changed from one species to the next.
+G1|Reykjavik is the capital of which country?|Iceland|Finland|Norway|Greenland|Most of the city is heated by hot water from under the ground.
+G1|Which river flows through Cairo?|The Nile|The Niger|The Congo|The Euphrates|The ancient Egyptians lived to the rhythm of its floods.
+G2|Which country has Vilnius as its capital?|Lithuania|Latvia|Estonia|Slovenia|From north to south: Estonia, Latvia, Lithuania. Alphabetical order helps.
+G2|Which is the highest waterfall in the world?|Angel Falls|Niagara Falls|Victoria Falls|Iguazú Falls|In Venezuela: almost a thousand metres. The water is nearly mist by the time it lands.
+H1|In which year was the Bastille stormed?|1789|1799|1815|1715|On 14 July. There were only seven prisoners left inside.
+H1|Who became Emperor of the French in 1804?|Napoleon|Louis XVI|Charlemagne|Louis-Philippe|He put the crown on his head himself.
+H2|Which of these is closest in time to Cleopatra?|The first Moon landing|The Great Pyramid|The first pharaohs|The invention of writing|She lived about 2,000 years before us, but some 2,500 years after the Great Pyramid.
+H1|Who was the first person to walk on the Moon?|Neil Armstrong|Yuri Gagarin|Buzz Aldrin|Michael Collins|In July 1969. Buzz Aldrin climbed down the ladder shortly after him.
+H1|In which year did the Berlin Wall fall?|1989|1979|1961|1999|It had stood for twenty-eight years.
+H1|Who printed Europe’s first great Bible, around 1455?|Gutenberg|Copernicus|Erasmus|Leonardo da Vinci|Movable type already existed in China and Korea.
+H2|In which year did women in France win the right to vote?|1944|1918|1936|1968|They voted for the first time in the spring of 1945.
+H1|Which king was known as the Sun King?|Louis XIV|Henry IV|Francis I|Louis XVI|He reigned over France for seventy-two years, a record.
+H2|How many years did the Hundred Years’ War last?|116|100|90|140|From 1337 to 1453, with some long breaks.
+H1|Who crossed the Alps with elephants?|Hannibal|Julius Caesar|Alexander the Great|Attila|In 218 BC, to take Rome by surprise.
+H1|Which Roman town did Vesuvius bury in AD 79?|Pompeii|Naples|Ostia|Syracuse|The ash preserved everything, even the loaves in the ovens.
+H1|Which scientist won two Nobel Prizes?|Marie Curie|Ada Lovelace|Rosalind Franklin|Jane Goodall|Physics in 1903, chemistry in 1911. No one else has won in two different sciences.
+H2|Roughly how old are the cave paintings at Lascaux, in France?|20,000 years|2,000 years|5,000 years|200,000 years|Horses, bulls and stags, painted by the light of small lamps burning animal fat.
+H1|Why did the cockerel become a symbol of France?|A Latin pun|Napoleon bred them|One woke up all of Paris|Louis XIV adored them|Gallus means both “cockerel” and “Gaul”. Napoleon, for his part, preferred the eagle.
+H2|In legend, which birds saved Rome from a night attack?|The geese of the Capitol|The eagles of the legions|The pigeons of the Forum|The market cockerels|Their honking raised the alarm as the Gauls were climbing up, around 390 BC.
+H2|Which bird carried messages during the First World War?|The pigeon|The raven|The falcon|The gull|In 1916, Vaillant, the last pigeon in Fort Vaux, near Verdun, carried the garrison’s call for help.
+H2|Which bird goes with the goddess Athena?|The owl|The eagle|The peacock|The swan|You can still see it on Greek one-euro coins.
+H2|Which birds brought news to the Norse god Odin?|Two ravens|Two eagles|Two swans|Two owls|Huginn and Muninn, “thought” and “memory”. Every day, they told him about the world.
+H2|The Eiffel Tower was due to come down after twenty years. What saved it?|It made a good aerial|It was too heavy|Everyone forgot|The king said no|The new wireless telegraph needed height.
+H1|Who led French troops to Orléans as a teenager, saying she heard voices?|Joan of Arc|Marie Antoinette|Eleanor of Aquitaine|Catherine de’ Medici|In 1429. A few weeks later, she stood by the king at his coronation in Reims.
+H1|Which French king had the Château de Chambord built?|Francis I|Louis XIV|Henry II|Charles V|He spent only a few weeks there in his whole life.
+H2|What did the Rosetta Stone help people to read?|Hieroglyphs|Latin|Runes|Greek|It has the same text in three scripts. Champollion found the key in 1822.
+H2|Which Viking is said to have reached North America around the year 1000?|Leif Erikson|Harald Bluetooth|Ragnar Lothbrok|Rollo|Remains of Norse houses have been found in Newfoundland.
+H1|On which day of the year 800 was Charlemagne crowned emperor?|Christmas Day|Easter Sunday|Midsummer’s Day|New Year’s Day|In Rome, by Pope Leo III.
+H1|Where were the ancient Olympic Games held?|Olympia|Athens|Sparta|Rome|The winners were given a crown of wild olive.
+H2|What did the sans-culottes of the French Revolution wear?|Trousers|Skirts|Dresses|Armour|Culottes, tight breeches that stop at the knee, were for noblemen.
+H2|Who completed the first voyage around the world, in 1522?|Elcano and his crew|Christopher Columbus|Vasco da Gama|James Cook|Magellan led the expedition but died on the way. Eighteen men came home on the last ship.
+H1|Which people gave Normandy its name?|The Vikings|The Romans|The Gauls|The Celts|They were the Northmen, or Normans. In 911, their chief Rollo was given land around Rouen.
+H1|Whose tomb was found almost untouched in Egypt in 1922?|Tutankhamun’s|Cleopatra’s|Ramesses II’s|Khufu’s|After years of digging, Howard Carter’s team found a first step in the sand.
+H2|Who flew in the hot-air balloon launched at Versailles in September 1783?|A sheep, a duck and a cock|The king and queen|Two dogs and a cat|The Montgolfier brothers|All three landed alive. Two months later, two men made the first free flight.
+H1|Who was the first to fly an aeroplane across the English Channel?|Louis Blériot|Charles Lindbergh|Orville Wright|Amelia Earhart|In 1909, in just over half an hour.
+H2|In which year did France abolish slavery for good?|1848|1789|1802|1914|It had been abolished once before, in 1794, but Bonaparte brought it back.
+H1|Which explorer reached the Caribbean in 1492?|Christopher Columbus|Ferdinand Magellan|Marco Polo|Jacques Cartier|To the end of his days, he believed he had reached Asia.
+H2|Which animal did the Egyptians link with the god Thoth?|The ibis|The cat|The crocodile|The scarab beetle|Thoth was the god of writing and knowledge.
+A1|In the fable of the raven and the fox, what does the raven drop?|A cheese|A walnut|A worm|A cherry|The fox only had to ask for a song. Old Raven would rather not discuss it.
+A1|Who painted the Mona Lisa?|Leonardo da Vinci|Michelangelo|Raphael|Botticelli|He kept it with him until the end of his life, in France.
+A1|Who painted The Starry Night?|Vincent van Gogh|Claude Monet|Paul Cézanne|Paul Gauguin|It was the view from his window in Saint-Rémy-de-Provence, with a village added.
+A2|In which city is the Prado museum?|Madrid|Lisbon|Barcelona|Seville|You can see an astonishing concert of birds there, painted by Snyders.
+A1|In The Little Prince, what does the prince ask the pilot to draw?|A sheep|A rose|A planet|A star|The drawing he likes best, in the end, is a picture of a box.
+A1|Who composed The Four Seasons?|Vivaldi|Mozart|Bach|Rossini|In Spring, the violins sing like birds.
+A1|Who composed Swan Lake?|Tchaikovsky|Beethoven|Chopin|Ravel|The first night, in 1877, did not go down very well. Success came later.
+A2|Who composed The Firebird?|Stravinsky|Debussy|Prokofiev|Berlioz|This ballet made him famous in Paris in 1910. He was twenty-eight.
+A2|Which composer wrote down birdsong all his life?|Olivier Messiaen|Erik Satie|Georges Bizet|Camille Saint-Saëns|He turned it into a Catalogue of Birds for piano, almost three hours long.
+A1|In Peter and the Wolf, which instrument plays the bird?|The flute|The oboe|The bassoon|The French horn|The oboe plays the duck, and the bassoon plays the grandfather.
+A1|Who drew the famous dove of peace in 1949?|Pablo Picasso|Salvador Dalí|Henri Matisse|Joan Miró|That same year, he named his daughter Paloma: “dove” in Spanish.
+A1|Who sculpted The Thinker?|Auguste Rodin|Camille Claudel|Alberto Giacometti|Michelangelo|He was first meant to be the poet Dante.
+A1|Which artist spent years painting his water lilies?|Claude Monet|Edgar Degas|Édouard Manet|Auguste Renoir|About 250 pictures, all born from the pond in his garden at Giverny.
+A1|What is the name of the captain of the Nautilus?|Nemo|Ahab|Haddock|Hook|In Latin, nemo means “nobody”.
+A2|Which bird tells Romeo and Juliet that morning has come?|The lark|The nightingale|The cockerel|The blackbird|Juliet would rather believe it is still the nightingale, the bird of the night.
+A1|Who directed the film The Birds, in 1963?|Alfred Hitchcock|François Truffaut|Orson Welles|Steven Spielberg|It has no musical score, only bird cries, many of them electronic.
+A1|In Coleridge’s poem, which bird does the Ancient Mariner shoot?|An albatross|A gull|A raven|A pelican|A very bad idea: the wind drops, and the whole crew blames him.
+A1|Which poet wrote “Hope is the thing with feathers”?|Emily Dickinson|Sylvia Plath|Robert Frost|Walt Whitman|In her poem, hope perches in the soul and never stops singing.
+A1|How many strings does a violin have?|Four|Five|Six|Eight|G, D, A, E. A classical guitar has six.
+A2|How many keys does a piano usually have?|88|76|100|64|52 white ones and 36 black ones.
+A2|Which movement owes its name to a painting by Monet?|Impressionism|Cubism|Romanticism|Surrealism|The painting was Impression, Sunrise. A critic made fun of it, and the name stuck.
+A1|Who wrote The Ugly Duckling?|Hans Christian Andersen|Charles Perrault|The Brothers Grimm|Beatrix Potter|Andersen said it was, in a way, his own story.
+A1|Which instrument does Sherlock Holmes play?|The violin|The piano|The flute|The harp|Often at odd hours. Poor Watson is very patient.
+A1|Which little cake brings back memories in Proust’s great novel?|A madeleine|A macaron|An éclair|A meringue|Dipped in tea, one winter’s day.
+A1|What does Don Quixote fight?|Windmills|Dragons|Bears|Pirates|He takes them for giants. Sancho did try to warn him.
+A2|Who painted The Kiss, shining with gold leaf?|Gustav Klimt|Egon Schiele|Edvard Munch|Marc Chagall|His father was a gold engraver.
+A2|Who made The Great Wave off Kanagawa?|Hokusai|Hiroshige|Utamaro|Kurosawa|Look closely: the little triangle in the distance is Mount Fuji.
+A2|How many lines are there in a limerick?|Five|Four|Eight|Fourteen|Edward Lear wrote some two hundred. In one, birds nest in an old man’s beard.
+A1|What is a haiku?|A very short Japanese poem|A dance|A miniature tree|A rice dish|Three lines, often a season, sometimes a bird.
+A1|In Hansel and Gretel, what happens to the trail of breadcrumbs?|Birds eat it|The rain washes it away|The witch sweeps it up|It turns to gold|The time before, Hansel had used white pebbles. Much safer.
+A1|In Japanese tradition, which paper bird should you fold a thousand times?|The crane|The swan|The stork|The sparrow|Legend promises a wish to anyone who gets to the end.
+A2|What does “Piaf”, the singer Édith Piaf’s stage name, mean?|Sparrow|Warbler|Nightingale|Song|It is Paris slang. She was less than one metre fifty tall.
+A2|What is Papageno’s job in The Magic Flute?|He catches birds|He makes flutes|He keeps sheep|He bakes bread|He even wears a costume made of feathers.
+A2|Which letter never appears in A Void, a novel by Georges Perec?|E|S|T|N|Three hundred pages without it in French, and then again in the English translation.
+A1|What does a luthier make?|Stringed instruments|Beds|Chandeliers|Books|The word comes from the lute, a very old instrument shaped like half a pear.
+A2|What does singing “a cappella” mean?|Without instruments|Very loudly|In a round|In Latin|It is Italian for “in the style of the chapel”.
+A2|Who designed the glass pyramid at the Louvre?|I. M. Pei|Le Corbusier|Jean Nouvel|Gustave Eiffel|It opened in 1989 to loud complaints. Now almost everyone likes it.
+A1|Who wrote Les Misérables?|Victor Hugo|Émile Zola|Honoré de Balzac|Alexandre Dumas|He wrote a good part of it in exile, on the island of Guernsey.
+A2|In which city can you see The Lady and the Unicorn tapestries?|Paris|Brussels|London|Florence|At the Cluny Museum. Look for the birds: there is a heron, a magpie and even a parakeet.
+G1|Which is the highest mountain in the Alps?|Mont Blanc|The Matterhorn|Monte Rosa|The Eiger|A little over 4,800 metres. Its exact height changes with the snow.
+G1|Which river flows through Paris?|The Seine|The Loire|The Rhône|The Rhine|Notre-Dame stands on an island in the middle of it.
+G1|Which river runs through the Grand Canyon?|The Colorado|The Mississippi|The Rio Grande|The Missouri|It has been carving the rock for some five or six million years.
+G1|What is the capital of Portugal?|Lisbon|Porto|Madrid|Coimbra|Built on hills, beside the river Tagus.
+G2|What is the capital of Brazil?|Brasília|Rio de Janeiro|São Paulo|Salvador|It opened in 1960. From the sky, its plan looks like a plane, or a bird.
+G2|Which city is home to the Swiss government?|Bern|Geneva|Zurich|Lausanne|Its emblem is a bear.
+G2|What is the capital of Vietnam?|Hanoi|Ho Chi Minh City|Hue|Bangkok|It is often called the city of lakes.
+G1|What is the capital of India?|New Delhi|Mumbai|Kolkata|Jaipur|It is part of the huge urban area of Delhi.
+G2|What is the capital of Kenya?|Nairobi|Mombasa|Kampala|Dakar|A national park with lions and giraffes begins at the edge of the city.
+G1|What is the capital of Senegal?|Dakar|Bamako|Abidjan|Saint-Louis|It is also one of the westernmost cities in Africa.
+G1|What is the capital of Denmark?|Copenhagen|Oslo|Stockholm|Helsinki|A little bronze mermaid watches the sea there.
+G2|What is the capital of Norway?|Oslo|Bergen|Copenhagen|Reykjavik|Bergen, near the fjords, is the country’s second city.
+G2|What is the capital of Madagascar?|Antananarivo|Toamasina|Port Louis|Nairobi|The locals call it Tana.
+G2|What is the capital of Mongolia?|Ulaanbaatar|Beijing|Astana|Seoul|It is one of the coldest capitals in the world.
+G1|In which ocean is the island of Réunion?|The Indian Ocean|The Atlantic|The Pacific|The Arctic Ocean|East of Madagascar, with one of the most active volcanoes in the world.
+G1|What is the capital of Cuba?|Havana|Kingston|San Juan|Santo Domingo|American cars from the 1950s still drive along its seafront.
+G1|Which island is known as the Emerald Isle?|Ireland|Iceland|Jersey|Corsica|Plenty of rain, plenty of grass and, they say, forty shades of green.
+G1|How many countries have been in the European Union since 2020?|27|15|32|50|There were six at the very start, in 1957.
+G2|Which country has the longest coastline in the world?|Canada|Australia|Russia|Chile|Thanks to its tens of thousands of islands.
+G1|Which desert covers the north of Africa?|The Sahara|The Gobi|The Kalahari|The Atacama|Six thousand years ago, it had lakes, hippos and crocodiles.
+G1|Which river flows through Peru and Brazil?|The Amazon|The Nile|The Mississippi|The Ganges|No other river pours so much water into the sea.
+G2|In which country is Timbuktu?|Mali|Morocco|Niger|Egypt|Thousands of ancient manuscripts are kept there.
+G1|In which country does the Taj Mahal stand?|India|Iran|Turkey|China|An emperor had it built in the 17th century, in memory of his wife.
+G1|In which country can you visit the temples of Angkor?|Cambodia|Laos|Japan|Nepal|Their outline appears on the country’s flag.
+G2|In which country is the rose-red city of Petra?|Jordan|Egypt|Lebanon|Greece|Its great fronts are carved straight into the cliff.
+G1|In which city does the Sagrada Família stand?|Barcelona|Madrid|Rome|Lisbon|Work began in 1882. Gaudí took over the following year.
+G1|Which canal links the Mediterranean to the Red Sea?|The Suez Canal|The Panama Canal|The Grand Canal|The Corinth Canal|It saves ships from going all the way around Africa.
+G1|Which canal links the Atlantic to the Pacific?|The Panama Canal|The Suez Canal|The Kiel Canal|The Grand Canal|Locks lift the ships up to a lake, twenty-six metres above the sea.
+G2|Which strait separates Asia from America?|The Bering Strait|Gibraltar|The Strait of Magellan|The Bosphorus|It is only about eighty-five kilometres wide.
+G2|Which country takes its name from the Latin word for silver?|Argentina|Chile|Colombia|Bolivia|Explorers had heard tales of a mountain of silver, somewhere up the river.
+G2|How many countries share a border with Germany?|Nine|Five|Seven|Twelve|Denmark, Poland, Czechia, Austria, Switzerland, France, Luxembourg, Belgium, the Netherlands.
+G1|In which city does the statue of Christ the Redeemer stand?|Rio de Janeiro|São Paulo|Buenos Aires|Mexico City|Thirty metres tall, on top of a mountain that overlooks the bay.
+G1|In which city is Red Square?|Moscow|Beijing|Prague|Warsaw|In old Russian, the word for “red” also meant “beautiful”.
+G1|Which city is famous for its canals, its bicycles and Anne Frank’s house?|Amsterdam|Brussels|Copenhagen|Hamburg|It is said to have more bicycles than people.
+G1|In which city does the Burj Khalifa skyscraper stand?|Dubai|Doha|Kuala Lumpur|Shanghai|828 metres. Watch the sunset from the ground, take the lift, and see it again from the top.
+G1|Which country has Europe’s tallest sand dune, the Dune of Pilat?|France|Spain|Portugal|Denmark|It is about a hundred metres high and creeps a little further into the forest every year.
+G1|In which country is Loch Ness?|Scotland|Ireland|Wales|Norway|It is over two hundred metres deep: plenty of room to hide.
+G1|Which is the highest mountain in Japan?|Mount Fuji|Everest|Etna|Kilimanjaro|It is a volcano. It last erupted in 1707.
+G1|Which is the highest mountain in the world?|Everest|K2|Mont Blanc|Aconcagua|8,849 metres above the sea, between Nepal and China.
+G2|Which is the largest lake in the world?|The Caspian Sea|Lake Victoria|Lake Baikal|Lake Superior|It is called a sea and its water is salty, but it is not connected to any ocean.
+G1|Which two countries share Lake Geneva?|France and Switzerland|France and Italy|Switzerland and Austria|Switzerland and Germany|In the middle, it is more than three hundred metres deep.
+G2|Which is the smallest ocean?|The Arctic|The Indian Ocean|The Atlantic|The Pacific|A good part of it is covered with sea ice.
+G1|Which imaginary line divides the Earth into north and south?|The Equator|The Prime Meridian|The Tropic of Cancer|The Arctic Circle|It is about 40,000 kilometres long.
+G2|Where does the line of zero longitude pass?|Greenwich|Paris|New York|Tokyo|It is a part of London. For a long time, Paris had a rival line of its own.
+G1|Which leaf is on the flag of Canada?|A maple leaf|An oak leaf|A clover leaf|A fern|The famous syrup is made from the sap of the same tree.
+G1|Which tree is on the flag of Lebanon?|A cedar|An olive tree|A palm tree|A fir|Some of the country’s cedars are more than a thousand years old.
+G2|What is the eagle on the Mexican flag holding?|A snake|A sword|A fish|An olive branch|In Aztec legend, it showed people where to build their city, now Mexico City.
+G1|Which Italian city is built on more than a hundred small islands?|Venice|Naples|Florence|Milan|It rests on millions of wooden piles, driven deep into the mud.
+G2|Which African country has the most people?|Nigeria|Egypt|Ethiopia|South Africa|More than two hundred million people live there.
+G1|Which is the largest tropical forest in the world?|The Amazon|The Congo rainforest|The Black Forest|The Borneo rainforest|It spreads over nine countries and territories.
+G2|Which waterfall is known as “the smoke that thunders”?|Victoria Falls|Niagara Falls|Iguazú Falls|Angel Falls|Between Zambia and Zimbabwe. Its cloud of spray can be seen from very far away.
+G1|Which river flows through London?|The Thames|The Rhine|The Tiber|The Danube|One of its bridges still raises both arms to let ships through.
+G2|Which river flows through Rome?|The Tiber|The Po|The Arno|The Thames|In legend, Romulus and Remus were found on its bank.
+G1|Which river runs from the Swiss Alps to the Dutch coast?|The Rhine|The Moselle|The Danube|The Elbe|On the way, it passes vineyards, castles and the city of Cologne.
+G2|Which country has the most time zones?|France|Russia|The United States|China|Twelve, thanks to its overseas territories.
+G2|In which country is Cappadocia, with its “fairy chimneys”?|Turkey|Greece|Iran|Spain|For centuries, people there kept pigeons in houses carved out of the rock.
+G2|Where are the Faroe Islands?|In the North Atlantic|In the Black Sea|In the Mediterranean|In the South China Sea|Hundreds of thousands of puffins nest there, between Scotland and Iceland.
+G1|Which ocean do you cross to fly from Paris to New York?|The Atlantic|The Pacific|The Indian Ocean|The Southern Ocean|It gets a few centimetres wider every year, about as fast as your nails grow.
+G2|Which sea is so salty that you float without swimming?|The Dead Sea|The Baltic Sea|The North Sea|The Black Sea|Its shore is also the lowest in the world, more than four hundred metres below sea level.
+H1|What did people mostly go to see at the Colosseum?|Gladiator fights|Boat races|Shakespeare plays|Coronations|It could hold about fifty thousand people.
+H1|Which people did Genghis Khan lead?|The Mongols|The Huns|The Persians|The Vikings|Under his grandsons, their empire stretched from Korea to the edge of Europe.
+H2|Which conqueror had Aristotle as his teacher?|Alexander the Great|Julius Caesar|Hannibal|Genghis Khan|He was about thirteen when the lessons began. At twenty, he was king of Macedon.
+H1|Which of these is an old name for Istanbul?|Constantinople|Carthage|Alexandria|Babylon|And before that, it was Byzantium. One city, three names.
+H1|Which country did the samurai come from?|Japan|China|Korea|Mongolia|Many of these warriors also practised poetry, calligraphy and the tea ceremony.
+H2|Which German monk launched the Reformation in 1517?|Martin Luther|John Calvin|Erasmus|Thomas More|He is said to have nailed his 95 theses to a church door in Wittenberg.
+H1|On which day do people remember the armistice of 1918?|11 November|8 May|14 July|1 January|Its flower is the poppy in Britain and Canada, and the cornflower in France.
+H1|Who called on the French to keep fighting, from London, on 18 June 1940?|Charles de Gaulle|Jean Moulin|Winston Churchill|Philippe Pétain|He spoke on BBC radio. Very few people heard him that evening.
+H1|Who spent 27 years in prison before becoming president of South Africa?|Nelson Mandela|Desmond Tutu|Kofi Annan|Steve Biko|He was elected in 1994, aged seventy-five.
+H1|Who invented writing in raised dots for blind people?|Louis Braille|Gutenberg|Champollion|Samuel Morse|He was only about fifteen.
+H1|Which king of England had six wives?|Henry VIII|Charles I|Richard the Lionheart|George V|He also broke with the Pope so that he could marry again.
+H1|Which queen reigned over the United Kingdom for seventy years?|Elizabeth II|Victoria|Anne|Mary, Queen of Scots|From 1952 to 2022.
+H2|Which queen was called the grandmother of Europe?|Victoria|Elizabeth I|Catherine the Great|Marie Antoinette|Her grandchildren sat on several thrones, from Spain to Russia.
+H1|What were the pyramids of Giza?|Tombs|Granaries|Lighthouses|Prisons|The Great Pyramid was the tallest building in the world for more than 3,000 years.
+H2|Who sailed from Europe to India in 1498?|Vasco da Gama|Marco Polo|Jacques Cartier|James Cook|He went around Africa, by the Cape of Good Hope.
+H2|Which explorer gave his first name to America?|Amerigo Vespucci|Christopher Columbus|Vasco da Gama|Ferdinand Magellan|A mapmaker working in eastern France wrote the name on a map in 1507.
+H2|Which Frenchman sailed up the St Lawrence River in 1535?|Jacques Cartier|La Salle|La Pérouse|Bougainville|He got as far as the place where Montreal stands today.
+H1|What story does the Bayeux Tapestry tell?|The conquest of England|The life of Jesus|The French Revolution|A journey to China|It is really a piece of embroidery, almost seventy metres long.
+H2|What was “Brumaire” during the French Revolution?|An autumn month|A law|A prison|A garment|The name means “misty”. There was also a month of snow, one of rain and one of fruit.
+H1|Who was the first human in space?|Yuri Gagarin|Neil Armstrong|Buzz Aldrin|John Glenn|On 12 April 1961, for one trip around the Earth in a little under two hours.
+H2|Who was the first woman in space?|Valentina Tereshkova|Mae Jemison|Sally Ride|Amelia Earhart|In 1963. Her call sign was “Seagull”.
+H2|Who wrote the Declaration of the Rights of Woman, in 1791?|Olympe de Gouges|George Sand|Jane Austen|Emmeline Pankhurst|In France, women then had to wait more than 150 years for the vote.
+H2|Which woman flew solo across the Atlantic in 1932?|Amelia Earhart|Amy Johnson|Valentina Tereshkova|Josephine Baker|She took off from Newfoundland and landed in a field in Northern Ireland.
+H2|What was the capital of the Aztec Empire?|Tenochtitlan|Cusco|Chichén Itzá|Tikal|It stood on an island in a lake. Mexico City has grown up on top of it.
+H1|Which ancient city was famous for its Hanging Gardens?|Babylon|Athens|Sparta|Carthage|One of the Seven Wonders of the World, but no one has ever found them for certain.
+H2|How did letters get into Paris under siege, in 1870?|By carrier pigeon|By tunnel|By submarine|By telephone|Thousands of messages were photographed, very small, on a piece of film.
+H2|Which medieval emperor wrote a great book about falcons?|Frederick II|Charlemagne|Charles V|Napoleon|He even corrected Aristotle, from what he had seen for himself.
+H1|Which bird stood on top of the Roman legions’ standards?|The eagle|The cockerel|The raven|The owl|For a legion, losing its eagle was the worst disgrace of all.
+H2|Which bird did Benjamin Franklin find more respectable than the bald eagle?|The turkey|The pigeon|The hen|The swan|He said so in a letter to his daughter, half joking.
+H1|What did people in Europe mostly write with before metal nibs?|A goose quill|A ballpoint pen|A stick of chalk|A paintbrush|It had to be trimmed often, with a small knife: the penknife.
+H1|Who deciphered hieroglyphs in 1822?|Jean-François Champollion|Napoleon|Howard Carter|Ramesses II|He could read Coptic, the language of Egypt’s Christians, and it helped him a great deal.
+H1|What are the Lumière brothers famous for?|The cinema|The light bulb|The telephone|The bicycle|Their first paying audience sat down in Paris on 28 December 1895.
+H2|Which sculptor designed the Statue of Liberty?|Auguste Bartholdi|Auguste Rodin|Antoine Bourdelle|Camille Claudel|Gustave Eiffel designed the iron frame inside.
+H2|When was the metre invented?|In the French Revolution|In ancient Greece|In the Middle Ages|In the 20th century|It was meant to be the same for everyone: a fraction of the distance around the Earth.
+H1|Who discovered the painted cave of Lascaux in 1940?|Four teenagers|A general|A whole school|A shepherd and his sheep|A dog called Robot is said to have put them on the trail.
+H1|Which of these foods came from the Americas?|The tomato|The carrot|Wheat|The apple|Like maize, potatoes, kidney beans and cocoa.
+H1|How did the Aztecs enjoy chocolate?|As a drink|As a cake|As an ice cream|As a spread|Bitter, frothy and often spiced with chilli. They also used cocoa beans as money.
+H1|Which Greek city was famous for its warriors?|Sparta|Athens|Corinth|Delphi|We still say “spartan” for something very plain and strict.
+H1|What can you see from the Moon with the naked eye?|The continents|The Great Wall of China|The Eiffel Tower|The pyramids|The Great Wall is very long, but far too narrow.
+H2|Which country was the first to give all women the vote?|New Zealand|France|Switzerland|The United States|In 1893. The right to stand for Parliament had to wait until 1919.
+H2|Who was Marco Polo?|A merchant from Venice|A king of Spain|A painter|A pirate|He told the story of his long journey to China, at the end of the 13th century.
+H1|What did some plague doctors wear in the 17th century?|A mask shaped like a beak|A suit of armour|A crown|Wings|The beak held sweet-smelling herbs, supposed to keep out bad air.
+A1|Who wrote Twenty Thousand Leagues Under the Seas?|Jules Verne|Victor Hugo|Alexandre Dumas|H. G. Wells|Twenty thousand leagues is the distance travelled, not the depth.
+A1|Who wrote The Little Prince?|Antoine de Saint-Exupéry|Roald Dahl|A. A. Milne|Jules Verne|He was a pilot, and he drew the pictures himself.
+A1|Who wrote The Three Musketeers?|Alexandre Dumas|Victor Hugo|Molière|Jules Verne|There are four of them, if you count d’Artagnan.
+A1|Who wrote Frankenstein?|Mary Shelley|Bram Stoker|Jane Austen|Emily Brontë|She began it at eighteen, during a very rainy summer by Lake Geneva.
+A2|Who wrote War and Peace?|Leo Tolstoy|Fyodor Dostoevsky|Anton Chekhov|Ivan Turgenev|It has more than five hundred characters. His wife Sophia copied out his drafts by hand.
+A2|Who wrote Madame Bovary?|Gustave Flaubert|Émile Zola|George Sand|Marcel Proust|He read his sentences aloud to check their music.
+A2|Which book by Voltaire ends with “we must cultivate our garden”?|Candide|Zadig|Micromégas|The Ingenu|Good advice, and now and then you can take it literally.
+A1|Who wrote Alice’s Adventures in Wonderland?|Lewis Carroll|Charles Dickens|Roald Dahl|Beatrix Potter|In it, a dodo organises a race that everybody wins.
+A1|Which bird delivers Harry Potter’s post?|A snowy owl|A pigeon|A raven|A swallow|Her name is Hedwig.
+A2|Which bird repeats “Nevermore” in a poem by Edgar Allan Poe?|A raven|An owl|A parrot|A swan|Poe thought of using a parrot first. It would not have been quite so gloomy.
+A2|In George Orwell’s Animal Farm, which animals take charge?|The pigs|The horses|The dogs|The hens|“All animals are equal, but some animals are more equal than others.”
+A2|Which Greek author wrote a comedy called The Birds?|Aristophanes|Homer|Sophocles|Plato|In it, two Athenians build a city in the clouds.
+A2|What kind of bird is Zazu in The Lion King?|A hornbill|A toucan|A parrot|An eagle|Hornbills do live in Africa. Toucans live in the Americas.
+A1|What kind of bird is Tweety, whom Sylvester longs to catch?|A canary|A chick|A sparrow|A budgie|He first appeared in a cartoon in 1942. Back then, he was pink.
+A1|Who created Tintin?|Hergé|Franquin|Uderzo|Morris|His real name was Georges Remi. Say his initials backwards, in French, and you get Hergé.
+A1|Who created Asterix?|Goscinny and Uderzo|Hergé|Peyo|Morris|The first book came out in 1961.
+A1|Who painted Guernica?|Pablo Picasso|Salvador Dalí|Joan Miró|Francisco de Goya|In 1937, all in black, white and grey.
+A1|Which artist loved to paint ballet dancers?|Edgar Degas|Paul Cézanne|Claude Monet|Henri Rousseau|He mostly watched them during rehearsals.
+A1|Who painted Girl with a Pearl Earring?|Johannes Vermeer|Rembrandt|Frans Hals|Rubens|It hangs in The Hague, in the same museum as The Goldfinch.
+A2|Who painted Liberty Leading the People?|Eugène Delacroix|Théodore Géricault|Jacques-Louis David|Gustave Courbet|In 1830, after three days of revolution in Paris.
+A2|Who painted The Birth of Venus, standing on a seashell?|Sandro Botticelli|Raphael|Titian|Michelangelo|You can see it in Florence, at the Uffizi Gallery.
+A2|Which artist painted Mont Sainte-Victoire dozens of times?|Paul Cézanne|Vincent van Gogh|Auguste Renoir|Claude Monet|He could see it from around Aix-en-Provence, his home town.
+A2|Which artist painted great birds flying across a ceiling in the Louvre?|Georges Braque|Pablo Picasso|Fernand Léger|Henri Matisse|In 1953, in a room that had once been King Henry II’s antechamber.
+A2|Who sculpted Bird in Space?|Constantin Brancusi|Alberto Giacometti|Auguste Rodin|Alexander Calder|US customs took it for an ordinary metal object. A court ruled that it was art.
+A2|Who painted the ceiling of the Palais Garnier, the Paris opera house?|Marc Chagall|Pablo Picasso|Raoul Dufy|Joan Miró|In 1964. The old ceiling is still there, hidden underneath.
+A2|Which artist cut shapes out of coloured paper?|Henri Matisse|Paul Gauguin|Edgar Degas|Georges Seurat|He said he was drawing with scissors.
+A1|Which Mexican artist painted herself with parrots and monkeys?|Frida Kahlo|Berthe Morisot|Tamara de Lempicka|Georgia O’Keeffe|Her animals lived with her, in her blue house in Mexico City.
+A1|Who composed The Magic Flute?|Mozart|Bach|Verdi|Chopin|It was first performed in 1791, about two months before he died.
+A1|Who composed Boléro?|Maurice Ravel|Claude Debussy|Georges Bizet|Erik Satie|The snare drum repeats the same rhythm from beginning to end.
+A1|In which opera is love “a rebellious bird”?|Carmen|La Traviata|Faust|Aida|The music is by Georges Bizet.
+A2|Who composed The Carnival of the Animals?|Camille Saint-Saëns|Hector Berlioz|Gabriel Fauré|Paul Dukas|He would not have it published in his lifetime, except for The Swan.
+A2|Which instrument plays “The Swan” in The Carnival of the Animals?|The cello|The trumpet|The bassoon|The xylophone|Behind it, two pianos ripple like water.
+A1|Who composed the Ode to Joy?|Beethoven|Mozart|Schubert|Haydn|He was almost completely deaf. The tune is now the European anthem.
+A1|How many strings does a classical guitar have?|Six|Four|Five|Eight|E, A, D, G, B, E.
+A2|Which family does the saxophone belong to?|Woodwind|Brass|Strings|Percussion|It is made of metal, but it sounds thanks to a reed, like the clarinet.
+A1|What do you call the stick used to play the violin?|A bow|A pick|A baton|A mute|It is strung with horsehair.
+A1|How many lines are there in a musical stave?|Five|Four|Six|Seven|They are always counted from the bottom up.
+A2|What does the word “piano” ask for in a musical score?|Play softly|Play fast|Stop|Play the keyboard|The instrument was first called the “pianoforte”: soft and loud.
+A1|In Aesop’s fable, what does the ant do all summer?|Stores food|Sings|Sleeps|Builds a boat|The grasshopper had other plans. Then winter came.
+A1|In the fable, which animal does the frog want to be as big as?|An ox|A lion|An elephant|A wolf|It puffs itself up, and up, and up… until it bursts.
+A2|In the fable, what does the stork serve the fox’s dinner in?|A jar with a narrow neck|A flat plate|A basket|A cooking pot|The fox had served hers on a flat dish. Fair’s fair.
+A2|In Aesop’s fable, which bird drops pebbles into a jug to raise the water?|A crow|A dove|An eagle|A stork|Scientists have tried it out: crows and rooks really can do it.
+A1|Who published Cinderella, Puss in Boots and Sleeping Beauty in 1697?|Charles Perrault|The Brothers Grimm|Hans Christian Andersen|Lewis Carroll|His book was also known as Tales of Mother Goose.
+A1|Who flies across Sweden on the back of a goose?|Nils Holgersson|Peter Pan|Pinocchio|Mowgli|Selma Lagerlöf, who told his story, was the first woman to win the Nobel Prize in Literature.
+A2|Who wrote the play The Blue Bird?|Maurice Maeterlinck|Jean Cocteau|Henrik Ibsen|Oscar Wilde|Two children look everywhere for the bird of happiness… and it was at home all along.
+A1|Which fabulous bird rises again from its ashes?|The phoenix|The griffin|The unicorn|The basilisk|The Greeks said it came from Arabia.
+A2|How many lines are there in a sonnet?|Fourteen|Ten|Twelve|Twenty|Shakespeare wrote more than 150 of them.
+A1|Which Japanese art is all about folding paper?|Origami|Ikebana|Sumo|Kabuki|Ori, to fold. Kami, paper.
+A2|What is ikebana?|The art of arranging flowers|The art of making tea|A shadow theatre|A poem|In Japan, the space between the stems matters as much as the flowers.
+A2|What is the art of clipping bushes into animal shapes called?|Topiary|Marquetry|Origami|Tapestry|The Romans were already doing it.
+A1|Which hero flies too close to the Sun on wings of wax?|Icarus|Odysseus|Hercules|Perseus|His father Daedalus had warned him.
+A1|Which Greek god wears winged sandals?|Hermes|Zeus|Poseidon|Hades|Just the thing for carrying the gods’ messages.
+A2|Which bird does Zeus turn into to charm Leda?|A swan|An eagle|A peacock|A cockerel|From an egg, they say, came the beautiful Helen of Troy.
+A2|For the Greeks, where did the eyes on a peacock’s tail come from?|A giant, Argus|The Sun|Athena|A mask|He had a hundred eyes. When he died, the goddess Hera gave them to her favourite bird.
+A1|Which band recorded “Blackbird” and “Yellow Submarine”?|The Beatles|The Rolling Stones|Queen|Pink Floyd|On “Blackbird”, you can hear a real one singing.
+A1|Who played the Little Tramp, with his bowler hat and cane?|Charlie Chaplin|Buster Keaton|Harold Lloyd|Stan Laurel|The character first appeared on screen in 1914.
+A1|Who made the film A Trip to the Moon, in 1902?|Georges Méliès|Louis Lumière|Charlie Chaplin|Fritz Lang|He is the one who landed a rocket in the Moon’s eye.
+A2|In the film Fly Away Home, which birds does a girl lead south?|Canada geese|Swans|Cranes|Storks|She flies ahead in a tiny aircraft. An artist really did this in 1993.
+A1|In which tale do we hear “What big teeth you have!”?|Little Red Riding Hood|The Three Little Pigs|Goldilocks|Hansel and Gretel|Never trust a grandmother with such big ears.
+A1|What is Cinderella’s slipper made of in Perrault’s tale?|Glass|Gold|Velvet|Wood|The Brothers Grimm preferred gold. Neither sounds very comfortable.
+A2|Who created the detectives Hercule Poirot and Miss Marple?|Agatha Christie|Dorothy L. Sayers|Arthur Conan Doyle|P. D. James|Her play The Mousetrap opened in London in 1952 and ran for decades.
+A2|Which naturalist painted The Birds of America life-size?|John James Audubon|John Gould|Charles Darwin|Carl Linnaeus|To fit the flamingo on the page, he made it bend its head down.
+A2|Who wrote One Hundred Years of Solitude?|Gabriel García Márquez|Pablo Neruda|Jorge Luis Borges|Isabel Allende|He came from Colombia, and won the Nobel Prize in 1982.
+G1|What is the capital of Greece?|Athens|Rome|Sofia|Istanbul|The owl on its ancient coins is now on the Greek one-euro coin.
+G1|What is the capital of Poland?|Warsaw|Kraków|Prague|Budapest|Before that it was Kraków, until the end of the 16th century.
+G1|What is the capital of Argentina?|Buenos Aires|Lima|Santiago|Montevideo|Its name means “good airs” or “fair winds”.
+G1|What is the capital of Sweden?|Stockholm|Oslo|Helsinki|Gothenburg|It is built on fourteen islands.
+G1|What is the capital of South Korea?|Seoul|Tokyo|Beijing|Busan|Its name simply means “capital”.
+G2|What is the capital of Ivory Coast?|Yamoussoukro|Abidjan|Accra|Bamako|Abidjan is much bigger, but it gave up the title in 1983.
+G2|What is the capital of Nigeria?|Abuja|Lagos|Kano|Niamey|A new city in the middle of the country. It took over from Lagos in 1991.
+G1|Which sea does the river Seine flow into?|The English Channel|The Mediterranean|The North Sea|The Black Sea|Its estuary, near Le Havre, is home to thousands of water birds.
+G1|Which country is shaped like a boot?|Italy|Spain|Greece|Sweden|It seems to be kicking Sicily.
+G1|In which city does the Little Mermaid sit on a rock?|Copenhagen|Oslo|Lisbon|Venice|The statue is quite small. She has been watching the sea since 1913.
+G1|In which city can you hear Big Ben?|London|Dublin|New York|Berlin|Big Ben is the name of the bell, not the tower.
+G1|Which city is famous for its leaning tower?|Pisa|Florence|Milan|Naples|It was already leaning while it was being built, in the 12th century.
+G1|In which city does the Parthenon stand?|Athens|Rome|Cairo|Istanbul|A marble temple for Athena, the goddess with the owl.
+G2|In which country is Transylvania?|Romania|Hungary|Bulgaria|Austria|Dracula is made up, but the forests of the Carpathians are quite real.
+G2|Which is the longest mountain range on land?|The Andes|The Himalayas|The Alps|The Urals|About seven thousand kilometres. Condors glide there with hardly a wingbeat.
+G2|In which ocean is the deepest point in the world?|The Pacific|The Atlantic|The Indian Ocean|The Arctic|The Mariana Trench goes down almost eleven kilometres.
+G1|Which country does paella come from?|Spain|Italy|Portugal|Mexico|From around Valencia, where herons and egrets wade through the rice fields.
+G2|Which country does goulash come from?|Hungary|Poland|Greece|Denmark|It began as a herdsmen’s stew, cooked over an open fire. Paprika came later.
+G1|Which Dutch city is famous for its blue and white pottery?|Delft|Utrecht|Rotterdam|Eindhoven|Its potters were copying Chinese porcelain. The painter Vermeer lived there too.
+G2|In which city do the twelve apostles parade on a clock from 1410?|Prague|Vienna|Budapest|Warsaw|At the end of the show, a golden cockerel crows.
+G1|In which French region is Mont-Saint-Michel?|Normandy|Brittany|Provence|Alsace|Brittany begins right next door, and so does the argument.
+G2|Which of these South American countries has no coast?|Paraguay|Uruguay|Ecuador|Suriname|Bolivia has none either. Both have a navy all the same.
+G2|Which island group does Tahiti belong to?|The Society Islands|The Seychelles|The Canary Islands|The West Indies|In French Polynesia, more than fifteen thousand kilometres from Paris.
+G2|What is the main city of New Caledonia?|Nouméa|Papeete|Suva|Port Vila|The kagu, a grey bird that can hardly fly, lives nowhere else but New Caledonia.
+G2|Near which of these African cities can you see wild penguins?|Cape Town|Dakar|Mombasa|Casablanca|At Boulders Beach, they waddle about between the rocks and the bathers.
+G1|What is the currency of Japan?|The yen|The yuan|The won|The rupee|Yen, yuan and won all come from a Chinese word meaning “round”.
+G1|Which continent has the most people?|Asia|Africa|Europe|South America|More than half of all human beings live there.
+G2|Which country has a parrot on its flag?|Dominica|Barbados|Jamaica|Costa Rica|This green and purple parrot lives only on that one Caribbean island.
+G2|Which bird flies across the flag of Papua New Guinea?|A bird of paradise|An emu|A parrot|A kookaburra|Several dozen species of them live in its forests.
+G2|In which country does the Mekong reach the sea?|Vietnam|Thailand|Laos|China|It runs through or along six countries, from Tibet to its great delta.
+G2|Which sea separates Italy from Croatia?|The Adriatic|The Black Sea|The Aegean|The Red Sea|Venice is right at the top.
+G1|Which strait separates France from England?|The Strait of Dover|Gibraltar|The Bosphorus|The Strait of Messina|Just over thirty kilometres. Migrating birds are across in no time.
+G1|Off which country’s coast is the largest coral reef?|Australia|Mexico|India|Egypt|It is more than two thousand kilometres long.
+G2|Which island do Haiti and the Dominican Republic share?|Hispaniola|Cuba|Jamaica|Puerto Rico|Columbus landed there in December 1492.
+G2|Which is the largest US state?|Alaska|Texas|California|Montana|It is more than twice the size of Texas, which does not like to be reminded.
+G1|Which language do most people speak in Argentina?|Spanish|Portuguese|English|Italian|Portuguese is spoken right next door, in Brazil.
+G1|Which is the largest Greek island?|Crete|Rhodes|Corfu|Santorini|In legend, the Minotaur lived there, deep inside a maze.
+H1|Which people built Machu Picchu?|The Incas|The Maya|The Aztecs|The Vikings|Without iron tools, and with stones that fit so well a blade will not slip between them.
+H2|Which people built the great pyramid of Chichén Itzá?|The Maya|The Incas|The Aztecs|The Egyptians|Clap your hands in front of it, and the echo sounds like a bird, the quetzal.
+H1|Which queen probably never said “Let them eat cake”?|Marie Antoinette|Cleopatra|Victoria|Catherine de’ Medici|Rousseau had already written the line down when she was a child.
+H1|In which year did the Eiffel Tower open?|1889|1789|1900|1925|Just in time for the hundredth birthday of the French Revolution.
+H1|In which year did the First World War begin?|1914|1905|1918|1939|The armistice was signed four years later, on 11 November.
+H1|In which year did the Second World War end?|1945|1918|1940|1950|On 8 May in Europe, and in early September in the Pacific.
+H2|Where is Hadrian’s Wall?|In northern England|In China|In Berlin|In Egypt|This Roman emperor wanted to mark the edge of his empire.
+H1|Where was paper invented?|In China|In Egypt|In Greece|In France|It was made with bark and old rags, about two thousand years ago.
+H1|Where does mah-jong come from?|China|Australia|India|Persia|Its name has to do with sparrows: the tiles chirp like them when you mix them.
+H2|Where was the game of chess born?|In India|In Greece|In England|In Egypt|Some fifteen centuries ago, with elephants where the bishops stand now.
+H1|What did a scribe do in ancient Egypt?|He wrote|He fished|He danced|He looked after the cats|With a cut reed, on papyrus.
+H2|Which script did the Sumerians press into clay?|Cuneiform|The Latin alphabet|Hieroglyphs|Braille|Small wedge-shaped marks, among the oldest writing in the world.
+H1|In legend, which animal took in Romulus and Remus?|A she-wolf|A lioness|A doe|A bear|A woodpecker brought them food too, they say.
+H2|In legend, why was it Romulus who founded Rome?|He saw more vultures|He won at dice|He ran faster|He tamed a horse|Twelve vultures, against six for his brother Remus.
+H2|What did the augurs do in ancient Rome?|They watched birds|They guarded the gates|They wrote the laws|They minted coins|They read the will of the gods in them. The word “auspicious” comes from there.
+H1|Which liner sank in 1912 after hitting an iceberg?|The Titanic|The Lusitania|The Queen Mary|The Mauretania|It was her very first voyage. People said she was unsinkable.
+H2|Who was the first to reach the South Pole, in 1911?|Roald Amundsen|Robert Scott|Ernest Shackleton|James Cook|With sledge dogs, about a month ahead of Scott’s team.
+H2|What was Edmund Hillary’s job before he climbed Everest?|Beekeeper|Baker|Postman|Clockmaker|He reached the top in 1953, with the Sherpa Tenzing Norgay.
+H1|Which American-born star spied for the French Resistance?|Josephine Baker|Ella Fitzgerald|Billie Holiday|Marilyn Monroe|She carried messages in invisible ink on her sheet music.
+H1|Which writer defended Captain Dreyfus with “J’accuse…!”?|Émile Zola|Victor Hugo|Jules Verne|Honoré de Balzac|It filled the front page of the newspaper L’Aurore in 1898.
+H2|Which ship took Charles Darwin around the world?|The Beagle|The Victory|The Endeavour|The Bounty|The voyage lasted nearly five years. He was seasick for a good part of it.
+H2|In which city was the Marseillaise written?|Strasbourg|Marseille|Paris|Lyon|Volunteers from Marseille sang it as they marched into Paris.
+H2|What was the name of the pigeon that saved an American battalion in 1918?|Cher Ami|Jacquot|Little Prince|East Wind|Hit in mid-air, the bird still carried the message all the way.
+H2|Who were the janissaries?|Soldiers of the sultan|Monks from Tibet|Merchants from Venice|Priests of Isis|They served the Ottoman Empire. Mozart’s “Turkish March” imitates their bands.
+H2|How did the Chappe brothers send messages from hill to hill?|Towers with moving arms|Trained falcons|Hot-air balloons|Kites|From 1794, their “telegraph” linked Paris to Lille.
+H2|Which queen of Egypt is known for a famous bust with a long neck?|Nefertiti|Cleopatra|Hatshepsut|Dido|You can see it in Berlin.
+H1|What did a knight protect with a gauntlet?|His hand|His head|His knee|His horse|Throwing one down was a challenge. Picking it up meant “yes”.
+H1|In which year did euro coins and notes arrive?|2002|1992|1999|2010|The euro had existed since 1999, but nobody could touch it.
+H2|Why was the first French franc struck, in 1360?|To pay the king’s ransom|To celebrate a victory|To build the Louvre|To buy horses|King John II had been a prisoner of the English.
+A1|Which flowers did Van Gogh paint to decorate Gauguin’s bedroom?|Sunflowers|Roses|Peonies|Lilacs|It was in Arles, in 1888.
+A1|In which museum does the Mona Lisa smile?|The Louvre|The Musée d’Orsay|The Prado|The British Museum|She was stolen in 1911 and found two years later, in Italy.
+A1|Who painted the ceiling of the Sistine Chapel?|Michelangelo|Raphael|Botticelli|Leonardo da Vinci|Four years standing on a scaffold, with his head tipped back.
+A2|Who painted The Arnolfini Portrait?|Jan van Eyck|Rembrandt|Rubens|Hieronymus Bosch|At the back, a little round mirror reflects the whole room.
+A2|Who painted The Goldfinch, in 1654?|Carel Fabritius|Johannes Vermeer|Rembrandt|Jan Steen|The bird is almost life-size, and seems to be perched right in front of the wall.
+A2|Who painted The Magpie, perched on a gate in the snow?|Claude Monet|Alfred Sisley|Camille Pissarro|Gustave Courbet|The Paris Salon of 1869 turned it down. It now hangs in the Musée d’Orsay.
+A2|Which painter of horses and oxen lived with a lioness?|Rosa Bonheur|Berthe Morisot|Mary Cassatt|Suzanne Valadon|Her huge painting The Horse Fair hangs in New York.
+A2|Which sculptor created The Waltz?|Camille Claudel|Niki de Saint Phalle|Louise Bourgeois|Barbara Hepworth|A bronze couple who really seem to be turning.
+A1|Which artist painted soup cans?|Andy Warhol|Henri Matisse|Edward Hopper|Paul Klee|Thirty-two pictures, one for each flavour.
+A1|Who wrote “This is not a pipe” under a painted pipe?|René Magritte|Salvador Dalí|Marc Chagall|Joan Miró|Quite right: it is only a picture of one.
+A1|Which artist is famous for his melting watches?|Salvador Dalí|René Magritte|Pablo Picasso|Andy Warhol|He said the idea came to him from a runny Camembert.
+A1|Which colours of paint do you mix to make green?|Blue and yellow|Red and yellow|Blue and red|Black and white|The more yellow you add, the more it looks like a greenfinch.
+A1|Who rings the bells of Notre-Dame in Victor Hugo’s novel?|Quasimodo|Gavroche|Frollo|Jean Valjean|The book made people want to repair the cathedral, which was falling apart.
+A1|Who bets that he can go around the world in eighty days?|Phileas Fogg|Captain Nemo|Sherlock Holmes|Robinson Crusoe|He wins thanks to an extra day he had not noticed.
+A1|What was Mark Twain’s real name?|Samuel Clemens|Charles Dodgson|Eric Blair|Theodor Geisel|Charles Dodgson was Lewis Carroll, Eric Blair was George Orwell and Theodor Geisel was Dr Seuss.
+A2|Who wrote The Red and the Black?|Stendhal|Honoré de Balzac|Gustave Flaubert|Guy de Maupassant|He is thought to have taken his pen name from a German town, Stendal, and added an “h”.
+A1|Who wrote Romeo and Juliet?|William Shakespeare|Christopher Marlowe|Charles Dickens|Oscar Wilde|He also gave us Hamlet and A Midsummer Night’s Dream.
+A2|Which French novelist, a bird seller’s granddaughter, took a man’s name?|George Sand|Colette|Marguerite Duras|Françoise Sagan|Her real name was Aurore Dupin. Her grandfather sold his birds by the Seine in Paris.
+A2|Who wrote Pinocchio?|Carlo Collodi|The Brothers Grimm|Charles Perrault|Italo Calvino|The story first came out in instalments, in a children’s paper.
+A1|Who wrote The Jungle Book?|Rudyard Kipling|Jules Verne|Jack London|Mark Twain|In it, Mowgli grows up among wolves.
+A2|Whose lines on autumn violins were a secret signal before D-Day?|Paul Verlaine|Arthur Rimbaud|Charles Baudelaire|Victor Hugo|The BBC read them out for the French Resistance in June 1944.
+A2|Who wrote the poem “The Road Not Taken”?|Robert Frost|Walt Whitman|W. H. Auden|T. S. Eliot|Read it again: he says the two paths were worn “really about the same”.
+A1|Which fable tells us that slow and steady wins the race?|The Tortoise and the Hare|The Ant and the Grasshopper|The Fox and the Grapes|The Lion and the Mouse|One of the runners had time for a nap. That was the trouble.
+A2|In Aesop’s fable, what does the fox say about the grapes he cannot reach?|They are sour|They are too small|They are poisonous|They belong to a crow|That is why we still talk about “sour grapes”.
+A2|Which composer wrote La Mer, for a large orchestra?|Claude Debussy|Erik Satie|Georges Bizet|Hector Berlioz|The cover of the score showed a wave inspired by Hokusai’s.
+A2|Who composed the Gymnopédies?|Erik Satie|Frédéric Chopin|Franz Liszt|Claude Debussy|He also wrote some pieces “in the shape of a pear”.
+A2|In a string quartet, which instrument is there twice?|The violin|The viola|The cello|The double bass|Two violins, a viola and a cello.
+A1|Which is the lowest of the instruments played with a bow?|The double bass|The violin|The viola|The cello|You play it standing up, or on a high stool.
+A2|What happens when you press a piano key?|A hammer strikes a string|A metal strip vibrates|Air blows through a pipe|A bow rubs a string|A tiny hammer, covered in felt.
+A1|What does a soprano do?|Sings high notes|Dances on tiptoe|Plays the harp|Conducts the orchestra|At the other end, a bass voice goes down very low.
+A1|Who sang “Three Little Birds”?|Bob Marley|Jimmy Cliff|Stevie Wonder|Harry Belafonte|“Don’t worry about a thing…” Small birds are said to have come to his doorstep.
+A1|Who directed My Neighbour Totoro?|Hayao Miyazaki|Walt Disney|Tim Burton|Akira Kurosawa|A very gentle forest spirit who plays the ocarina at night.
+A2|Who directed the film Seven Samurai?|Akira Kurosawa|Yasujirō Ozu|Hayao Miyazaki|Takeshi Kitano|Hollywood turned it into a western, The Magnificent Seven.
+A1|In which film does a rat cook in a Paris restaurant?|Ratatouille|The Aristocats|The Rescuers|Stuart Little|Remy hides under a kitchen boy’s hat.
+A2|Which architect gave the Sagrada Família its shape?|Antoni Gaudí|Gustave Eiffel|Le Corbusier|I. M. Pei|He worked on it for over forty years, and is buried there.
+A2|Which architect planned the Indian city of Chandigarh?|Le Corbusier|Frank Lloyd Wright|Oscar Niemeyer|Zaha Hadid|He sometimes signed with a little raven, “corbeau” in French.
+A2|What is a true fresco painted on?|Fresh, damp plaster|Canvas|Wood|Glass|As it dries, the wall locks in the colours. “Fresco” is Italian for fresh.
+A1|What does a still life show?|Objects, fruit, flowers|A forest in winter|An old castle|An animal asleep|The French call it “dead nature”, which sounds much less cheerful.
+A2|What did an illuminator do in the Middle Ages?|Decorated manuscripts|Lit the street lamps|Blew glass|Made candles|With gold and bright colours, often in a monastery.
+A1|Which vegetable turns into Cinderella’s coach?|A pumpkin|A cabbage|A turnip|A leek|And six mice become fine grey horses.
+A2|Who composed The Thieving Magpie?|Rossini|Verdi|Mozart|Bizet|A servant girl is accused of a theft. The bird did it.
+A2|In which ballet do we meet a Mouse King on Christmas Eve?|The Nutcracker|Giselle|Swan Lake|Coppélia|You can also see snowflakes dancing.
+A1|What is the name of Obelix’s dog?|Dogmatix|Snowy|Scooby-Doo|Snoopy|He cries when a tree is pulled up.
+A2|In which country is Hamelin, the town of the Pied Piper?|Germany|Switzerland|Austria|Denmark|The town is real, and the rats have their place in its shop windows.
+A1|How long does Sleeping Beauty sleep?|A hundred years|Ten years|One night|A thousand years|A fairy sends the whole castle to sleep too, so that she will not wake up alone.
+A1|Who lives in Neverland and refuses to grow up?|Peter Pan|Pinocchio|The Little Prince|Oliver Twist|The writer J. M. Barrie made him up at the start of the 20th century.

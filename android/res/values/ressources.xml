@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="nom">Buissonnière</string>
+    <string name="nom" translatable="false">Linotte</string>
+    <!-- La langue du jeu suit celle du téléphone : français, sinon anglais. -->
+    <string name="langue">en</string>
     <color name="page">#F3F4FA</color>
     <bool name="clair">true</bool>
     <!-- La page dessine tout elle-même, y compris derrière les barres du téléphone. -->

@@ -1,0 +1,16 @@
+{
+ "cette couleur": "this colour",
+ "cette ligne": "this row",
+ "cette colonne": "this column",
+ "*Barre ces cases :*": "*Cross these out:*",
+ "*Barre cette case :*": "*Cross this out:*",
+ "*Une seule case* reste possible dans {0}.": "*Only one square* is left in {0}.",
+ "ligne": "row",
+ "colonne": "column",
+ "{0} la {1} est à cette couleur.": "{0} the {1} is for this colour.",
+ "{0} cette couleur va sur {1}.": "{0} this colour goes in {1}.",
+ "*Barre cette case :* elle bloquerait {0}.": "*Cross this out:* it would block {0}.",
+ "lignes": "rows",
+ "colonnes": "columns",
+ "{0} ces {1} sont déjà prises.": "{0} these {1} are taken."
+}

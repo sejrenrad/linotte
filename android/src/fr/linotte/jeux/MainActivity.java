@@ -1,4 +1,4 @@
-package fr.buissonniere.jeux;
+package fr.linotte.jeux;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;
@@ -178,6 +178,7 @@ public class MainActivity extends Activity {
     /** Ce que la page peut demander au téléphone. Appelé depuis un autre fil : tout repasse par le fil principal. */
     public final class Natif {
         @JavascriptInterface public void pret() { pret = true; runOnUiThread(() -> cadre.invalidate()); }
+        @JavascriptInterface public String langue() { return getString(R.string.langue); }   // celle du téléphone, ou celle choisie pour l'application (Android 13)
         @JavascriptInterface public String marges() { return marges; }
         @JavascriptInterface public boolean nuit() { return MainActivity.this.nuit(); }
         @JavascriptInterface public void barres(boolean sombre) { runOnUiThread(() -> colorerBarres(sombre)); }

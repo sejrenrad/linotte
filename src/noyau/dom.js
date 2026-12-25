@@ -25,7 +25,11 @@ export function sprite(slug,{petit=true,alt='',cls=''}={}){ return h('img.oiseau
 export const borner=(v,a,b)=>Math.max(a,Math.min(b,v));
 export const maj=s=>s.charAt(0).toUpperCase()+s.slice(1);
 export const sansAccent=s=>s.replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/Œ/g,'OE').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-export const pluriel=(n,mot,mots)=>`${n} ${n>1?(mots||mot+'s'):mot}`;
+// Marque un petit mot affiché, pour que la version anglaise le traduise (outils/langue.mjs).
+export const dit=s=>s;
+// En anglais, zéro prend le pluriel.
+export const ANGLAIS=typeof LANGUE!=='undefined'&&LANGUE==='en', plusieurs=n=>ANGLAIS?n!==1:n>1;
+export const pluriel=(n,mot,mots)=>`${n} ${plusieurs(n)?(mots||mot+'s'):mot}`;
 // Animation Web qui ne bloque jamais (même si l'onglet dort ou si l'animation est annulée).
 export function anime(e,etapes,opts){ if(!e||!e.animate)return Promise.resolve(); const o=typeof opts==='number'?{duration:opts}:{...opts}; if(calme()){o.duration=Math.min(o.duration||0,1);o.delay=0}
   const a=e.animate(etapes,{easing:'cubic-bezier(.2,.7,.2,1)',fill:'none',...o}); return Promise.race([a.finished.catch(()=>{}),pause((o.duration||0)+(o.delay||0)+120)]) }

@@ -1,13 +1,13 @@
-import {h,vider,sprite,maj,anime,calme} from './noyau/dom.js'; import {son} from './noyau/son.js'; import {ico} from './noyau/icones.js'; import {bouton,rond,choix} from './noyau/ui.js';
+import {h,vider,sprite,maj,anime,calme,ANGLAIS} from './noyau/dom.js'; import {son} from './noyau/son.js'; import {ico} from './noyau/icones.js'; import {bouton,rond,choix} from './noyau/ui.js';
 import {CAHIERS,MATIERES} from './donnees/cahiers.js'; import {MOTS,saison} from './donnees/saisons.js'; import {couverture,ouvrirJeu} from './noyau/hote.js'; import {empreinte} from './noyau/alea.js';
 import {ouvrirReglages} from './reglages.js'; import {ouvrirCarnet} from './carnet.js'; import {cartePromenade} from './promenade.js';
 let filtre='tous';
-const jour=()=>maj(new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long'}).format(new Date())).replace(/ 1 /,' 1er ');
+const jour=()=>{const d=maj(new Intl.DateTimeFormat(ANGLAIS?'en-GB':'fr-FR',{weekday:'long',day:'numeric',month:'long'}).format(new Date()));return ANGLAIS?d:d.replace(/ 1 /,' 1er ')};
 export function accueil(){
   const racine=h('main.accueil.defile'), et=h('div'), som=h('nav.onglets.sommaire',{'aria-label':'Rayons'});
   const dessiner=()=>{ const d=new Date(), m=MOTS[saison(d)], mot=m[empreinte(d.toDateString())%m.length];
     remplir(et); vider(racine).append(
-    h('header.entete',h('div.colonne',h('div.haut',h('h1','Buissonnière'),rond('reglages','Réglages',ouvrirReglages)),
+    h('header.entete',h('div.colonne',h('div.haut',h('h1','Linotte'),rond('reglages','Réglages',ouvrirReglages)),
       h('div.date',h('span',{style:{position:'relative',display:'inline-block'}},jour(),h('u',{html:'<svg viewBox="0 0 200 9" preserveAspectRatio="none"><path d="M1 5.500C40 3.500 90 6.500 130 4.500S185 4 199 5" vector-effect="non-scaling-stroke"/></svg>'}))),
       h('p.mot',mot))),
     h('div.colonne',cartePromenade(()=>dessiner()),

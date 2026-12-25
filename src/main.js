@@ -9,4 +9,4 @@ document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==
 if(!reglages.bienvenue)setTimeout(bienvenue,500);
 document.addEventListener('contextmenu',e=>e.preventDefault());
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>setTimeout(()=>charger().catch(()=>{}),1200));   // dictionnaire préparé en silence
-window.Buissonniere={ouvrirJeu,jeuOuvert,A};
+window.Linotte={ouvrirJeu,jeuOuvert,A};

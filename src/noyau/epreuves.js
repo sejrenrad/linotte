@@ -1,6 +1,6 @@
 // Petites épreuves à quatre réponses, communes à la Leçon de choses et au Jeu de l'oie.
 import '../jeux/epreuves.css';
-import {h,sprite,sansAccent,borner} from './dom.js'; import {ico} from './icones.js'; import {tete} from './ui.js'; import {empreinte} from './alea.js'; import {piocher} from './memoire.js'; import {OISEAUX,OISEAU,le} from '../donnees/oiseaux.js';
+import {h,sprite,sansAccent,borner,dit} from './dom.js'; import {ico} from './icones.js'; import {tete} from './ui.js'; import {empreinte} from './alea.js'; import {piocher} from './memoire.js'; import {OISEAUX,OISEAU,le} from '../donnees/oiseaux.js';
 import QN from '../donnees/questions-nature.txt'; import QC from '../donnees/questions-culture.txt'; import QS from '../donnees/questions-science.txt'; import IN from '../donnees/intrus.txt';
 const lignes=t=>t.trim().split('\n').map(l=>l.split('|'));
 export const QUESTIONS=[QN,QC,QS].flatMap(lignes).map(([c,q,...r])=>({id:empreinte(q).toString(36),cat:c[0],niv:+c[1],q,r:r.slice(0,4),e:r[4]}));
@@ -12,14 +12,14 @@ export const deQuestion=(rng,id)=>{const x=QUESTION[id];return {type:'quiz',id,n
 export function portrait(rng,id){ const o=OISEAU[id||piocher('portrait',OISEAUX.filter(o=>o.niv<=2).map(o=>o.id),1,rng)[0]]; const pres=OISEAUX.filter(x=>x.id!==o.id&&x.niv<=2&&(x.milieu===o.milieu||Math.abs(x.cm-o.cm)<o.cm*.35)); return {type:'portrait',id:o.id,niv:o.niv,cat:'O',titre:'Portrait',q:'Quel est cet oiseau ?',img:o.id,e:o.texte,...melanger(rng,[o.nom,...rng.tirer(pres,3).map(x=>x.nom)])} }
 export function intrus(rng){ const id=piocher('intrus',INTRUS.map(x=>x.id),1,rng)[0], x=INTRUS.find(x=>x.id===id); return {type:'intrus',id:x.id,niv:1,titre:'L’intrus',q:'Lequel n’a rien à faire là ?',e:x.e,...melanger(rng,x.r)} }
 const leurres=(rng,n,pas)=>{const S=new Set();let t=0;while(S.size<3&&t++<200){const d=rng.un(pas);const v=n+(rng.chance(.5)?d:-d);if(v>0&&v!==n)S.add(v)}let k=1;while(S.size<3){if(n+k!==n)S.add(n+k);k++}return [...S]};
-const P=(n,s)=>`${['zéro','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix'][n]} ${s}`, Maj=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const P=(n,s)=>`${dit(['zéro','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix'])[n]} ${s}`, Maj=s=>s.charAt(0).toUpperCase()+s.slice(1);
 export function calcul(rng){ let q,n,pas=[1,2,3,10],e; switch(rng.entier(0,7)){
   case 0:case 1:{const a=rng.entier(6,9),b=rng.entier(4,9);n=a*b;q=`${a} × ${b} = ?`;pas=[a,b,1,2,10];e=`${a} × ${b} = ${n}`;break}
   case 2:{const a=rng.entier(18,69),b=rng.entier(13,29);n=a+b;q=`${a} + ${b} = ?`;pas=[1,2,10,9];e=`${a} + ${b} = ${n}`;break}
   case 3:{const a=rng.entier(52,98),b=rng.entier(14,39);n=a-b;q=`${a} − ${b} = ?`;pas=[1,2,10,9];e=`${a} − ${b} = ${n}`;break}
   case 4:{n=rng.entier(16,49);q=`La moitié de ${n*2}`;pas=[1,2,5,10];e=`${n} et ${n} font ${n*2}`;break}
-  case 5:{const a=rng.entier(2,5),b=rng.entier(2,4);n=a*2+b*4;const [x,y]=[rng.un(['merles','mésanges','pinsons','canards']),rng.un(['hérissons','écureuils','renards','lapins'])];q=`${Maj(P(a,x))} et ${P(b,y)}. Combien de pattes ?`;pas=[2,4,1,6];e=`${a} × 2 et ${b} × 4 : ${n} pattes`;break}
-  case 6:{const a=rng.entier(3,6),b=rng.entier(4,9);n=a*b;q=`${Maj(P(a,'nids'))} de ${b} œufs chacun. Combien d’œufs ?`;pas=[a,b,1,2];e=`${a} × ${b} = ${n}`;break}
+  case 5:{const a=rng.entier(2,5),b=rng.entier(2,4);n=a*2+b*4;const [x,y]=[rng.un(dit(['merles','mésanges','pinsons','canards'])),rng.un(dit(['hérissons','écureuils','renards','lapins']))];q=`${Maj(P(a,x))} et ${P(b,y)}. Combien de pattes ?`;pas=[2,4,1,6];e=`${a} × 2 et ${b} × 4 : ${n} pattes`;break}
+  case 6:{const a=rng.entier(3,6),b=rng.entier(4,9);n=a*b;q=`${Maj(P(a,dit('nids')))} de ${b} œufs chacun. Combien d’œufs ?`;pas=[a,b,1,2];e=`${a} × ${b} = ${n}`;break}
   default:{const a=rng.entier(2,7),d=rng.entier(3,8);n=a+4*d;q=`${a}, ${a+d}, ${a+2*d}, ${a+3*d}… et après ?`;pas=[1,2,d,3];e=`On ajoute ${d} à chaque fois : ${n}`} }
   return {type:'calcul',id:q,niv:1,titre:'Calcul de tête',q,e:e+'.',...melanger(rng,[n,...leurres(rng,n,pas)].map(String))} }
 // existe : fonction du dictionnaire, pour écarter les lettres qui donneraient un autre mot

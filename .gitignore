@@ -4,7 +4,8 @@ node_modules/
 # clé de signature : à garder précieusement, jamais dans un dépôt
 android/cle/
 # fabriqués par build.sh
-/Buissonniere.apk
+/Linotte.apk
 /web/app.js
+/web/app.en.js
 /web/app.css
 __pycache__/

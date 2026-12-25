@@ -1,11 +1,12 @@
 // Générateur et vérificateur d'énigmes d'ordre (« Sur le fil »).
+import {dit} from '../noyau/dom.js';
 export const permutations=n=>{const o=[],p=[];const u=Array(n).fill(false);(function va(){if(p.length===n){o.push(p.slice());return}for(let i=0;i<n;i++)if(!u[i]){u[i]=true;p.push(i);va();p.pop();u[i]=false}})();return o};   // p[position]=oiseau
 export const inverse=p=>{const r=[];p.forEach((o,i)=>r[o]=i);return r};
 // pos[oiseau] = place (0 = tout à gauche)
 export const TEST={
  gauche:(q,[a,b])=>q[a]<q[b], colle:(q,[a,b])=>q[b]-q[a]===1, voisin:(q,[a,b])=>Math.abs(q[a]-q[b])===1, loin:(q,[a,b])=>Math.abs(q[a]-q[b])>1, bout:(q,[a],n)=>q[a]===0||q[a]===n-1, pasbout:(q,[a],n)=>q[a]>0&&q[a]<n-1, milieu:(q,[a],n)=>q[a]*2===n-1,
  ecart:(q,[a,b,k])=>Math.abs(q[a]-q[b])===k+1, entre:(q,[a,b,c])=>(q[b]<q[a]&&q[a]<q[c])||(q[c]<q[a]&&q[a]<q[b]), rang:(q,[a,k])=>q[a]===k, pasrang:(q,[a,k])=>q[a]!==k };
-const ORD=['premier','deuxième','troisième','quatrième','cinquième','sixième','septième'], ORDF=['première','deuxième','troisième','quatrième','cinquième','sixième','septième'], NB=['aucun','un','deux','trois','quatre'];
+const ORD=[dit('premier'),'deuxième','troisième','quatrième','cinquième','sixième','septième'], ORDF=['première','deuxième','troisième','quatrième','cinquième','sixième','septième'], NB=['aucun','un',dit('deux'),dit('trois'),dit('quatre')];
 export function phrase([t,a],B,n){ const O=i=>B[a[i]].le, Maj=s=>s.charAt(0).toUpperCase()+s.slice(1), f=B[a[0]].g==='f', S=Maj(O(0)); const de=s=>s.replace(/^le /,'du ').replace(/^la /,'de la ').replace(/^l’/,'de l’'), aa=s=>s.replace(/^le /,'au ').replace(/^la /,'à la ').replace(/^l’/,'à l’');
  switch(t){case'gauche':return `${S} est à gauche ${de(O(1))}, de près ou de loin.`;case'colle':return `${S} est juste à gauche ${de(O(1))}.`;case'voisin':return `${S} est juste à côté ${de(O(1))}.`;case'loin':return `${S} ne touche pas ${O(1)}.`;case'bout':return `${S} est à un bout du fil.`;case'pasbout':return `${S} n’est pas au bout du fil.`;case'milieu':return `${S} est au milieu du fil.`;case'ecart':return a[2]===1?`Il y a un seul oiseau entre ${O(0)} et ${O(1)}.`:`Il y a ${NB[a[2]]} oiseaux entre ${O(0)} et ${O(1)}.`;case'entre':return `${S} est entre ${O(1)} et ${O(2)}.`;case'rang':return `${S} est ${f?'la':'le'} ${(f?ORDF:ORD)[a[1]]} en partant de la gauche.`;case'pasrang':return `${S} n’est pas ${f?'la':'le'} ${(f?ORDF:ORD)[a[1]]} en partant de la gauche.`} }
 export const solutions=(ind,n,P=permutations(n))=>P.filter(p=>{const q=inverse(p);return ind.every(([t,a])=>TEST[t](q,a,n))});

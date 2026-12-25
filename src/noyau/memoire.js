@@ -1,8 +1,10 @@
 // Tout reste sur l'appareil. Si le stockage est indisponible, on joue quand même (mémoire vive).
-const P='buissonniere.', vive={};
-export function lire(cle,defaut){ try{const v=localStorage.getItem(P+cle); return v==null?(cle in vive?vive[cle]:defaut):JSON.parse(v)}catch{return cle in vive?vive[cle]:defaut} }
-export function ecrire(cle,val){ vive[cle]=val; try{localStorage.setItem(P+cle,JSON.stringify(val))}catch{} }
-export function effacer(cle){ delete vive[cle]; try{localStorage.removeItem(P+cle)}catch{} }
+const P='linotte.', vive={};
+// Ce qui dépend des mots (parties en cours, questions déjà vues, grilles) est rangé à part dans chaque langue : changer la langue du téléphone ne casse et n'efface rien.
+const EN=typeof LANGUE!=='undefined'&&LANGUE==='en', K=cle=>EN&&/^(partie|vus|ronde|promenade)(\.|$)/.test(cle)?'en.'+cle:cle;
+export function lire(cle,defaut){ cle=K(cle); try{const v=localStorage.getItem(P+cle); return v==null?(cle in vive?vive[cle]:defaut):JSON.parse(v)}catch{return cle in vive?vive[cle]:defaut} }
+export function ecrire(cle,val){ cle=K(cle); vive[cle]=val; try{localStorage.setItem(P+cle,JSON.stringify(val))}catch{} }
+export function effacer(cle){ cle=K(cle); delete vive[cle]; try{localStorage.removeItem(P+cle)}catch{} }
 export function toutEffacer(){ for(const k in vive)delete vive[k]; try{Object.keys(localStorage).filter(k=>k.startsWith(P)).forEach(k=>localStorage.removeItem(k))}catch{} }
 const DEFAUT={sons:true,ambiance:true,vibrations:true,sablier:false,pause:true,theme:'auto',bienvenue:false};
 export const reglages={...DEFAUT,...lire('reglages',{})};

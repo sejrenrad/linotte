@@ -1,6 +1,6 @@
 // Planche de portraits à choisir : commune à « Qui chante ? », « À qui la plume ? » et « Qui suis-je ? ».
 import '../jeux/portraits.css';
-import {h,sprite,svg} from './dom.js'; import {ico} from './icones.js'; import {tete} from './ui.js'; import {OISEAUX,OISEAU} from '../donnees/oiseaux.js';
+import {h,sprite,svg,dit} from './dom.js'; import {ico} from './icones.js'; import {tete} from './ui.js'; import {OISEAUX,OISEAU} from '../donnees/oiseaux.js';
 const TONS=['#CFE1F4','#F8E3B0','#D6EBDB','#F6D9DC','#E3DAF5','#FBDDC8'];
 const rvb=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)), loin=(a,b)=>Math.hypot(...rvb(a).map((v,i)=>v-rvb(b)[i]));
 // Les fonds des portraits : chacun le sien, jamais celui de la page (on dirait un trou).
@@ -21,7 +21,7 @@ export function planche(ids,{images=true,cm=false,colonnes=2,surChoix,nom='Oisea
     // Montre la bonne réponse, celle qu'on a donnée et celle du robot.
     reveler(ok,moi,robot,r){for(const k in B){const b=B[k], bon=k===ok, vote=k===moi||!!robot&&k===r; b.disabled=true;b.classList.remove('choisi');b.classList.toggle('ok',bon);b.classList.toggle('non',vote&&!bon);b.classList.toggle('pale',!bon&&!vote); if(!bon&&!vote)continue;
       b.append(h('i.verdict-p',ico(bon?'valider':'fermer')))}
-      if(robot){el.classList.add('dits-p');[[null,moi],[robot,r]].forEach(([qui,id])=>el.append(h('span.avis-p',{class:(id===ok?'juste':'faux')+(/[^ -]{10}/.test(OISEAU[id].nom)?' long-av':'')},tete(qui),h('span',h('small',qui?`${qui.court||qui.nom} a dit`:'Tu as dit'),h('b',cesure(OISEAU[id].nom))),h('i.verdict-p',ico(id===ok?'valider':'fermer')))))}}};
+      if(robot){el.classList.add('dits-p');[[null,moi],[robot,r]].forEach(([qui,id])=>el.append(h('span.avis-p',{class:(id===ok?'juste':'faux')+(/[^ -]{10}/.test(OISEAU[id].nom)?' long-av':'')},tete(qui),h('span',h('small',qui?`${qui.court||qui.nom}${dit(' a dit')}`:'Tu as dit'),h('b',cesure(OISEAU[id].nom))),h('i.verdict-p',ico(id===ok?'valider':'fermer')))))}}};
 }
 // Des voisins plausibles : même milieu, taille proche, puis n'importe qui.
 export function voisins(rng,id,n,{niv=3,permis=null}={}){

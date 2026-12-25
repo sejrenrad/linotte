@@ -1,0 +1,338 @@
+S1|Which planet is closest to the Sun?|Mercury|Venus|Mars|Earth|But the hottest is Venus, because of its very thick atmosphere.
+S1|What is the largest planet in the Solar System?|Jupiter|Saturn|Neptune|Earth|You could fit more than a thousand Earths inside it.
+S1|How many planets are there in the Solar System?|Eight|Seven|Nine|Twelve|Since 2006, Pluto has been classed as a dwarf planet.
+S1|Why is Mars red?|Its soil contains rust|It is very hot there|It is covered in lava|It reflects Venus|It is iron oxide, in the form of very fine dust.
+S2|How long does sunlight take to reach us?|About eight minutes|One second|One hour|One day|So the Sun you see is always the Sun of eight minutes ago.
+S1|How many bones are there in an adult skeleton?|206|106|306|406|A baby has many more: some of them join together as we grow.
+S1|What is the largest organ of the human body?|The skin|The liver|The brain|The lungs|Nearly two square metres of it, weighing several kilos.
+S2|Where is the smallest bone in the body?|In the ear|In the nose|In the foot|In the hand|The stirrup: about three millimetres long. It passes sounds along.
+S2|At roughly what temperature does water boil at the top of Mont Blanc?|85 °C|100 °C|120 °C|60 °C|The air is thinner up there. Cooking pasta takes patience.
+S1|Which gas do plants take from the air in order to grow?|Carbon dioxide|Helium|Nitrogen|Ozone|With water and light, they turn it into sugar, and give off oxygen.
+S2|Which gas makes up almost four fifths of the air?|Nitrogen|Oxygen|Carbon dioxide|Hydrogen|Oxygen accounts for only about one fifth.
+S1|Why is the sky blue?|Air scatters blue light most|It reflects the sea|Space is blue|Ozone colours it|In the evening, light crosses more air. The blue gets lost on the way and the red is left.
+S2|You count the seconds from lightning to thunder. How do you turn them into kilometres?|Divide by three|Multiply by three|Add three|Divide by ten|Sound travels one kilometre in about three seconds.
+S1|Who discovered penicillin in 1928?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch|Some mould had moved into a dish he left behind when he went on holiday.
+S1|Which scientist started thinking when he saw an apple fall?|Isaac Newton|Galileo|Albert Einstein|Blaise Pascal|He told the story himself. But the apple did not land on his head.
+S1|Which disease did Pasteur vaccinate a child against in 1885?|Rabies|Flu|Measles|Smallpox|Little Joseph Meister was nine years old.
+S1|What shape are the cells in a honeycomb?|Hexagons|Squares|Circles|Pentagons|Six sides: no wasted space, and as little wax as possible.
+S2|What is the only even prime number?|2|0|4|6|Every other even number can be divided by it.
+S2|How many eggs are there in a gross, that is, twelve dozen?|144|124|120|1,200|Buttons, combs and thimbles used to be sold by the gross.
+S1|How many seconds are there in an hour?|3,600|360|6,000|1,440|Sixty times sixty. 1,440 is the number of minutes in a day.
+S1|What is the main cause of the tides?|The Moon|The wind|The currents|The whales|The Sun helps: when the two line up, the tides are stronger.
+S2|Why do we have seasons?|The Earth’s axis is tilted|The Earth moves away|The Sun burns less brightly|The Moon hides the Sun|In early January, the Earth is actually at its closest to the Sun.
+S1|Which metal is liquid at room temperature?|Mercury|Lead|Tin|Silver|It used to be called quicksilver.
+S2|What is a diamond made of?|Carbon|Glass|Quartz|Salt|Just like the graphite in a pencil, but arranged differently.
+S2|Which metal has the symbol Au?|Gold|Silver|Aluminium|Copper|From the Latin aurum. Silver is Ag, from argentum.
+S2|What makes the sound of thunder?|Air heated in a flash|Clouds bumping together|Heavy rain|Lightning hitting the ground|Lightning heats the air to nearly 30,000 °C: it expands with a bang.
+S1|What does a barometer measure?|Air pressure|Temperature|Wind strength|Humidity|When it drops quickly, bad weather is often on its way.
+S2|What does mycology study?|Fungi|Flies|Muscles|Myths|The Greek word mukes means mushroom.
+S1|How many teeth does an adult have, counting wisdom teeth?|32|28|24|36|There are only twenty milk teeth.
+S1|What does the Beaufort scale measure?|Wind strength|Earthquakes|Wave height|How hot chillies are|From 0, when smoke rises straight up, to 12, a hurricane.
+S2|How often does Halley’s Comet come back?|About every 76 years|Every 10 years|Every 200 years|Every 1,000 years|It is next due in 2061. That leaves time to pick a good spot.
+S1|What does a light year measure?|A distance|A length of time|A speed|A temperature|How far light travels in a year: nearly ten thousand billion kilometres.
+S2|What shape is a small raindrop as it falls?|A ball|A teardrop|A comma|A cube|The biggest ones flatten out, a bit like a bread bun.
+S1|How many arms does a snowflake usually have?|Six|Four|Five|Eight|As it freezes, water almost always arranges itself in hexagons.
+S2|How many sunrises a day can you see from the Space Station?|Sixteen|One|Two|Forty|It goes round the Earth in an hour and a half.
+S2|Who measured the Earth using a shadow, over two thousand years ago?|Eratosthenes|Pythagoras|Archimedes|Ptolemy|He ran the library of Alexandria. He was out by 16% or by almost nothing, depending on how long his unit, the stadion, really was.
+S1|Who is said to have jumped out of his bath shouting “Eureka!”?|Archimedes|Socrates|Euclid|Hippocrates|Eureka means “I have found it” in Greek.
+S1|Why does ice float?|It is less dense than water|It is colder|It contains salt|It is smoother|Water takes up more room when it freezes. Few liquids do that.
+S1|Roughly how many times does your heart beat in a day?|100,000 times|1,000 times|10,000 times|A million times|And you never have to think about it, not even once.
+S1|What happens when you get goose pimples?|Your hairs stand on end|Your skin shrinks|Your blood cools down|Your bones tremble|A leftover from the days when we had fur to fluff up, as birds do with their feathers.
+S2|What comes next: 1, 1, 2, 3, 5, 8…?|13|11|12|16|Each number is the sum of the two before it. You can find this series in pine cones.
+S2|What was the first animal to orbit the Earth?|A dog|A monkey|A cat|A mouse|Laika, in 1957, aboard Sputnik 2.
+S1|Which part of the eye changes size with the light?|The pupil|The retina|The eyelid|The white of the eye|The iris, the coloured part, opens and closes it.
+S2|Which sense is most closely tied to emotional memories?|Smell|Sight|Touch|Taste|Smells pass very close to the parts of the brain that look after memories.
+S1|What does the brain do at night?|It sorts memories|It stops|It forgets everything|It empties itself|A good night’s sleep really does help you remember what you have learnt.
+L1|What does “to stand someone up” mean?|Fail to turn up to meet them|Help them out of a chair|Make them laugh|Take them dancing|And without a word of warning, or it doesn’t really count.
+L1|What does “to crane your neck” mean?|Stretch it to see better|Catch a cold|Fall asleep sitting up|Wear a thick scarf|Like the bird, which has plenty of neck to stretch.
+L1|What is someone who is “woolgathering” doing?|Daydreaming|Knitting|Telling lies|Saving money|People once wandered the fields picking tufts of wool off the hedges.
+L2|In Shakespeare’s day, what was a “wild goose chase”?|A kind of horse race|A hunt in the marshes|A children’s dance|A sea voyage|The riders had to follow the leader everywhere, like geese in flight.
+L1|What does “to bury your head in the sand” mean?|Refuse to see a problem|Hunt for treasure|Sleep very late|Enjoy the seaside|It is said of the ostrich, but a real one never does it.
+L1|What is a “sitting duck”?|An easy target|A patient person|A lazy cook|A heavy sleeper|A duck resting on the water is far easier to aim at than one in flight.
+L2|Which bird’s name usually stays the same in the plural?|Grouse|Goose|Swallow|Finch|One grouse, two grouse. But one goose, two geese.
+L2|What do “dust”, “cleave” and “sanction” have in common?|Each has opposite meanings|They have no plural|They come from Arabic|They are all colours|You dust a shelf to take powder off, and dust a cake to put some on.
+L1|What is a palindrome?|A word that reads both ways|A very long word|A word with no vowels|A made-up word|Kayak, radar, level. You can check them backwards.
+L2|Where do wellington boots get their name?|From a duke|From a New Zealand city|From a Latin word|From a brand of soap|The Duke of Wellington wore a new style of leather boot. Rubber came later.
+L2|Who gave the sandwich its name?|An English earl|A London baker|A French chef|A Roman general|The Earl of Sandwich ate this way so as not to leave his desk, or his card table.
+L2|What does “platypus” mean in Greek?|Flat foot|Bird’s beak|Mole’s egg|Fresh water|The beak is in its scientific name: Ornithorhynchus, “bird snout”.
+L1|What is the “crow’s nest” on a ship?|A lookout high on the mast|The captain’s cabin|A tangle of ropes|The kitchen|On whaling ships, it was often just a barrel fixed to the mast.
+L1|What does “as the crow flies” mean?|In a straight line|Very high up|Early in the morning|Without a sound|Real birds often take detours, to make the most of the wind.
+L2|What does “vernal” mean?|Of the spring|Of the evening|Of the winter|Of the sea|The vernal equinox falls around 20 March.
+L1|What is a bird’s “plumage”?|Its feathers|Its song|Its nest|Its eggs|In the fable, the fox praises the crow’s fine plumage. We know what happens to the cheese.
+L2|What is a “canard” in a newspaper?|A false story|A photograph|A crossword|A small advert|The word is French for duck. This kind has no feathers.
+L1|What do you throw when you play ducks and drakes?|Flat stones|Breadcrumbs|Darts|Feathers|They skip across the water, and you count the bounces.
+L2|A hobby is a pastime. What else is it?|A small falcon|A kind of hat|A garden tool|A dry biscuit|It catches dragonflies in the air, and eats them without landing.
+L2|What does it mean to wear “borrowed plumes”?|Take credit for others’ work|Dress in blue|Hire a costume|Follow the fashion|In Aesop’s fable, a jackdaw dresses up in other birds’ feathers. It ends up plucked.
+L2|“Parting is such sweet sorrow.” What do we call “sweet sorrow”?|An oxymoron|A rhyme|A proverb|A riddle|Two words that contradict each other, side by side. Juliet says it to Romeo.
+L1|Which famous architect had a bird’s name?|Christopher Wren|Inigo Jones|John Nash|Norman Foster|The wren is tiny. His cathedral, St Paul’s in London, is not.
+L2|What is the “&” sign called?|An ampersand|An asterisk|A hash|A cedilla|It began as the letters e and t, “and” in Latin, written in a single stroke.
+L1|What does a philatelist collect?|Stamps|Butterflies|Coins|Postcards|Many stamps have birds on them. A coincidence?
+L1|What does “a little bird told me” mean?|I won’t say who told me|I heard a bird sing|I am only joking|I had a strange dream|The little bird is usually a friend, or a neighbour.
+L2|Which animal is hidden in the word “chivalry”?|The horse|The goat|The lion|The dog|It comes from an old word for horseman, just like “cavalry”.
+L2|Which small animal is hidden in the word “muscle”?|A mouse|A worm|A flea|A fly|In Latin, musculus means little mouse: it seems to run about under the skin.
+L2|What did “nice” mean in the Middle Ages?|Foolish|Handsome|Rich|Clean|From the Latin nescius, ignorant. The word has improved with age.
+L1|Complete the proverb: a bird in the hand is worth…|Two in the bush|A dozen eggs|Its weight in gold|Three in the nest|In other words, what you have is better than what you might get.
+L1|Complete the proverb: one swallow doesn’t make…|A summer|A nest|A flock|A journey|Aristotle said it over 2,300 years ago, but about the spring.
+L1|What is a “scatterbrain”?|A forgetful, dreamy person|A very clever person|A careless gardener|A great talker|In French, it is a “linnet’s head”, tête de linotte. That is how this game got its name.
+L2|What is a “swansong”?|A last performance|A sad love song|A call for help|A lullaby|The ancients said that the swan sang beautifully just before it died.
+L2|What does “to ruffle someone’s feathers” mean?|Annoy them|Steal their pillow|Copy them|Congratulate them|A calm person stays “unruffled”, with every feather in place.
+L1|What does “to feather your own nest” mean?|Make yourself richer|Tidy your bedroom|Have many children|Move to the country|Usually with somebody else’s feathers.
+L2|What does “crepuscular” mean?|Active at twilight|Covered in wrinkles|Afraid of the dark|Asleep all winter|Like the woodcock and the nightjar, out at dusk and at dawn.
+L1|Something will happen “when pigs fly”. When is that?|Never|In spring|In a hundred years|Tomorrow|An old version of the saying adds that they fly with their tails forward.
+L2|Which word comes from avis, the Latin for “bird”?|Aviation|Avenue|Average|Avocado|So does “aviary”, with rather more feathers.
+L2|Where does the word “pants” come from?|An Italian comedy character|A Spanish town|An Indian cloth|A general|It is short for pantaloons, after Pantalone, an old Venetian merchant in long hose.
+L2|Which word comes from Arabic?|Cotton|Butter|Apple|Bread|Like sugar, syrup and magazine, which all reached English by way of Arabic.
+L2|Which word contains the five vowels in alphabetical order?|Facetious|Education|Sequoia|Behaviour|The other three have all five as well, but jumbled up.
+S1|How many faces does a cube have?|Six|Four|Eight|Twelve|And twelve edges, and eight corners.
+S1|How many sides does an octagon have?|Eight|Six|Seven|Ten|Octo, as in “October”: it was the eighth month for the first Romans.
+S1|What is 15% of 200?|30|15|20|45|10% is 20, and 5% is 10.
+S1|Which planet is famous for its rings?|Saturn|Mars|Venus|Mercury|They are mostly lumps and grains of ice. In his small telescope, Galileo thought he saw two ears.
+S2|Which planet would be light enough to float on water?|Saturn|Mercury|Earth|Mars|On average, it is less dense than water. Now to find a big enough bath.
+S2|Which planet spins lying on its side?|Uranus|Jupiter|Mars|Mercury|Each of its poles has about forty years of sunshine, then forty years of night.
+S1|Which planet is furthest from the Sun?|Neptune|Uranus|Saturn|Jupiter|It takes nearly 165 years to go round it.
+S2|Which planet takes longer to spin once than to go round the Sun?|Venus|Mars|Saturn|Neptune|It takes 243 days to turn on itself, and 225 to go round the Sun.
+S1|What is a shooting star?|Dust burning up in the air|A falling star|A lost satellite|A flash of lightning|Often no bigger than a grain of sand. You can see plenty around 12 August.
+S1|What is the Sun?|A star|A planet|A comet|A volcano|Light from the next nearest one takes more than four years to reach us.
+S1|Which star shows the way north?|The Pole Star|Sirius|Betelgeuse|The evening star|The evening star is really a planet: Venus.
+S1|Which galaxy do we live in?|The Milky Way|Andromeda|Orion|The Great Bear|Far from towns, it draws a long pale trail across the summer sky.
+S2|How long does the Moon take to go round the Earth?|About 27 days|One day|About 7 days|One year|There are just over 29 days between two full moons, because the Earth moves on too.
+S2|Why do we always see the same side of the Moon?|It spins once per orbit|It does not spin at all|The far side is see-through|The Sun hides it|It turns once on itself in the time it takes to go once round the Earth.
+S1|How heavy would you feel on the Moon?|Six times lighter|Twice as heavy|Just the same|A hundred times lighter|A ten-kilo bag would seem to weigh less than two.
+S2|How far away is the Moon?|About 384,000 km|About 3,800 km|About 38,000 km|About 38 million km|You could almost line up thirty Earths in between.
+S1|How many litres of blood does an adult have?|About five|About one|About fifteen|About thirty|The heart pumps that much every minute, at rest.
+S2|Where does the body make red blood cells?|In the bone marrow|In the heart|In the stomach|In the lungs|About two million every second.
+S1|What are white blood cells for?|Defending us|Digesting food|Breathing|Seeing in the dark|They find germs and get rid of them.
+S1|Which vitamin does the skin make in sunlight?|Vitamin D|Vitamin C|Vitamin A|Vitamin K|It helps the bones to take in calcium.
+S2|How many basic tastes can the tongue recognise?|Five|Two|Three|Twenty|Sweet, salty, sour, bitter and umami, the taste of a good broth.
+S1|What is the longest bone in the body?|The femur|The tibia|The humerus|The collarbone|It runs from the hip to the knee.
+S2|How many chromosomes do our cells usually contain?|46|12|23|100|Arranged in twenty-three pairs: half from the father, half from the mother.
+S2|Where are the carpal bones?|In the wrist|In the foot|In the back|In the ear|Eight little bones, set out in two rows.
+S1|What is normal body temperature?|About 37 °C|About 30 °C|About 34 °C|About 42 °C|Many birds run at over 40 °C.
+S1|What is a water molecule made of?|Hydrogen and oxygen|Carbon and nitrogen|Salt and iron|Helium|Two atoms of the first to one of the second.
+S2|What is the most common element in the Universe?|Hydrogen|Iron|Oxygen|Gold|It is also the simplest and the lightest.
+S1|Which of these metals is attracted to a magnet?|Iron|Gold|Aluminium|Copper|So are nickel and cobalt.
+S1|Which gas makes party balloons rise?|Helium|Oxygen|Nitrogen|Carbon dioxide|Named after helios, the Sun, where it was discovered before it was found on Earth.
+S1|What is glass made from?|Melted sand|Ice|Plastic|Chalk|It has to be heated to over a thousand degrees.
+S2|What is it called when ice turns straight into vapour?|Sublimation|Melting|Condensation|Infusion|That is why frozen washing on the line dries in the end.
+S1|Which of these travels fastest?|Light|Sound|A fighter jet|A rocket|In one second, it could go round the Earth more than seven times.
+S2|How fast does sound travel through air?|About 340 m/s|About 34 m/s|About 3,400 m/s|300,000 km/s|In water, it goes more than four times faster.
+S1|Why is there no sound in space?|There is no air|It is too cold|It is too dark|It is too big|Sound needs something to travel through.
+S1|How many colours do we usually count in a rainbow?|Seven|Five|Ten|Three|It was Newton who settled on seven. In fact, they melt into one another.
+S2|Where is the Sun when you are looking at a rainbow?|Behind you|In front of you|Right overhead|Below the horizon|And it has to be fairly low, hence the fine rainbows of morning and evening.
+S2|What does an anemometer measure?|Wind speed|Humidity|The size of flowers|Noise|The most common kind has little cups that spin round.
+S1|What does a seismograph record?|Earthquakes|Heat|Depth|Time|It picks up tremors that nobody can feel.
+S1|What does a speleologist explore?|Caves|Volcanoes|The sea bed|Glaciers|Some go down more than two kilometres underground.
+S1|What does an entomologist study?|Insects|Stars|Words|Stones|We know of about a million species of insect.
+S2|Who suggested in 1543 that the Earth goes round the Sun?|Nicolaus Copernicus|Isaac Newton|Christopher Columbus|Ptolemy|His book was printed in the very year he died.
+S1|Who explained evolution by natural selection?|Charles Darwin|Louis Pasteur|Isaac Newton|Carl Linnaeus|In 1859, more than twenty years after his voyage round the world.
+S2|What mainly sets Darwin’s Galápagos finches apart from one another?|The shape of their beaks|The colour of their eyes|The number of their toes|The length of their tails|From the thickest to the finest, each is suited to what the bird eats.
+S2|Who invented the electric battery?|Alessandro Volta|Thomas Edison|Benjamin Franklin|Nikola Tesla|Around 1800, by piling up discs of metal and wet card. The volt is named after him.
+S1|Who gave us the formula E = mc²?|Albert Einstein|Marie Curie|Isaac Newton|Galileo|A tiny amount of mass holds an enormous amount of energy.
+S2|Who discovered the laws of heredity by growing peas?|Gregor Mendel|Charles Darwin|Louis Pasteur|Carl Linnaeus|In his monastery garden. It took people some thirty-five years to see the point.
+S1|Which artist drew flying machines after watching birds?|Leonardo da Vinci|Raphael|Rembrandt|Claude Monet|He filled a whole notebook on the flight of birds, around 1505.
+S2|Which bird inspired the nose of a Japanese high-speed train?|The kingfisher|The heron|The golden eagle|The razorbill|It enters the water with hardly a splash. The train leaves tunnels with less noise.
+S2|Which plant gave its inventor the idea for Velcro?|Burdock|Nettle|Milk thistle|Ivy|Its burrs clung to the coat of the inventor’s dog.
+S1|How many degrees are there in a right angle?|90|45|100|180|That is a quarter of a full turn.
+S1|What do the three angles of a triangle add up to?|180 degrees|90 degrees|270 degrees|360 degrees|Pointed or flat, any triangle on a sheet of paper gives the same answer.
+S1|Roughly what is the value of pi?|3.14|2.72|1.61|3.41|It links the distance round a circle to its width, and its decimals never end.
+S2|What is the letter L worth in Roman numerals?|50|10|100|500|I, V, X, L, C, D, M: 1, 5, 10, 50, 100, 500, 1,000.
+S2|How do you write 2026 in Roman numerals?|MMXXVI|MMXVI|MCMXXVI|MMXXIV|A thousand, a thousand, ten, ten, five and one.
+S2|How many minutes are there in a day?|1,440|1,000|2,400|3,600|Twenty-four times sixty.
+S1|How many days are there in a leap year?|366|365|364|367|The extra day is 29 February.
+S1|How many zeros are there in a billion?|Nine|Six|Seven|Twelve|A billion seconds is nearly thirty-two years.
+S2|Which of these is a prime number?|29|21|27|33|The other three can all be divided by three.
+S1|Which unit on a light bulb tells you its power?|The watt|The volt|The litre|The metre|Named after James Watt, who greatly improved the steam engine.
+S1|Which stone can float on water?|Pumice|Granite|Marble|Slate|It is lava, full of air bubbles.
+S2|What is chalk made of?|Tiny sea shells|Flour|Salt|Ash|The white cliffs of Dover were once at the bottom of the sea.
+S1|Where does Guérande salt, loved by cooks, come from?|Evaporated sea water|A mountain|A tree|A river|The sun and the wind do most of the work.
+S2|How old is the Earth?|About 4.5 billion years|About 6,000 years|About 65 million years|About 14 billion years|If its whole story fitted into one year, we would turn up late on 31 December.
+S2|When did the great dinosaurs die out?|66 million years ago|10,000 years ago|A million years ago|A billion years ago|Only one branch survived: the birds.
+S1|What protects us from the Sun’s ultraviolet rays, high in the atmosphere?|The ozone layer|The clouds|The fog|A layer of snow|It had grown thin. Now that certain gases are banned, it is mending.
+S2|Who published the first program for a calculating machine, in 1843?|Ada Lovelace|Marie Curie|Alan Turing|Blaise Pascal|A century before the first computers.
+S1|How much of the Earth’s surface is covered by water?|About 70%|About 20%|About 50%|About 95%|But only three per cent of all that water is fresh, and most of it is locked up in ice.
+S2|Why is the sea salty?|Rivers bring salts to it|Fish cry|The sea bed is made of sugar|The Moon pours salt in|Water has been wearing down rocks for billions of years. It evaporates, the salt stays.
+S2|Which cloud brings thunderstorms?|Cumulonimbus|Cirrus|Mist|Stratus|It can tower over ten kilometres high, and spreads out at the top like an anvil.
+S1|What is a cloud made of?|Droplets of water or ice|Smoke|Cotton wool|Stardust|A fine white cloud can weigh several hundred tonnes.
+S2|What is the lowest possible temperature?|About −273 °C|0 °C|−100 °C|−1,000 °C|It is called absolute zero.
+S1|Why does a road sometimes look wet in the distance in summer?|It is a mirage|It has just rained|The tar is melting|It is dew|The very hot air near the ground bends the light and reflects the sky.
+S1|What lifts a kite?|The wind|A gas|Its string|Its tail|It leans on the air, a little like the wing of a gliding bird.
+S2|What comes next: 1, 4, 9, 16…?|25|20|24|32|They are the squares: 1 × 1, 2 × 2, 3 × 3, 4 × 4, 5 × 5.
+S1|How many triangles do you get if you draw both diagonals of a square?|Four|Two|Six|Three|Try it by folding a paper napkin.
+S2|What does the retina do?|Catches light inside the eye|Closes the eyelids|Makes tears|Colours the eyes|The image lands there upside down. The brain copes: it knows which way is up.
+L1|What do children do when they “play truant”?|Skip school|Act in a play|Tell the truth|Play alone|Bunking off, skiving, wagging it: there are nearly as many words as excuses.
+L1|What does it mean to have “a bee in your bonnet”?|Keep on about one idea|Have untidy hair|Be very busy|Be afraid of insects|It goes round and round in there, buzzing.
+L1|You have “pins and needles” in your foot. What do you feel?|A tingling|A splinter|A cold draught|A tight shoe|A nerve has been squeezed. Just move about a little.
+L1|What does “has the cat got your tongue?” mean?|Why are you so quiet?|Are you hungry?|Did you get scratched?|Do you like animals?|Nobody knows where it comes from. The cat isn’t saying.
+L1|If someone calls you “chicken”, what do they think you are?|Scared|Hungry|Noisy|Late|Rather unfair: a mother hen will fly at a cat to protect her chicks.
+L1|What does it mean to have “a frog in your throat”?|Be hoarse|Be a good swimmer|Have eaten too much|Tell lies|In France, it is a cat that you have in your throat.
+L2|Which poet hung an albatross around a sailor’s neck?|Coleridge|Keats|Wordsworth|Byron|In The Rime of the Ancient Mariner. We still call a heavy burden “an albatross”.
+L1|Complete the proverb: birds of a feather…|Flock together|Fly south|Share one nest|Sing at dawn|People who are alike seek each other out. So do starlings, in their thousands.
+L1|Complete the proverb: when the cat’s away…|The mice will play|The dog will sleep|The birds will sing|The milk will keep|Much the same is said all over Europe. In France, the mice dance.
+L2|What does “don’t count your chickens before they’re hatched” warn against?|Being sure too soon|Keeping too many hens|Eating too many eggs|Being bad at sums|In an old fable, a milkmaid dreams of the riches to come, and spills her milk.
+L1|What is a “bird of ill omen”?|Someone who brings bad news|A bird that is unwell|A poor singer|A shy person|In Rome, priests called augurs looked for signs in the flight of birds.
+L1|What is a “night owl”?|Someone who stays up late|Someone who snores|A wise old teacher|A bad dream|The opposite is an early bird, or a lark.
+L2|If your “hackles” are up, how do you feel?|Angry|Sleepy|Hungry|Proud|Hackles are the neck feathers that a cockerel raises before a fight.
+L1|What is a “lame duck”?|Someone with no power left|A joke that falls flat|A poor swimmer|A late guest|It is often said of a leader who is about to leave office.
+L1|What does “to spread your wings” mean?|Try new things on your own|Take a plane|Have a good stretch|Take up too much room|Like a young bird leaving the nest.
+L1|What does “to eat like a bird” mean?|Eat very little|Eat seeds|Eat outdoors|Eat very fast|Unfair: in winter, a tit eats nearly a third of its own weight every day.
+L2|In the 17th century, what was a “decoy”?|A pond for catching ducks|A fishing rod|A hat with feathers|A wooden whistle|The word comes from Dutch. Ducks were lured down a narrow channel, into a net.
+L1|What is a “gullible” person like?|Easily fooled|Fond of the sea|Always hungry|Very noisy|“Gull” is an old word for someone who is easily tricked.
+L1|What does “to go off at a tangent” mean?|Suddenly change the subject|Lose your temper|Get a good suntan|Leave without paying|In geometry, a tangent touches a circle, then carries straight on.
+L1|What is a “squabble”?|A silly quarrel|A baby pigeon|A thick soup|A muddy puddle|A baby pigeon is a “squab”. They squabble too, at mealtimes.
+L1|What should you do if you are told to “pipe down”?|Be quiet|Play the flute|Come downstairs|Drink up|On ships, the last whistle of the evening sent the crew below deck.
+L1|What does “to be up with the lark” mean?|Be out of bed very early|Be in high spirits|Be singing in tune|Be at the top of a tree|The skylark often starts to sing before sunrise.
+L1|What is a “dab hand”?|Someone very skilled|A light tap|A wet glove|A painter’s rag|You can be a dab hand at cooking, at knitting, or at naming birds.
+L1|What does “to smell a rat” mean?|Suspect a trick|Have a bad cold|Need to clean the house|Be very hungry|A terrier does it for real, long before we notice anything.
+L1|What does “to have the blues” mean?|Feel sad|Feel cold|Be good at painting|Be very calm|It gave its name to a kind of music, born in the American South.
+L2|What does “to carry coals to Newcastle” mean?|Do something pointless|Work very hard|Travel a long way|Keep everyone warm|Newcastle already had more coal than it knew what to do with.
+L2|What does “to rob Peter to pay Paul” mean?|Pay a debt with a new one|Share things out fairly|Muddle people’s names|Steal from a church|Peter will be wanting his money back too, sooner or later.
+L1|What does “to kill two birds with one stone” mean?|Do two things in one go|Be a very good shot|Have bad luck|Make two enemies|Kinder people prefer to “feed two birds with one scone”.
+L1|What does “to sit on the fence” mean?|Refuse to take sides|Rest after a long walk|Spy on the neighbours|Wait for the bus|There is a good view of both sides, but it is not very comfortable.
+L1|What does “to take French leave” mean?|Go without saying goodbye|Go on a long holiday|Kiss everyone goodbye|Leave a big tip|The French say the same thing… about the English.
+L2|Which word simply takes an “s” in the plural?|Chief|Thief|Leaf|Wolf|One chief, two chiefs, like roofs and reefs. But thieves, leaves and wolves.
+L2|What is the plural of “passer-by”?|Passers-by|Passer-bys|Passers-bys|Passer-bies|It is the passers who become many, not the “by”.
+L2|Which of these words is already a plural?|Criteria|Formula|Area|Camera|One criterion, two criteria. The other three are singular.
+L2|What does the start of the word “hemisphere” mean?|Half|Round|Top|Sea|Greek says hemi-, Latin says semi-, as in “semicircle”.
+L2|What does a numismatist collect?|Coins|Stamps|Shells|Keys|From the Latin numisma, a coin.
+L2|What colour is something “cerulean”?|Sky blue|Pale yellow|Dark green|Bright red|The word probably comes from caelum, the Latin for sky.
+L2|Who gave their name to the cardigan?|A cavalry officer|A sheep farmer|A famous tailor|An actress|The Earl of Cardigan, who led the Charge of the Light Brigade in 1854.
+L2|“Window” comes from a Viking word. What did it mean?|Wind eye|Light hole|Glass door|Wall gap|Vindauga, in Old Norse. There was no glass in it, so the wind came in too.
+L2|Where does the word “silhouette” come from?|A French minister|A dancer|A village|A bird|Étienne de Silhouette was only in office for a few months, barely a shadow.
+L2|Where does the word “boycott” come from?|A land agent in Ireland|A cricket club|A sailors’ song|A cotton mill|In 1880, Captain Boycott’s neighbours all refused to work for him or speak to him.
+L2|Which language does the word “robot” come from?|Czech|German|Japanese|Latin|It comes from robota, forced labour, and from a play written in 1920.
+L2|Which people gave us the words “kayak” and “anorak”?|The Inuit|The Vikings|The Russians|The Dutch|The first is a hunting boat, the second a coat to keep out the wind.
+L2|Which language does the word “yoghurt” come from?|Turkish|Greek|Arabic|Italian|It can be spelled with or without the h.
+L2|Which people’s language gave us the word “chocolate”?|The Aztecs|The Swiss|The Romans|The Zulus|Their language, Nahuatl, also gave us tomato and avocado.
+L1|Which language gave us “opera”, “piano” and “solo”?|Italian|Spanish|German|Greek|Music has been speaking Italian for more than three centuries.
+L2|What did the word “deer” mean in Old English?|Any wild animal|A close friend|A forest|A horn|In German, Tier still means animal.
+L2|Which ingredient is hidden in the word “salary”?|Salt|Saffron|Honey|Oil|Latin salarium comes from sal, salt. But nothing proves that soldiers were paid in it.
+L2|Where does the word “candidate” come from?|A white toga|A sweet|A ladder|A horse|In Rome, people who wanted to be elected dressed in white: candidus.
+L1|Where does the word “calculate” come from?|Small pebbles|A mathematician|A star|A snake|Calculus, in Latin. People used them for counting.
+L2|What did “school” mean in ancient Greek?|Leisure|Punishment|Book|Silence|Skhole: free time, the kind you take in order to learn.
+L1|What do we call it when a word sounds like its meaning, as in “cuckoo” or “miaow”?|Onomatopoeia|A proverb|A rhyme|An abbreviation|The cuckoo, the hoopoe and the chiffchaff are all named after their songs.
+L2|Which sentence contains every letter of the alphabet?|“The quick brown fox jumps over the lazy dog”|“She sells sea shells on the sea shore”|“Twinkle, twinkle, little star”|“Once upon a time, there was a king”|It is called a pangram. This one was used to test typewriters.
+L2|What is the “~” sign called?|A tilde|An umlaut|A cedilla|An asterisk|In Spanish, it sits on top of the n: España.
+L1|What is the little mark in “don’t” called?|An apostrophe|A comma|A bracket|A full stop|It stands in for the missing o of “do not”.
+L1|What are the two little lines in “merry-go-round” called?|Hyphens|Commas|Brackets|Accents|They hold words together. A dash is longer, and keeps them apart.
+L2|What is the opposite of “concave”?|Convex|Flat|Hollow|Pointed|A way to remember: “concave” has a cave in it, and a cave is hollow.
+L1|What is the opposite of “nocturnal”?|Diurnal|Lunar|Eternal|Seasonal|Eagles are diurnal birds of prey. Most owls are nocturnal.
+L1|What is a “red herring” in a detective story?|A false clue|The guilty person|The first victim|The last page|It sends you off in the wrong direction. Good authors serve several.
+L2|What does “to get off scot-free” mean?|Escape any punishment|Leave Scotland|Lose all your money|Travel light|A “scot” was a kind of tax. It has nothing to do with Scotland.
+L2|What did “anthology” first mean, in Greek?|A gathering of flowers|A study of ants|A long song|A wise saying|Today, it is a bouquet of chosen poems or stories.
+L1|Which of these says the same thing twice?|A free gift|A birthday gift|A small gift|A secret gift|If you had to pay for it, it would not be a gift.
+L1|What does “to hit the hay” mean?|Go to bed|Work in the fields|Lose your temper|Feed the horses|Mattresses used to be stuffed with hay or straw.
+L2|What is the word for a fear of spiders?|Arachnophobia|Agoraphobia|Claustrophobia|Hydrophobia|From the Greek arakhne. Arachne was also a weaver who was turned into a spider.
+L1|What do you call a male duck?|A drake|A gander|A cob|A stag|A gander is a male goose, and a cob is a male swan.
+L1|What do you call a young swan?|A cygnet|A gosling|A leveret|A fawn|A gosling is a young goose, a leveret a young hare and a fawn a young deer.
+L1|Which of these, at the start of a word, means “again”?|Re-|Un-|Mis-|Sub-|Replay, refill, rebuild. Storks repair the same nest year after year.
+S1|Why do we add a day to February every four years?|A year is 365 days and a bit|To catch up with the Moon|To make winter longer|To make the months equal|The Earth takes about 365 and a quarter days to go round the Sun.
+S1|Which planet is known as the evening star?|Venus|Mars|Jupiter|Saturn|It shines after sunset or just before dawn, far brighter than any star.
+S2|What is the largest moon in the Solar System?|Ganymede|Our Moon|Titan|Phobos|It goes round Jupiter, and it is bigger than the planet Mercury.
+S1|Which of these has not counted as a planet since 2006?|Pluto|Neptune|Uranus|Mercury|It is now called a dwarf planet.
+S1|What happens during an eclipse of the Sun?|The Moon passes in front|It goes out for a moment|The Earth stops|A cloud hides it|When it is total, it gets almost as dark as night and the birds fall silent.
+S2|What is a comet’s tail made of?|Gas and dust|Fire|Sparks|Clouds|It appears when the comet’s ice warms up near the Sun.
+S2|How many people walked on the Moon between 1969 and 1972?|Twelve|Two|Three|Twenty-four|Their footprints are still there: there is no wind on the Moon.
+S2|Which space telescope was launched on Christmas Day 2021?|James Webb|Hubble|Kepler|Galileo|From French Guiana, with a big mirror folded up like origami.
+S1|Why is salt put on the roads in winter?|To melt the ice|To feed the deer|To make them white|To harden the snow|Salty water freezes at a lower temperature.
+S1|Why does bread dough rise?|Yeast makes gas|The salt lifts it|The water hardens|The flour melts|The bubbles get trapped in the dough, and make the bread light and soft.
+S1|Why do onions make you cry?|They give off a stinging gas|They are too salty|They are too cold|They attract dust|When it touches the eye, the gas turns slightly acid. Wetting the blade helps a little.
+S2|Why does a soap bubble shimmer with every colour?|Its skin is very thin|It has dye in it|It is very hot|It spins fast|Light bounces off it twice, front and back, and the reflections mix.
+S2|What is the most common metal in the Earth’s crust?|Aluminium|Gold|Iron|Copper|It comes from bauxite, a rock named after the village of Les Baux, in Provence.
+S1|What is the hardest natural stone?|Diamond|Granite|Marble|Ruby|It scratches everything, but a hammer blow can shatter it.
+S2|What is bronze made of?|Copper and tin|Iron and gold|Silver and lead|Zinc and iron|A whole age of prehistory is named after it.
+S2|What is steel made of?|Iron and a little carbon|Copper and tin|Pure aluminium|Lead and silver|Less than two per cent of carbon is enough to harden the iron.
+S1|Which gas puts the fizz in fizzy drinks?|Carbon dioxide|Oxygen|Helium|Nitrogen|The same one that we breathe out.
+S2|What is the formula for table salt?|NaCl|H2O|CO2|Fe|Sodium and chlorine, very well behaved once they are together.
+S2|What does a hygrometer measure?|Humidity in the air|The height of trees|Wind strength|Light|Some use a hair, which gets longer when the air is damp.
+S1|What do palaeontologists look for?|Fossils|Stars|Gold|Mushrooms|Bones, shells, and even feathers caught in amber.
+S2|What does dendrochronology study?|Tree rings|Teeth|Clocks|Waves|It can date an old beam, sometimes to the exact year.
+S1|What does meteorology study?|The weather|Meteorites|Measurements|Volcanoes|Meteorites are more a matter for astronomers.
+S2|What is the study of fish called?|Ichthyology|Ornithology|Entomology|Botany|Ornithology is about birds, and entomology about insects.
+S2|How many bones do we have at birth?|Nearly 300|206|About a hundred|More than 1,000|As we grow, many of them join together. In the end, 206 are left.
+S2|What is the biggest muscle in the body?|The buttock muscle|The biceps|The heart|The tongue|The gluteus maximus. It helps us to stand up straight and climb stairs.
+S1|Where is the tympanic membrane?|In the ear|In the knee|In the eye|In the throat|It is the eardrum: a tight skin that vibrates like the top of a drum.
+S1|What are eyebrows for?|Keeping sweat from the eyes|Hearing better|Keeping your balance|Feeling the wind|And for saying a great deal without a word.
+S2|Why do we yawn?|Nobody really knows|We are short of air|To digest better|To exercise the jaw|Lack of oxygen has been tested and ruled out. Just reading the word can set you off.
+S2|Why do fingers wrinkle in the bath?|Nerves tighten blood vessels|The skin shrinks|The soap eats into them|They lose their water|Wrinkled skin gets a better grip on wet things.
+S2|How long is the small intestine?|About six metres|Fifty centimetres|One metre|Twenty metres|It is tightly folded up in the belly.
+S2|How long does one sleep cycle last?|About an hour and a half|Ten minutes|Four hours|All night|We go through four to six of them a night.
+S2|Which hormone gets the body ready for sleep?|Melatonin|Adrenaline|Insulin|Testosterone|Bright light in the evening delays it.
+S1|What do the opposite faces of a dice always add up to?|7|6|5|9|The 1 is opposite the 6, the 2 the 5, and the 3 the 4.
+S1|What do you call a shape with five sides?|A pentagon|A hexagon|A rhombus|A trapezium|There are twelve of them on a classic football.
+S2|What is the longest side of a right-angled triangle called?|The hypotenuse|The median|The tangent|The bisector|It is always opposite the right angle.
+S2|Where do the digits we use come from?|India|Rome|Greece|Egypt|They are called “Arabic” because Arab scholars passed them on to Europe.
+S1|What is 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10?|55|45|50|100|Pair up 1 and 10, 2 and 9, 3 and 8…: five times eleven.
+S2|Which number is both a square and a cube?|64|49|27|36|8 × 8, or 4 × 4 × 4.
+S1|What is half of three dozen?|18|12|15|24|Three dozen is thirty-six.
+S2|Five people all shake hands with each other once. How many handshakes is that?|Ten|Five|Twenty|Twenty-five|Four, then three, then two, then one.
+S2|What comes next: 1, 3, 6, 10, 15…?|21|18|20|25|You add 2, then 3, then 4, then 5, and now 6.
+S2|How many times do the hands of a clock cross in twelve hours?|Eleven|Twelve|Twenty-four|Just once|After noon, they next meet a little after five past one.
+S2|Which invention do we owe to Nicéphore Niépce?|Photography|The telephone|The umbrella|The sewing machine|Around 1827, he captured the view of the rooftops from his window.
+S2|Who came up with the World Wide Web, in 1989?|Tim Berners-Lee|Bill Gates|Steve Jobs|Alan Turing|He was working at CERN, near Geneva. The invention was given to everyone for free.
+S1|What shape is DNA?|A double helix|A sphere|A cube|A star|Like a twisted ladder. A picture by Rosalind Franklin helped to work it out.
+S2|Which animal do we have to thank for the word “vaccine”?|The cow|The rabbit|The mouse|The horse|Vacca, in Latin. Edward Jenner made use of a cattle disease, cowpox.
+S1|What do you get when white light goes through a prism?|All the colours|Nothing at all|Darkness|An even whiter beam|That is how Isaac Newton understood what light is made of.
+S1|Why does a steel ship float?|It is full of air|Steel is light|The sea is salty|It moves fast|With all the air in its hull, it is less dense than water.
+S1|What is the smallest unit of life called?|The cell|The atom|The grain|The drop|The yolk of an ostrich egg is one of the biggest in the world.
+S2|What makes a compass needle turn?|The Earth’s magnetism|The Pole Star|The wind|The Moon|Some migrating birds can sense it too.
+L1|What does a cockerel say in German?|Kikeriki|Cock-a-doodle-doo|Kokekokko|Cocorico|“Kokekokko” is Japanese, and “cocorico” is French.
+L1|Complete the saying: speak of the devil…|And he will appear|And he will run away|And it will rain|And lock the door|You say it when the person you were talking about walks in.
+L1|Complete the proverb: once bitten…|Twice shy|Never hungry|Always late|Soon forgotten|A bad experience makes you wary, even for no good reason.
+L1|Complete the proverb: don’t put all your eggs…|In one basket|On one plate|Under one hen|In one cake|The cuckoo has understood this: she lays just one in each nest.
+L1|Complete the proverb: the early bird…|Catches the worm|Sings the loudest|Builds the best nest|Needs a nap|The early worm would have done better to stay in bed.
+L1|Complete the proverb: a rolling stone…|Gathers no moss|Ends up in the river|Breaks the window|Never sleeps|If you keep moving, you never settle anywhere. Some people prefer it.
+L1|Complete the saying: March winds and April showers…|Bring forth May flowers|Go on for hours|Shake the church towers|Turn the milk sour|Rain first, blossom later. Gardeners need patience.
+L1|Complete the saying: red sky at night…|Shepherd’s delight|Winter in sight|Owls in flight|Frost at first light|Often true in Britain: the weather mostly comes from the west, where the sun sets.
+L1|Complete the proverb: never look a gift horse…|In the mouth|In the eye|In the stable|In the ear|A horse’s teeth give away its age.
+L1|What is a “couch potato”?|Someone who hardly moves|A vegetable stew|A bad gardener|A lumpy cushion|Usually found in front of a screen. Does very well outdoors, too.
+L1|What does it mean to be “under the weather”?|Feel a little ill|Be caught in the rain|Live in a valley|Be out of fashion|It can happen on a perfectly sunny day.
+L1|What is a “cock-and-bull story”?|A tale nobody can believe|A fable about a farm|A story for bedtime|A love story|What the cock and the bull were up to, nobody knows for certain.
+L1|What does it mean to have “a lot on your plate”?|Have plenty to do|Have a big appetite|Have lots of money|Be a good cook|The French say they have “bread on the board”.
+L1|What does “to bury the hatchet” mean?|Make peace|Hide a secret|Do some gardening|Give up working|Some Native American peoples really did bury weapons to seal a peace.
+L1|What does “to eat humble pie” mean?|Admit you were wrong|Have a simple meal|Save money|Go to bed hungry|“Umbles” were the innards of a deer, and people made pies with them.
+L2|What does “to run with the hare and hunt with the hounds” mean?|Try to please both sides|Be a fast runner|Love the countryside|Wear yourself out|Sooner or later, the hare notices.
+L2|Which animal is hidden in the word “porcupine”?|The pig|The cat|The bear|The rat|It means “spiny pig”. And a porpoise is a “pig fish”.
+L1|When is it “dusk”?|Just after sunset|Just before sunrise|At noon|At midnight|The blackbird sings one last time, and the bats come out.
+L2|What does “neither fish nor fowl” mean?|Hard to put in a category|Fit for vegetarians|Not fresh any more|Not worth much|A longer version adds “nor good red herring”.
+L1|What does it mean to have “a heart of gold”?|Be very kind|Be very rich|Be in love|Be hard to please|Worth more than the metal, and much lighter to carry.
+L1|What does “to watch someone like a hawk” mean?|Watch them very closely|Watch them from a tree|Watch them with one eye|Watch them in secret|A kestrel can spot a beetle from fifty metres away.
+L1|What does “to make a beeline for something” mean?|Go straight to it|Buzz around it|Keep away from it|Queue up for it|A bee loaded with nectar flies straight back to the hive.
+L1|What does “to put the cart before the horse” mean?|Do things in the wrong order|Be well organised|Work very hard|Go to market|In the right order, it is the horse that pulls.
+L1|What does “to live in clover” mean?|Live in comfort|Live all alone|Live on very little|Live far from town|A cow in a field of clover has nothing to complain about.
+L1|What does it mean to be “full of beans”?|Be full of energy|Be very hungry|Be in a bad mood|Have a stomach ache|It may first have been said of lively horses, which were fed on beans.
+L1|What does it mean to have “bats in the belfry”?|Have very odd ideas|Live in an old house|Sleep badly|Be afraid of the dark|The belfry here is the head: it is right at the top.
+L2|In England, it rains cats and dogs. What does it rain in Welsh?|Old women and sticks|Sheep and leeks|Frogs and buttons|Pots and pans|“Hen wragedd a ffyn.” Nobody really knows why. Nor for the cats and dogs.
+L2|What is the difference between a fowler and a falconer?|One hunts, one trains|One cooks, one eats|One draws, one paints|There isn’t one|The fowler catches wild birds. The falconer teaches birds of prey to hunt.
+L1|Which of these is spelled correctly?|Separate|Seperate|Separete|Seperete|A way to remember: there is “a rat” in separate.
+L1|How do you spell the number after thirty-nine?|Forty|Fourty|Fourtey|Forety|“Four” has a u, and so does “fourteen”, but “forty” has lost it.
+L2|How do you spell the name of the grouse that turns white in winter?|Ptarmigan|Tarmigan|Ptarmagan|Termigan|The name is Gaelic. Someone who thought it was Greek added the silent p.
+L1|“One collar, two sleeves” helps you to spell which word?|Necessary|Occasion|Address|Accident|One c and two s, like a shirt.
+L2|Where does the word “budgerigar” come from?|Aboriginal Australia|Spain|The Netherlands|India|The little parrot lives there in the wild, in huge green flocks.
+L2|Which language does the word “algebra” come from?|Arabic|Latin|Chinese|German|Al-jabr: the art of putting things back in place.
+L2|Who is the clementine named after?|A monk|A queen|A singer|A sea captain|Brother Clément noticed the tree in an Algerian orchard, around 1900.
+L2|Where does the magnolia get its name?|From a botanist|From a town|From a Chinese word|From a goddess|Pierre Magnol. The dahlia, the begonia and the camellia are named after people too.
+L1|What gave the dandelion its name?|Its jagged leaves|Its yellow flowers|Its fluffy seeds|Its long root|From the French dent de lion, lion’s tooth.
+L1|What does “dinosaur” mean in Greek?|Terrible lizard|Old giant|Wingless bird|Heavy foot|An English scientist, Richard Owen, made up the word in 1842.
+L1|What does “hippopotamus” mean in Greek?|River horse|Big belly|Water pig|Wide mouth|Hippos, the horse, also turns up in “hippodrome”.
+L1|What does a bibliophile love?|Books|Birds|Bicycles|Biscuits|Especially fine, rare and old ones.
+L1|What does an omnivore eat?|A bit of everything|Only grass|Only meat|Hardly anything|Like the crow, the wild boar and us.
+L1|What does an oviparous animal do?|It lays eggs|It flies at night|It eats eggs|It lives in water|Like birds, tortoises and the platypus.
+L2|What do you keep if you go in for aviculture?|Birds|Bees|Fish|Silkworms|For bees, the word is “apiculture”.
+L2|What does “sylvan” mean?|Of the woods|Of silver|Of the wind|Of the night|Silva is Latin for forest. Pennsylvania means “Penn’s woods”.
+L2|What does “apterous” mean?|Without wings|Very talkative|Without legs|High-flying|The kiwi’s scientific name, Apteryx, comes from the same root.
+L2|What is an acrostic?|A poem with a hidden word|An insect|A carpenter’s tool|A piano chord|The first letters of the lines spell a word, from top to bottom.
+L1|What is an anagram?|A word with shuffled letters|A very light weight|A very long word|A hidden drawing|“Listen” is an anagram of “silent”. A good piece of advice, too.
+L1|Which bird is hidden in the letters of “garden”?|Gander|Grouse|Magpie|Dunnock|The same letters also spell “danger”. Ask anyone who has met an angry one.
+L1|Which bird is hidden in the letters of “raptor”?|Parrot|Partridge|Sparrow|Puffin|A raptor is a bird of prey. This one prefers nuts and seeds.
+L1|Which bird is hidden in the letters of “low”?|Owl|Crow|Wren|Swallow|Too easy? Then you are as wise as one.
+L1|Which bird is hidden in the letters of “late”?|Teal|Eagle|Tern|Kite|The smallest duck in Europe. It takes off almost straight up.
+L2|Which bird is hidden in the letters of “greet”?|Egret|Grebe|Eider|Tern|A small white heron. Hats were once trimmed with its finest feathers.
+L2|Which bird is hidden in the letters of “spine”?|Snipe|Siskin|Pipit|Plover|A marsh bird with a very long bill. Its tail feathers hum when it dives.
+L1|Which word reads the same backwards?|Rotator|Reverse|Repeater|Rotation|So do “noon”, “civic” and the name Hannah.
+L1|How many vowels are there in the alphabet, not counting y?|Five|Four|Seven|Ten|A, e, i, o and u. The y is a vowel in “sky”, but not in “yes”.
+L1|Which letter is used most often in English?|E|A|S|T|It accounts for about one letter in eight.
+L1|What do we call words like “hair” and “hare”?|Homophones|Synonyms|Anagrams|Opposites|Same sound, different meanings. Like “flower” and “flour”.
+L2|In which language is a bird called a “Vogel”?|German|Italian|Spanish|Greek|In Dutch too, but without the capital letter.
+L2|In which language is a bird called an “uccello”?|Italian|Spanish|Finnish|Turkish|The painter Paolo Uccello got his nickname from the birds he loved so much.
+L2|In which language is a bird called a “pájaro”?|Spanish|German|Breton|Polish|The “j” is pronounced at the back of the throat.
+L2|In which language is a bird called a “txori”?|Basque|Japanese|Portuguese|Swedish|A much-loved song tells of a bird whose wings were not clipped.

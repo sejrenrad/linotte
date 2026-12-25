@@ -1,0 +1,933 @@
+# 5
+A heart
+.r.r.
+rrrrr
+rrrrr
+.rrr.
+..r..
+A house
+..r..
+.rrr.
+rrrrr
+.mnm.
+.mnm.
+A tree
+.vvv.
+vvvvv
+vvvvv
+..n..
+..n..
+A mushroom
+.rrr.
+rrwrr
+rrrrr
+..w..
+.www.
+A flower
+.p.p.
+ppjpp
+.ppp.
+..v..
+.vv..
+A fish
+b.bb.
+bbbkb
+bbbbb
+bbbb.
+b.bb.
+A boat
+.w...
+.ww..
+.www.
+nnnnn
+.nnn.
+A star
+..j..
+jjjjj
+.jjj.
+jj.jj
+j...j
+A butterfly
+uu.uu
+uuuuu
+.uku.
+uuuuu
+uu.uu
+A key
+jjj..
+j.j..
+jjjjj
+...jj
+....j
+A cup
+.....
+bbbb.
+bbbbb
+bbbbb
+.bb..
+An umbrella
+..r..
+.rrr.
+rrrrr
+..n..
+.nn..
+A cat
+k...k
+kkkkk
+kjkjk
+kkkkk
+.kkkk
+A musical note
+..kkk
+..k.k
+..k.k
+kkk.k
+kk.kk
+A moon
+.jjj.
+jj...
+jj...
+jj...
+.jjj.
+A fir tree
+..v..
+.vvv.
+..v..
+vvvvv
+..n..
+A duck
+.jj..
+ojj..
+.jj.j
+.jjjj
+.jjj.
+An apple
+..nv.
+.rnr.
+rwrrr
+rrrrr
+.rrr.
+A boiled egg
+.www.
+wwjww
+wwwww
+.aaa.
+.aaa.
+A flag
+nrrr.
+nrrrr
+nrrr.
+n....
+n....
+A cherry
+...v.
+..vvv
+.v.v.
+rr.rr
+rr.rr
+A cloud
+.....
+.aa..
+aaaaa
+aaaaa
+.b.b.
+A bird
+.bb..
+obb.b
+.bbbb
+.bbb.
+..o..
+A tulip
+r.r.r
+rrrrr
+.rrr.
+..v..
+vvv..
+A snail
+.nnn.
+nn.nn
+nnnnn
+.nn.m
+mmmmm
+A bee
+.a.a.
+.aaa.
+jkjkk
+jkjkk
+.jkj.
+A lamp
+.jjj.
+.jjj.
+jjjjj
+..n..
+.nnn.
+An hourglass
+nnnnn
+.jjj.
+..j..
+.jjj.
+nnnnn
+A present
+rr.rr
+.rrr.
+jjrjj
+jjrjj
+jjrjj
+A leaf
+..vvv
+.vvcv
+vvcvv
+.cvv.
+cc...
+A rocket
+..r..
+.www.
+.wbw.
+rwwwr
+r.j.r
+A crown
+j.j.j
+jjjjj
+jrjbj
+jjjjj
+.....
+A cactus
+..v..
+v.v.v
+vvvvv
+..v..
+.mmm.
+A bucket
+.ggg.
+g...g
+bbbbb
+.bbb.
+.bbb.
+A crab
+r...r
+r...r
+rrrrr
+rkrkr
+r...r
+# 8
+A robin
+..nnn...
+.nnknn..
+nnoonn..
+.oooonn.
+.ooownnn
+..wwwnnn
+...ww..n
+...n.n..
+A duck
+..vv....
+.vkvv...
+oovvv...
+..ww....
+.mmmm..n
+mmggmmnn
+mmmggmm.
+.mmmmm..
+An owl
+nn....nn
+nnnnnnnn
+njjnnjjn
+njknnkjn
+nnnoonnn
+mnmnnmnm
+.mnmmnm.
+..o..o..
+A butterfly
+uu....uu
+upu..upu
+uppkkppu
+.upkkpu.
+..ukku..
+.jjkkjj.
+jjj..jjj
+.jj..jj.
+A snail
+..nnnn..
+.nmmmmn.
+nmnnnnmn
+nmnmmnmn
+nmmmnnmn
+.nnnnmn.
+.jjjnn.j
+jjjjjjjj
+A mushroom
+..rrrr..
+.rrwwrr.
+rrrwwrrr
+rwrrrrwr
+rrrrrrrr
+..wwww..
+..wwww..
+.vwwwwv.
+A tulip
+rr.rr.rr
+rr.rr.rr
+rrrrrrrr
+rrrrrrrr
+.rrrrrr.
+..rrrr..
+.v.vv.v.
+.vvvvvv.
+A fir tree
+...vv...
+..vvvv..
+.vvvvvv.
+..vrvv..
+.vvvvjv.
+vvjvvvvv
+...nn...
+...nn...
+A house
+.....nn.
+..rrrnn.
+.rrrrrr.
+rrrrrrrr
+.mmmmmm.
+.mbmmnm.
+.mbmmnm.
+.mmmmnm.
+A fish
+...oo...
+..oooo.o
+.oowwooo
+okowwoo.
+ooowwoo.
+.oowwooo
+..oooo.o
+...oo...
+A cat
+k.....k.
+kk...kk.
+kkkkkkk.
+kjkkkjk.
+kkkpkkk.
+.kkkkk.k
+.kkkkk.k
+.kkkkkkk
+An apple
+....n...
+...nvv..
+.rr.rr..
+rrrrrrrr
+rwrrrrrr
+rrrrrrrr
+.rrrrrr.
+..rr.rr.
+An acorn
+....n...
+..nnnn..
+.nnmnnn.
+nnmnnmnn
+.jjjjjj.
+.jwjjjj.
+..jjjj..
+...jj...
+An oak leaf
+...vv...
+.vvcvv..
+..vcv...
+.vvcvvv.
+vvvcvvv.
+..vcvv..
+...c....
+...cc...
+A ladybird
+.k....k.
+..kkkk..
+.rrkkrr.
+rkrkkrkr
+rrrkkrrr
+rrkkkkrr
+.rrkkrr.
+..rrrr..
+A sun
+...jj...
+.j.jj.j.
+..oooo..
+jjoooojj
+jjoooojj
+..oooo..
+.j.jj.j.
+...jj...
+A rain cloud
+..aaa...
+.aaaaaa.
+aaaaaaaa
+aaaaaaaa
+.aaaaaa.
+.b..b..b
+b..b..b.
+.b..b..b
+A sailing boat
+...n....
+...nw...
+.r.nww..
+rr.nwww.
+rr.nwwww
+...n....
+nnnnnnnn
+.nnnnnn.
+A bell
+...jj...
+..jjjj..
+.jjjjjj.
+.jwjjjj.
+.jwjjjj.
+.jjjjjj.
+jjjjjjjj
+...nn...
+A star
+...jj...
+...jj...
+jjjjjjjj
+.jjjjjj.
+..jjjj..
+.jjjjjj.
+.jj..jj.
+jj....jj
+A heart
+.rr..rr.
+rrrrrrrr
+rwrrrrrr
+rrrrrrrr
+.rrrrrr.
+..rrrr..
+...rr...
+........
+Two cherries
+....vvv.
+...vvvv.
+..v.v...
+.v...v..
+rrr.rrrr
+rwr.rwrr
+rrr.rrrr
+.r...rr.
+A steaming cup
+..g..g..
+...g..g.
+..g..g..
+bbbbbb..
+bwwbbbbb
+bbbbbb.b
+bbbbbbbb
+.bbbb...
+A whale
+.a.a....
+..a.....
+.bbbb..b
+bbbbbbbb
+bkbbbbbb
+bbbbbbb.
+wwwwwb..
+.www....
+A fox
+o......o
+oo....oo
+oooooooo
+okoooko.
+ooooooo.
+wwookoww
+.wwkkww.
+...ww...
+A hedgehog
+..n.n.n.
+.nnnnnn.
+nnnnnnnn
+nnnnnnnn
+mmnnnnnn
+mkmmnnnn
+kmmmmmn.
+..m..m..
+A frog
+.cc..cc.
+cwkcckwc
+cccccccc
+ccccccc.
+crrrrrrc
+.cccccc.
+cc.cc.cc
+cc.cc.cc
+A chick
+..jjjj..
+.jjjjjj.
+.jkjjkj.
+.jjoojj.
+jjjjjjjj
+jjjjjjjj
+.jjjjjj.
+..o..o..
+A hot-air balloon
+..rrrr..
+.rwrrwr.
+rrwrrwrr
+rrwrrwrr
+.rwrrwr.
+..n..n..
+..nnnn..
+..nnnn..
+A watering can
+..bbb...
+.b...b..
+.b...b.b
+bbbbbbbb
+bbbbbbb.
+bbbbb...
+bbbbb...
+bbbbb...
+A strawberry
+..v.vv..
+.vvvvvv.
+rrvvvvrr
+rrrvvrrr
+rjrrrjrr
+.rrjrrr.
+.rjrrjr.
+...rr...
+A key
+.jjj....
+jj.jj...
+j...j...
+jj.jjjjj
+.jjj.j.j
+.....j.j
+........
+........
+A feather
+.....bbb
+...bbbb.
+..bbwbb.
+.bbwbb..
+bbwbbb..
+.wbbb...
+w.......
+w.......
+An umbrella
+...n....
+..uuuu..
+.uuuuuu.
+uuuuuuuu
+u.un.u.u
+...n....
+.n.n....
+.nnn....
+A cactus
+...vv...
+...vv.v.
+v..vv.v.
+v..vvvv.
+vvvvv...
+...vv...
+.mmmmmm.
+..mmmm..
+A nest
+........
+.a.aa.a.
+aaaaaaaa
+aaaaaaaa
+nmnmnmnm
+.nmnmnm.
+..nmnm..
+........
+# 10
+A robin
+...nnnn...
+..nnnnnn..
+knnknnnnn.
+noooonnnn.
+.oooonnnnn
+.oooonnnnn
+.wooownnnn
+..wwwwnnnn
+....nn..nn
+....n.n..n
+A swan
+..www.....
+.wwkww....
+oo..ww....
+....ww....
+...ww..www
+..ww.wwwww
+.wwwwwwwww
+.wwwwwwwww
+..wwwwwww.
+aaaaaaaaaa
+An owl
+n........n
+nnn....nnn
+nnnnnnnnnn
+nwwwnnwwwn
+nwkwnnwkwn
+nwwwoowwwn
+nnnnoonnnn
+mnmnmmnmnm
+.mnmnnmnm.
+mmoommoomm
+A cockerel
+...rr.....
+..rrr...v.
+..wkw..vvv
+.oww..vvbv
+..rwwwwvb.
+..wwwwwwb.
+..wwwwww..
+...wwww...
+....oo....
+...oo.oo..
+A duck
+..vvv.....
+.vvkvv....
+oovvvv....
+oo.vvv....
+...www....
+..mmmmm..n
+.mmgggmmnn
+.mgggggmm.
+.mmgggmmm.
+..mmmmmm..
+A green woodpecker
+..rrr...nn
+.rrkr...nn
+gg.rcc..nn
+...cccc.nn
+...ccvccnn
+...cvvvcnn
+....vvvcnn
+.....vvvnn
+......vvnn
+.......vnn
+A heron
+...ggkk...
+jjgkgg....
+....gg....
+....gg....
+...gg.....
+..gggggg..
+..ggaaaagg
+...ggaaagg
+.....j....
+.....jj...
+A squirrel
+.nn.......
+nnnn..o.o.
+nnnnn.ooo.
+.nnnn.okoo
+..nnn.oooo
+.nnnnooow.
+nnnnooomm.
+nnnooowwm.
+.nnooooww.
+..nnoooo..
+A butterfly
+bb......bb
+bbbb..bbbb
+baabkkbaab
+baabkkbaab
+bbbbkkbbbb
+.bbbkkbbb.
+..aakkaa..
+.aaakkaaa.
+.aja..aja.
+..a....a..
+A hedgehog
+...n.n.n..
+..nnnnnnn.
+..nnnnnnnn
+nnnnnnnnnn
+nnnnnnnnnn
+mmnnnnnnnn
+mkmmnnnnnn
+kmmmmmmnn.
+.mmmmmmm..
+..mm..mm..
+A tortoise
+...vvvv...
+..vcvvcv..
+.vvvccvvv.
+.vcvvvvcv.
+vvvvccvvvv
+ccccccccc.
+ckcc..cc..
+ccc...cc..
+.cc...cc..
+..........
+A snail
+...nnnn...
+..nmmmmn..
+.nmnnnnmn.
+.nmnmmnmn.
+.nmnnmnmnj
+.nmmmmnmnj
+..nnnnmn.j
+.jjjnnn.jj
+jjjjjjjjjj
+.jjjjjjjj.
+A fox
+oo.......o
+oo......oo
+owoooooowo
+oooooooooo
+ooookkoooo
+okkoooookk
+wwwoooowww
+.wwwoowww.
+..wwkkww..
+....kk....
+A dragonfly
+aaa.kk.aaa
+.aaakkaaa.
+...akka...
+.aaakkaaa.
+aaa.kk.aaa
+....bb....
+....bb....
+....bb....
+....bb....
+....bb....
+A sunflower
+...j..j...
+..jjjjjj..
+.jjnnnnjj.
+..jnnnnj..
+.jjnnnnjj.
+..jjjjjj..
+...j.vj...
+.vv..v.vv.
+..vvvvvv..
+....vv....
+An umbrella
+....n.....
+...rrrr...
+.rrrrrrrr.
+rrrrrrrrrr
+rrrrrrrrrr
+rr.rn.r..r
+....n.....
+....n.....
+..n.n.....
+..nnn.....
+A lighthouse
+...rrrr...
+...rjjr...
+..kkkkkk..
+...wwww...
+...rrrr...
+...wwww...
+..rrrrrr..
+..wwwwww..
+..rrrrrr..
+nnnnnnnnnn
+A hot-air balloon
+...rrrr...
+..rrjjrr..
+.rrrjjrrr.
+.rrrjjrrr.
+.rrrjjrrr.
+..rrjjrr..
+...rjjr...
+...n..n...
+...nnnn...
+...nnnn...
+A teapot
+....u.....
+...uuuu...
+..uuuuuu..
+u.uuuuuuuu
+uuuuwwuu.u
+.uuuwwuu.u
+..uuuuuuuu
+..uuuuuu..
+...uuuu...
+..uuuuuu..
+An apple tree
+...vvvv...
+.vvvvvvvv.
+vvrvvvvrvv
+vvvvvrvvvv
+vrvvvvvvrv
+.vvvrvvvv.
+...vnnv...
+....nn....
+....nn....
+.vvvnnvvv.
+A windmill
+w...ww...w
+.ww.ww.ww.
+..wwwwww..
+...wkkw...
+..wwwwww..
+.wwrrrrww.
+w..rrrr.ww
+..rrrrrr..
+..rrnnrr..
+..rrnnrr..
+A Christmas tree
+....jj....
+....vv....
+...vvvv...
+..vvrvvv..
+...vvvv...
+..vvvvjv..
+.vrvvvvvv.
+vvvvbvvrvv
+....nn....
+...nnnn...
+A strawberry
+....vv....
+..vvvvvv..
+.rvvvvvvr.
+rrrvrrvrrr
+rrjrrrrjrr
+rrrrjrrrrr
+.rjrrrrjr.
+..rrrjrr..
+...rrrr...
+....rr....
+A pear
+......nn..
+.....n....
+...cccc...
+...ccwc...
+..ccccwc..
+.ccccccwc.
+.cccccccc.
+.cccccccc.
+.cccccccc.
+..cccccc..
+A backpack
+...nnnn...
+...n..n...
+.oooooooo.
+oooooooooo
+oomoooomoo
+nnnnnnnnnn
+ooojjjjooo
+ooojjjjooo
+oooooooooo
+.oooooooo.
+A sailing boat
+.....n....
+....wnr...
+...wwnrr..
+..wwwnrrr.
+.wwwwnrrrr
+wwwwwnrrrr
+.....n....
+nnnnnnnnnn
+.nnnnnnnn.
+aaaaaaaaaa
+A bunch of grapes
+.....n....
+...nnnvv..
+.uu.uuvvv.
+uuuuuuuvv.
+uwuuwuuu..
+.uuuuuuu..
+.uuwuuu...
+..uuuu....
+..uwuu....
+...u......
+A sitting cat
+k...k.....
+kkkkk.....
+kjkjk.....
+kkpkk.....
+.kkkk...k.
+.kkkkkk..k
+.kkkkkkk.k
+.kkkkkkk.k
+.kk.kkkkkk
+.kk.kkkkk.
+A poppy
+..rrr.rr..
+.rrrrrrrr.
+rrrrkkrrrr
+rrrkkkkrrr
+.rrrkkrrr.
+..rrrrrr..
+....v.....
+.vv.v.....
+..vvv.vv..
+....vvv...
+A bee
+...aa.aa..
+..aaaaaa..
+..aaaaaa..
+...aaaa...
+.jkjjkkjj.
+jjkkjjkkjj
+jkkkjjkkjj
+jjkkjjkkjj
+.jkjjkkjj.
+..........
+A nest
+..........
+...aa.aa..
+.aaaaaaaa.
+.abaabaaa.
+naaaaaaaan
+nmnmmnmnmn
+.nmnnmnmn.
+.mnmnnmnm.
+..nmnmnm..
+..........
+A whale
+..a.a.....
+...a......
+...a.....b
+.bbbbb.bbb
+bbbbbbb.b.
+bbbbbbbbb.
+bkbbbbbbb.
+wwwbbbbbb.
+wwwwwbbb..
+.wwwww....
+A candle
+.....j....
+....jj....
+....joj...
+....oj....
+.....k....
+...wwww...
+...wwww...
+...wwww.n.
+..nwwwwn.n
+.nnnnnnnn.
+A rainbow
+...rrrr...
+.rroooorr.
+.rojjjjor.
+rojccccjor
+rojcaacjor
+rojca.cjor
+rojca.cjor
+wwww..wwww
+wwww..wwww
+.ww....ww.
+A clock
+....nn....
+...nnnn...
+..nnnnnn..
+.nnwwwwnn.
+.nwwkwwwn.
+.nwwkkwwn.
+.nnwwwwnn.
+..nnnnnn..
+...nj.n...
+...jjj....
+A violin
+....kk....
+....kk....
+....nn....
+...onno...
+..oonnoo..
+...onno...
+..oonnoo..
+.oookkooo.
+.oooonooo.
+..oooooo..

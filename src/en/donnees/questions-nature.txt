@@ -1,0 +1,395 @@
+O1|Which bird can fly backwards?|The hummingbird|The swift|The swallow|The falcon|Its wings draw figures of eight in the air: it can go forwards, backwards or hover.
+O2|What is the smallest bird in Europe?|The goldcrest|The wren|The blue tit|The robin|Five or six grams, barely more than a sheet of paper.
+O1|Which bird is the fastest in a dive?|The peregrine falcon|The golden eagle|The swift|The herring gull|It goes faster than 300 km/h. No other animal can match it.
+O1|Where does the cuckoo lay its eggs?|In other birds’ nests|In a hollow tree|On the sand|Under roof tiles|A tiny bird such as a reed warbler often raises a young cuckoo far bigger than itself.
+O2|What does the osprey catch?|Fish|Shrimps|Frogs|Seaweed|It dives feet first, and sometimes vanishes under the water for a moment.
+O1|Which bird hides thousands of acorns in autumn?|The jay|The blackbird|The pigeon|The cuckoo|The ones it forgets start to grow: it plants oak trees without knowing it.
+O2|What is a baby goose called?|A gosling|A gander|A goshawk|A gannet|The gander is the father. The goshawk and the gannet are quite different birds.
+O1|What does a tawny owl do when it sings?|It hoots|It chatters|It trumpets|It clucks|The magpie chatters, the crane trumpets and the hen clucks.
+O2|Which of these birds honks?|The goose|The duck|The turkey|The dove|The duck quacks, the turkey gobbles and the dove coos.
+O2|Which bird can spend months in the air without ever landing?|The swift|The sparrow|The barn swallow|The herring gull|It eats, drinks and sleeps on the wing, sometimes for ten months in a row.
+O1|Why are flamingos pink?|Because of their food|Because of the sun|They are born that way|Because of the salt|The tiny shrimps and algae they eat contain an orange pigment. Young flamingos are grey.
+O1|How far can an owl turn its head?|About three quarters of a turn|A quarter turn|Half a turn|A full turn|Its neck has fourteen bones, twice as many as ours.
+O2|Which bird is on the logo of the RSPB, the British bird charity?|The avocet|The robin|The puffin|The kingfisher|Avocets came back to nest in Suffolk in 1947, after about a hundred years away.
+O1|What is the largest bird in the world?|The ostrich|The condor|The emu|The albatross|It can stand over two and a half metres tall, and runs at 70 km/h.
+O2|Which bird has the widest wingspan?|The wandering albatross|The Andean condor|The golden eagle|The common crane|Up to three and a half metres from one wing tip to the other.
+O1|Which bird likes to nest on the rooftops of Alsace, in France?|The stork|The heron|The crane|The flamingo|People even put up platforms to make it welcome.
+O2|Which bird makes the longest migration every year?|The Arctic tern|The barn swallow|The white stork|The common crane|It flies from one end of the Earth to the other and back. No animal sees more daylight.
+O2|Why does the spotted woodpecker drum?|To make itself heard|To sharpen its beak|To warm itself up|To knock acorns down|It is its way of singing: ten or more taps in less than a second.
+O2|Which bird walks along the bottom of fast streams to feed?|The dipper|The kingfisher|The wagtail|The grey heron|It walks underwater, against the current, looking for grubs.
+O2|What makes the kingfisher blue?|The structure of its feathers|A blue pigment|The fish it eats|The cold water|There is no blue pigment in its feathers. Their structure, too fine to see, sends back blue light.
+O1|What is the starling good at?|Copying sounds|Swimming underwater|Seeing in the dark|Changing colour|It copies other birds, and sometimes a ringtone or a creaky door.
+O2|What do we call the dance of the starlings in the evening sky?|A murmuration|A pavane|A jamboree|A whirligig|Each bird steers by its six or seven nearest neighbours.
+O2|Which bird stores its prey by sticking it on thorns?|The shrike|The bullfinch|The jay|The blue tit|The thorn bush is its larder. People also call it the butcher bird.
+O1|How many days does a hen’s egg take to hatch?|21 days|7 days|45 days|90 days|And the hen turns it over several times a day.
+O2|What is the crossbill’s twisted beak for?|Opening pine cones|Cracking snails|Digging in mud|Catching flies|The two tips push the scales apart, and the tongue picks out the seed.
+O1|How does a chick get air inside its egg?|Through tiny holes in the shell|Through a crack|The hen blows on it|It needs no air|A hen’s eggshell has thousands of tiny pores.
+O2|What does a young robin look like?|Brown and speckled|Red all over|White|Black and yellow|The orange breast only comes with its first moult, at the end of summer.
+O2|Which bird was once accused of milking goats at night?|The nightjar|The tawny owl|The bittern|The cuckoo|Wrongly, of course. Its Latin name, Caprimulgus, still means “goat milker”.
+O1|Which bird shares its name with a machine on building sites?|The crane|The pelican|The stork|The heron|The machine was named after the bird, for its long neck.
+O2|What does the bittern’s song sound like?|A foghorn|A laugh|A little bell|A cat|You can hear it several kilometres away. One of its old names is “bog-bumper”.
+O2|Why is an owl’s flight silent?|Its feathers have fringed edges|It flies very high|It never flaps its wings|It flies against the wind|The soft fringes, like the teeth of a comb, break up the air and muffle the sound.
+O1|What are the “ears” on top of a long-eared owl’s head?|Tufts of feathers|Real ears|Small horns|Folds of skin|Its real ears are hidden on the sides of its head, under the feathers.
+O2|How many species of bird are known in the world?|About 11,000|About 1,100|About 110,000|About 300|And around six hundred of them have been seen in Britain.
+O1|Which animals are birds descended from?|Dinosaurs|Bats|Flying fish|Giant butterflies|Small feathered ones. So a blackbird is a cousin of Tyrannosaurus rex.
+O1|What is a bird doing when it moults?|Changing its feathers|Changing nests|Learning to fly|Storing food|Feathers wear out. Most birds replace them at least once a year.
+O2|Which bird climbs down tree trunks head first?|The nuthatch|The green woodpecker|The treecreeper|The jay|The treecreeper only knows how to go up.
+O2|Are magpies really drawn to shiny things?|No, they are rather wary|Yes, always|Only to gold|Only in spring|An English study tested it in 2014: shiny objects worry them. Maggie does not agree.
+O1|Who keeps the emperor penguin’s egg warm in midwinter?|The father|The mother|The grandparents|Nobody|He holds it on his feet for two months without eating, while the female is out at sea.
+O2|What is the big difference between a razorbill and a penguin?|The razorbill can fly|The penguin can swim|The razorbill is bigger|The penguin lives up north|They look alike, but the razorbill lives in the north, and penguins in the south.
+O2|What does bassanus, in the gannet’s Latin name, refer to?|A Scottish rock|An Italian sailor|Its call|Its yellow head|The Bass Rock, a small island that is home to one of the largest gannet colonies.
+O1|At what time of day do birds sing the most?|Around sunrise|At noon|In mid-afternoon|At midnight|In spring, this concert is called the dawn chorus.
+O1|What is the study of birds called?|Ornithology|Entomology|Etymology|Herpetology|Entomology is about insects. Herpetology is about reptiles and amphibians.
+O1|Which tit wears a long black tie?|The great tit|The blue tit|The crested tit|The long-tailed tit|It is the largest of our tits, and one of the easiest to see.
+O2|What is a barn swallow’s nest made of?|Mud and straw|Twigs|Moss|Pebbles|The swallow brings the mud in little pellets, over hundreds of trips.
+O2|What does a barn owl cough up after its meal?|A pellet of fur and bones|Blue feathers|Seeds|An eggshell|Open one of these pellets, and you know exactly what the owl has eaten.
+O1|Which night bird has a heart-shaped face?|The barn owl|The eagle owl|The tawny owl|The little owl|This disc of feathers guides sounds to its ears: it hunts by hearing.
+O2|Why does the cuckoo’s egg so often go unnoticed?|It looks like the others|It is transparent|It is hidden underneath|It is laid at midnight|Each line of females copies the eggs of one particular species.
+O1|Which bird is famous for opening its feathers like a fan?|The peacock|The swan|The pheasant|The cockerel|The fan is not his real tail, but the long feathers that cover it.
+O2|What colour are a blackbird’s eggs?|Blue-green, with rusty specks|Pure white|Brick red|Black|The female lays three to five, and sits on them alone for about two weeks.
+O2|Which bird digs a tunnel in the riverbank for its nest?|The kingfisher|The heron|The swan|The mallard|The tunnel can be nearly a metre long.
+O1|How many legs does a heron often stand on to rest?|Just one|Two|None|Three|It tucks the other into its feathers, to lose less heat.
+O2|What does the bee-eater do before swallowing a bee?|It rubs off the sting|It dips it in water|It cuts off its wings|It keeps it for a day|It beats and rubs the bee against a branch. Safety first, then lunch.
+N1|What is the largest animal that has ever lived?|The blue whale|The mammoth|Diplodocus|The megalodon|Up to thirty metres long, and heavier than any known dinosaur.
+N1|How many hearts does an octopus have?|Three|One|Two|Eight|And its blood is blue, because it contains copper.
+N1|What does the red squirrel do in winter?|It stays active|It hibernates until March|It heads south|It turns white|It sleeps a lot, but comes out almost every day to visit its food stores.
+N1|Which of these animals really hibernates?|The hedgehog|The fox|The hare|The roe deer|Its heart slows down to about twenty beats a minute.
+N2|Which conifer loses all its needles in autumn?|The larch|The fir|The spruce|The Scots pine|They turn golden yellow before they fall.
+N1|How do you tell the age of a felled tree?|By counting its rings|By measuring its bark|By counting its branches|By weighing a log|One ring a year: a pale part in spring, a dark part in summer.
+N2|What does a young sunflower do during the day?|It follows the sun|It keeps turning left|It closes at noon|It faces north|Once in bloom it stops moving, and stays facing east.
+N1|Which of these mushrooms is deadly?|Amanita phalloides|The chanterelle|The penny bun|The trumpet of the dead|Also called the death cap. The trumpet of the dead is delicious! If in doubt, never eat a wild mushroom.
+N2|What do the caterpillars of the peacock butterfly eat?|Nettles|Roses|Oak leaves|Bark|Leave a patch of nettles in the garden and you feed the butterflies to come.
+N2|How many eyes does a bee have?|Five|Two|Eight|Three|Two big compound eyes, and three tiny ones on top of its head.
+N1|How does a honeybee tell the others where to find flowers?|By dancing|By buzzing louder|By leaving a trail|By bringing a flower back|The angle of the dance gives the direction, and its length gives the distance.
+N2|How long does an adult mayfly live?|A few hours to a few days|A month|A year|Ten years|But it has often spent a year or more underwater, as a larva.
+N2|What is a lichen?|A fungus and an alga together|A very dry moss|A small fern|A mould that eats bark|The fungus provides the shelter, the alga provides the meals.
+N1|What colour is a polar bear’s skin?|Black|White|Pink|Grey|And its fur is not really white: the hairs are transparent.
+N1|How much bamboo does a panda eat in a day?|More than ten kilos|A handful|A hundred grams|Two hundred kilos|Bamboo is poor food, so the panda spends much of the day chewing it.
+N2|Which tree holds the record for height?|The coast redwood|The baobab|The oak|The poplar|The tallest, in California, tops 115 metres: a building of nearly forty floors.
+N1|Which is the only mammal that can truly fly?|The bat|The flying squirrel|The lemur|The opossum|The flying squirrel only glides: it can come down, but not go back up.
+N1|How do most bats hunt in the dark?|By the echo of their calls|By smell|With their whiskers|By following owls|Their calls are so high that our ears cannot hear them.
+N2|How does a cricket sing?|By rubbing its wings together|By grinding its teeth|By stamping its feet|By blowing|Many grasshoppers rub their legs against their wings instead.
+N1|What is the stage between caterpillar and butterfly called?|The chrysalis|The tadpole|The larva|The bud|Inside, almost the whole body is rebuilt.
+N2|Which bog plant catches insects?|The sundew|Heather|The rush|The bilberry|Its leaves are covered in sticky drops that shine like the morning dew.
+N1|How many leaflets does a lucky clover have?|Four|Two|Three|Seven|About one clover in five thousand has them.
+N2|Which flower gives us vanilla?|An orchid|A rose|A lily|A jasmine|Almost everywhere, each flower has to be pollinated by hand, one by one.
+N2|Which flower does saffron come from?|A crocus|A sunflower|A tulip|A marigold|It takes about a hundred and fifty flowers to make one gram.
+N2|In a beech wood, what is “mast”?|The nuts on the ground|The tallest tree|The morning mist|The smooth grey bark|Bramblings sometimes arrive in huge flocks to feast on it.
+N1|What are the maple tree’s little “helicopters”?|Winged seeds|Dead leaves|Tiny flowers|Insects|As they spin they fall more slowly, and the wind carries them further.
+N2|Which animal has fingerprints very like ours?|The koala|The hedgehog|The otter|The brown bear|Even under a microscope, you could be fooled.
+N2|How does a dolphin sleep?|With half its brain at a time|At the bottom of the sea|On the beach|It never sleeps|The other half remembers to breathe, and keeps watch.
+N1|Which animal runs the fastest?|The cheetah|The lion|The horse|The hare|About a hundred kilometres an hour, but only for a few hundred metres.
+N1|What does a mole mostly eat?|Earthworms|Carrots|Roots|Flowers|It digs its way through the vegetable roots, but does not eat them.
+N1|What is a female red deer called?|A hind|A jenny|A sow|A nanny|A jenny is a female donkey, a sow a female pig or boar, and a nanny a female goat.
+N1|What do wild boar piglets wear for their first few months?|A striped coat|A spotted coat|A snow-white coat|No hair at all|Light and dark stripes, perfect for hiding in the undergrowth.
+N2|Which animal has the largest eyes?|The colossal squid|The elephant|The ostrich|The horse|About twenty-seven centimetres across: bigger than a football.
+N1|What is coral?|An animal|A plant|A rock|A fungus|Thousands of little polyps, building a chalky skeleton together.
+N2|Why can a horse sleep standing up?|Its legs lock by themselves|It always leans on a wall|It sleeps with one eye open|It is too heavy to lie down|But to dream, it still has to lie down for a while.
+N2|What does a tightly closed pine cone tell you?|The air is damp|It will be very hot|The pine is ill|It is night-time|Its scales close in damp air, and open when the air is dry.
+N2|How much can some bamboos grow in a day?|Almost a metre|A millimetre|A centimetre|Ten metres|You could almost watch them grow.
+N1|What does “deciduous” mean?|Losing its leaves every year|Green all year round|With prickly leaves|With leaves you can eat|The opposite is “evergreen”, like holly.
+N2|Why do some leaves turn yellow in autumn?|The green fades away|They are thirsty|The sun burns them|The cold paints them|The yellow had been there since spring, hidden under the green chlorophyll.
+N1|What is a glow-worm?|A beetle|An earthworm|A caterpillar|A slug|It is the wingless female that shines in the grass, to attract the males.
+N1|What do a ladybird’s spots tell you?|Its species|Its age|Its mood|How many young it has|The best known in Europe has seven.
+N2|Which animal turns white in winter, except for the tip of its tail?|The stoat|The badger|The dormouse|The otter|The tip stays black. In its white coat, it is known as ermine.
+N2|How does a salmon find the river where it was born?|By smell|By the stars|By temperature|By following its mother|It remembers the scent of the water it grew up in.
+N2|Where does the European eel go to lay its eggs?|The Sargasso Sea|The Black Sea|The coast of Iceland|Lake Geneva|A journey of thousands of kilometres, and nobody has ever seen the eggs being laid.
+N2|Who spreads mistletoe from tree to tree?|Birds|The wind|Ants|Squirrels|The mistle thrush eats the berries, and the sticky seeds stay on the branches.
+N2|What should you know about lily of the valley?|It is poisonous|It is good in salads|It only flowers at night|It grows in the sea|Every part of the plant is, and even the water in the vase.
+N1|How many legs does a spider have?|Eight|Six|Ten|Twelve|Six is for insects. A spider is not one of them.
+N2|What do earthworms do for a garden?|They air and feed the soil|They eat the slugs|They pollinate flowers|Nothing at all|Darwin wrote his last book about them.
+N2|Which bird… or rather, which mammal lays eggs?|The platypus|The beaver|The pangolin|The armadillo|It has a bill and webbed feet, and yet it feeds its young on milk.
+N1|What does a tadpole turn into?|A frog or a toad|A fish|A lizard|A dragonfly|The back legs grow first, then the tail disappears.
+N2|Why does the pond skater not sink?|Its hairy legs repel water|It never stops flapping|It holds on to the reeds|It has a tiny shell boat|Its feet dent the surface without breaking through.
+N2|How long does a cicada spend underground before it sings?|Several years|A week|A month|It never goes there|Then it comes out into the open. Only the males sing, for a few weeks.
+N1|What are conkers?|Horse chestnut seeds|Unripe walnuts|Large acorns|Pine cones|They look like sweet chestnuts, but they are poisonous.
+N2|Which tree grows in old churchyards and was used for English longbows?|The yew|The birch|The willow|The plane tree|It can live for more than a thousand years. Almost every part of it is poisonous.
+N1|What does a camel store in its humps?|Fat|Water|Air|Sand|The Bactrian camel has two humps. The dromedary has only one.
+O1|Which bird smashes snail shells on a stone?|The song thrush|The blue tit|The wood pigeon|The barn swallow|It often comes back to the same stone, which is called its anvil.
+O2|Which bird builds several nests, then lets the female choose?|The wren|The cuckoo|The swan|The pigeon|The male makes little balls of moss and leaves. The female lines just one with feathers.
+O1|What is a baby eagle called?|An eaglet|An egret|An owlet|A cygnet|An egret is a small white heron, an owlet a young owl and a cygnet a young swan.
+O1|What colour is a baby stork’s beak?|Black|Bright red|Sky blue|White|It turns red little by little, as the stork grows up.
+O2|What is a baby swan called?|A cygnet|A gander|A gosling|A duckling|Its down is grey. This is the Ugly Duckling of the story.
+O1|How does an adult stork make itself heard?|It clatters its beak|It coos|It chatters|It hoots|It has almost no voice. On the nest, a pair will often clatter together.
+O1|Which bird coos?|The pigeon|The blackbird|The gull|The raven|So does the turtle dove.
+O1|Which bird has a loud, rattling chatter?|The magpie|The swan|The barn owl|The heron|No wonder we say that people “chatter like magpies”.
+O2|Which birds gather in an “exaltation”?|Skylarks|Crows|Owls|Geese|For crows it is a murder, for owls a parliament, and for geese a gaggle.
+O2|Which bird seems to sing “teacher, teacher”?|The great tit|The turkey|The goose|The eagle owl|Two notes, over and over, like a squeaky pump. It starts as early as January.
+O1|How do you recognise a male blackbird?|Black, with a yellow beak|Brown and speckled|Red underneath|By his crest|The female is brown, in spite of her name.
+O1|Which woodpecker gives a sort of loud laugh?|The green one|The great spotted one|The black one|The lesser spotted one|It often feeds on the ground, in the grass.
+O2|What does the green woodpecker mostly eat?|Ants|Fish|Acorns|Mice|It catches them with a long, sticky tongue.
+O2|Where does a woodpecker keep its very long tongue?|Wrapped around its skull|In its crop|Under its wing|In its tail|The bendy bones that carry it curl right round the head, under the skin.
+O1|How many toes do most birds have on each foot?|Four|Five|Two|Six|Usually three pointing forwards and one pointing back.
+O2|How many toes does an ostrich have on each foot?|Two|Four|Five|Seven|It is the only bird like this, and the fastest runner.
+O1|What is special about the bones of many birds?|They are partly hollow|They are made of gristle|They are full of oil|They are full of sand|Tiny struts inside keep them strong all the same.
+O2|What is a bird’s singing organ called?|The syrinx|The larynx|The gizzard|The crop|It sits at the very bottom of the windpipe. Some birds can sing two notes at once with it.
+O2|Why do some birds swallow little stones?|To grind up their food|To cool down|To polish their beaks|To colour their eggs|Birds have no teeth: the grit does the work, inside the gizzard.
+O1|Why does a bird fluff up its feathers in winter?|To keep warm|To look scary|To fly faster|To sing louder|The air trapped between the feathers works like a duvet.
+O2|Why do ducks preen their feathers so often?|To oil them|To dye them|To pull them out|To cool them|A small gland near the tail makes the oil that helps keep them waterproof.
+O1|Where does the puffin nest?|In a burrow|In a fir tree|On a steeple|On a raft|It digs one with its beak and feet, or moves into a rabbit’s.
+O2|What happens to the puffin’s beak in winter?|It sheds its bright plates|It falls off completely|It doubles in length|It turns green|The fine colours come back in time for the nesting season.
+O2|Which bird builds a floating nest?|The great crested grebe|The grey heron|The swift|The peregrine|It moors the nest to the reeds, and mends it with water plants.
+O2|How do grebes carry their tiny chicks?|On their backs|In their beaks|In a pouch|Between their feet|The stripy chicks snuggle in among their parents’ feathers.
+O2|What do great crested grebes offer each other as they dance?|Water plants|Pebbles|Shells|Feathers|They rise up face to face, breast to breast, shaking their heads.
+O2|From what height does the gannet dive?|Thirty metres or more|Barely a metre|Three hundred metres|It never dives|Little air sacs under its skin soften the blow.
+O1|Where do most of Europe’s swallows spend the winter?|In Africa|In Norway|In Iceland|In our attics|They cross the Mediterranean, and then the Sahara.
+O1|What shape do cranes make when they fly together?|A V|A circle|A square|A star|Each bird gets a lift from the air rising off the wing of the bird in front.
+O2|What guides migrating birds?|Sun, stars and magnetism|The sound of the sea|The scent of flowers|Road signs|Many also follow rivers, coasts and mountains.
+O2|When do most small migrating birds travel?|At night|At noon|In thunderstorms|Only on Sundays|The air is cooler and calmer, and the daytime hunters are asleep.
+O1|What do we call a bird that does not migrate?|A resident|A wader|A raptor|A fledgling|Most magpies spend their whole lives in the same place like this.
+O1|What does the tawny owl mostly eat?|Small rodents|Seeds|Fruit|Grass|It finds them mostly by ear, from a branch.
+O1|Which is the largest of these owls?|The eagle owl|The long-eared owl|The barn owl|The tawny owl|With its wings open, it can measure over one metre seventy.
+O2|What is the smallest owl in Europe?|The pygmy owl|The tawny owl|The barn owl|The snowy owl|Barely eighteen centimetres: smaller than a starling.
+O1|Which bird is the emblem of New Zealand?|The kiwi|The emu|The peacock|The toucan|It cannot fly, and its nostrils are at the very tip of its beak.
+O2|Which bird is on the coat of arms of the United States?|The bald eagle|The California condor|The peregrine falcon|The great horned owl|It is not bald at all: its head is covered in white feathers.
+O2|Which bird stands in the middle of the flag of Uganda?|A crane|A peacock|A flamingo|A vulture|It is the grey crowned crane, with its crest of golden feathers.
+O1|Which extinct bird lived on the island of Mauritius?|The dodo|The emu|The kiwi|The pelican|This big cousin of the pigeon could not fly. It died out in the 17th century.
+O1|Which bird is known for learning to say hundreds of words?|The African grey|The wood pigeon|The flamingo|The grey heron|This parrot can even link some words to objects or colours.
+O1|Which American bird has a huge, colourful beak?|The toucan|The kiwi|The ibis|The penguin|The beak is very light, and helps the bird to cool down.
+O1|Which bird has a big pouch under its beak?|The pelican|The heron|The stork|The swan|It uses the pouch as a fishing net, not as a larder.
+O2|Which bird has a slender beak that curves upwards?|The avocet|The curlew|The woodcock|The oystercatcher|It sweeps it from side to side through the water, like a scythe.
+O2|Which shore bird has a long beak that curves downwards?|The curlew|The avocet|The herring gull|The razorbill|It reaches for worms, deep down in the mud.
+O1|Which bird dives the deepest?|The emperor penguin|The mallard|The pelican|The kingfisher|One was tracked more than five hundred metres below the surface.
+O1|Where do emperor penguins live?|In Antarctica|At the North Pole|In Iceland|In Siberia|Polar bears live at the other end of the world: the two never meet.
+O2|What do we call the place where capercaillies gather to show off?|A lek|A loft|An aviary|A clutch|The males arrive before dawn, fan out their tails and sing.
+O2|Where do grey herons usually nest?|Together, high up in trees|Alone, in a burrow|In pairs, on chimneys|In the middle of a field|Such a colony is called a heronry. Some are used for many, many years.
+O2|Which bird really does tie knots in grass to make its nest?|The weaver|The pigeon|The buzzard|The cormorant|It works with its beak and feet, starting from a simple ring.
+O2|Which Australian bird collects blue objects to impress females?|The satin bowerbird|The emu|The black swan|The kookaburra|Flowers, feathers, bottle tops: anything blue will do.
+O2|Which bird can imitate the click of a camera?|The lyrebird|The condor|The penguin|The common crane|It lives in Australia, and mostly copies the songs of other birds.
+O1|What can you offer garden birds in winter?|Sunflower seeds|Milk|Crisps|Salted bread|Bread is poor food for them, and they cannot digest milk well.
+O1|When does a garden feeder help birds the most?|In freezing weather|In May|In high summer|At harvest time|The nights are long and food is scarce. A little fresh water is welcome too.
+O2|Why should you wash a bird feeder regularly?|To prevent disease|To make it shine|To attract cats|To scare off tits|Lots of birds meet there, and so do their germs.
+O2|How wide should the hole of a blue tit’s nest box be?|Under three centimetres|Eight centimetres|Twelve centimetres|Twenty centimetres|At twenty-eight millimetres, a blue tit gets in but a house sparrow does not.
+O2|Which large bird of prey eats mostly bones?|The bearded vulture|The golden eagle|The black kite|The goshawk|It drops the biggest ones onto rocks to break them.
+O1|How does the golden eagle find its prey?|By sight|By smell|By taste|By chance|It can make out details from much further away than we can.
+O2|Which bird was once called the “windhover”?|The kestrel|The skylark|The swift|The heron|It hangs in the air facing the wind, wings beating, its head almost perfectly still.
+O2|How can the woodcock see behind it?|Its eyes are high and far back|Its head spins right round|It has four eyes|It uses its feathers|So it can keep watch while its beak is busy in the soil.
+O2|What is the smallest bird in the world?|A hummingbird from Cuba|The goldcrest|The wren|The tree sparrow|The bee hummingbird is five or six centimetres long, beak and tail included.
+O1|Where do wild hummingbirds live?|In the Americas|In Africa|In Europe|In Australia|There are over three hundred species, from Alaska to Tierra del Fuego.
+O2|Which bird has a beak longer than its body?|The sword-billed hummingbird|The white pelican|The stork|The toco toucan|It can drink from the very deepest flowers.
+O1|Why does the mallard tip up with its tail in the air?|To feed underwater|To dry itself|To sleep|To say hello|It nibbles the plants below without diving right under.
+O2|Which wild duck are almost all farmyard ducks descended from?|The mallard|The eider|The shelduck|The teal|All except the Muscovy duck, which comes from the Americas.
+O2|Where does the turkey come from?|North America|Turkey|India|Egypt|The English named it after a country it had never seen. The French thought of India.
+O2|Which duck’s down once filled the very best quilts?|The eider|The mallard|The shoveler|The teal|Hence the word “eiderdown”. The female plucks it from her breast to line her nest.
+O2|Why do scientists put rings on some birds’ legs?|To follow their travels|To stop them flying|To decorate them|To keep them warm|Each ring has its own number, so we know where the bird was seen, and when.
+O2|Which bird can live for more than seventy years?|The albatross|The robin|The blue tit|The sparrow|One called Wisdom, ringed in 1956, was still raising a chick when she was over seventy.
+O2|What do pigeons feed their tiny chicks?|A “milk” made in the crop|Earthworms|Whole seeds|Insects|The father makes it just as well as the mother.
+O1|What colour are very young flamingos?|Grey|Pink|Blue|Red|The pink will come later, with the meals.
+O1|Where in France do flamingos nest?|In the Camargue|In Alsace|In Brittany|In the Alps|Thousands of pairs settle there in spring, on small islands.
+O1|What is a nest mainly for?|Raising the young|Sleeping all year round|Storing food|Keeping off the rain|The rest of the time, most birds sleep somewhere else.
+O1|How many hen’s eggs would fit in one ostrich egg?|More than twenty|Two|Five|About a hundred|It weighs about a kilo and a half. Its shell is two millimetres thick.
+O2|What do we call chicks that can walk soon after hatching?|Precocial|Nocturnal|Sedentary|Tropical|Ducklings are. Baby blackbirds are not: they hatch naked and stay in the nest.
+O2|What are the long outer feathers of a bird’s wing called?|Primaries|Whiskers|Wattles|Pellets|Most birds have nine or ten on each wing. They drive the bird forwards.
+O2|Which bird picks ticks off Africa’s giraffes and rhinos?|The oxpecker|The toucan|The penguin|The magpie|It strolls along their backs, and even over their noses.
+O2|Why does the cattle egret keep close to grazing cows?|They stir up insects|It drinks their milk|It is afraid of the dark|It collects their hair|Their hooves make the insects jump, and this little white heron helps itself.
+O2|Which raptor was brought back to the south of France in 1981?|The griffon vulture|The snowy owl|The osprey|The black kite|There are now hundreds of pairs around the gorges of the Grands Causses.
+O2|Which group do more than half the world’s birds belong to?|Perching birds|Birds of prey|Waders|Waterfowl|Blackbirds, tits, sparrows, swallows and even crows are all part of it.
+O1|Why do herons and storks have such long legs?|To wade without getting wet|To run faster than foxes|To reach the fruit|To jump over hedges|The water runs past their legs, and their tummies stay dry.
+O2|What is a duck’s “speculum”?|A shiny patch on its wing|Its reflection in the water|Its eye|A white feather on its chin|It means “mirror” in Latin. The mallard’s is purplish blue, edged with white.
+O1|Which of these birds is a cousin of the raven?|The jay|The blackbird|The starling|The swift|Magpies, jackdaws and jays all belong to the same family, the corvids.
+O2|Which Alpine tree does the spotted nutcracker help to spread?|The Swiss stone pine|The sweet chestnut|The beech|The poplar|It buries the seeds in their thousands, and does not always find them all again.
+O1|What is the wingspan of a golden eagle?|About two metres|Fifty centimetres|About five metres|Ten metres|The female is larger than the male.
+O2|How often does a pair of tits bring food to the nest each day?|Hundreds of times|About ten times|Twice|Just once|Mostly caterpillars, and there may be ten beaks to fill.
+O2|Which grey and red bird clambers up cliffs?|The wallcreeper|The bullfinch|The waxwing|The puffin|Its broad, rounded wings make it look like a big butterfly.
+O2|How does the treecreeper explore a trunk?|Spiralling upwards|Head first, downwards|Hopping backwards|By drilling into it|Once at the top, it flies down to the foot of the next tree.
+O1|Which farmland bird sings as it climbs straight up into the sky?|The skylark|The partridge|The pheasant|The quail|It can go on for several minutes, so high that you lose sight of it.
+O2|What does the quail seem to say when it calls?|“Wet my lips”|“Cock-a-doodle-doo”|“Goodbye”|“Where are you?”|Three crisp notes from the middle of the wheat, often in the evening.
+O2|How many eggs does a cuckoo usually lay in one nest?|Just one|Five|A dozen|None|But she visits a great many nests in a single spring.
+O2|Which bird can fly from Alaska to New Zealand without stopping?|The bar-tailed godwit|The sparrow|The pigeon|The pheasant|More than eleven thousand kilometres, in about ten days.
+O2|Which bird crosses the Himalayas when it migrates?|The bar-headed goose|The mandarin duck|The peacock|The kingfisher|One was tracked more than seven thousand metres up.
+O1|Which green bird from far away has settled in London’s parks?|The ring-necked parakeet|The green woodpecker|The greenfinch|The golden oriole|It usually lives in Africa and Asia. Birds that escaped have made themselves at home.
+O1|Why do birds fly into windows?|They see sky and trees in them|They want to come in|They like the noise|They are short-sighted|Patterns stuck closely together on the glass help them a lot.
+O1|You find a young blackbird, already feathered, on the ground. What now?|Leave it alone|Take it home|Give it milk|Give it a bath|Its parents are still feeding it. If a cat is about, put it on a branch.
+O2|Which bird sometimes rubs its feathers with ants?|The jay|The swan|The puffin|The ostrich|Their acid may chase away parasites. Scientists are still arguing about it.
+O1|What is a sparrow doing when it rolls in the dust?|Caring for its feathers|Looking for worms|Mourning its nest|Hiding|Dust soaks up the grease and bothers the parasites.
+O2|Which bird is named after its call, “oop-oop-oop”?|The hoopoe|The tawny owl|The wren|The heron|Even its Latin name, Upupa, imitates it.
+O1|Which bird can you hear saying its own name in spring?|The cuckoo|The blackbird|The duck|The swan|Only the male does. The female makes a sort of bubbling sound.
+O2|What does the oystercatcher do with its long orange beak?|It opens shellfish|It snaps up flying shrimps|It drills into trees|It weaves its nest|Despite its name, it mostly eats mussels, cockles and worms.
+O1|What does the female pheasant wear?|Plain brown feathers|A long golden tail|A red crest|A white collar|She nests on the ground: better not to be noticed.
+N1|Which animal builds dams?|The beaver|The otter|The mole|The hedgehog|The way into its lodge is underwater, well hidden.
+N2|How many bones does a giraffe have in its neck?|Seven|Fifteen|Thirty|A hundred|The same as us. A giraffe’s are just very long.
+N1|What is the largest land animal?|The African elephant|The rhinoceros|The hippopotamus|The giraffe|A big male weighs more than five tonnes.
+N2|What is the largest fish in the world?|The whale shark|The bluefin tuna|The great white shark|The swordfish|It feeds mostly on plankton, with its mouth wide open.
+N1|What should you never give a hedgehog?|Milk|Water|Insects|Worms|It cannot digest it well. A little water in a saucer is all it needs.
+N1|Where does the wild rabbit live?|In a burrow|In a form|In a lodge|In a drey|A form is for the hare, a lodge for the beaver, and a drey for the squirrel.
+N2|What is a badger’s home called?|A sett|A drey|An eyrie|A holt|Badgers keep it tidy: they often drag out the old bedding and bring in fresh grass.
+N1|What is a female fox called?|A vixen|A hind|A mare|A ewe|Her cubs are born underground in spring, with dark, woolly fur.
+N2|What is a female hare called?|A jill|A vixen|A sow|A ewe|The male is a jack. Their young are born with open eyes and a full coat of fur.
+N1|What does a stag lose at the end of winter?|His antlers|His teeth|His tail|His hooves|They grow back in a few months, often bigger than before.
+N1|What does a red deer stag do in autumn?|He roars|He hoots|He hibernates|He turns white|You can hear him from far away, as night falls.
+N2|Whose eerie scream can you hear on January nights?|The fox’s|The hedgehog’s|The mole’s|The dormouse’s|It is the mating season. The rest of the year, foxes mostly bark and yap.
+N1|Which animal trumpets?|The elephant|The lion|The camel|The wolf|It also makes rumbles so deep that we cannot hear them.
+N2|What shape are a goat’s pupils?|Rectangles|Perfect circles|Stars|Crosses|These long, level slots let it watch a very wide view for danger.
+N2|Which small garden animal has thousands of teeth?|The snail|The hedgehog|The mole|The lizard|They are tiny and cover its tongue, which rasps like a file.
+N1|How do many lizards escape from danger?|They drop their tail|They change heads|They turn blue|They fly away|It grows back, a little shorter.
+N1|What are a cat’s whiskers for?|Feeling what is around it|Tasting|Hearing|Keeping warm|They help it to judge whether a gap is wide enough.
+N1|How many chambers does a cow’s stomach have?|Four|One|Two|Ten|The grass comes back up to be chewed a second time: this is called chewing the cud.
+N1|Where does the silk in a scarf come from?|A caterpillar|A sheep|A flower|A rabbit|The silkworm spins its cocoon from a single thread, hundreds of metres long.
+N2|What does the silkworm eat?|Mulberry leaves|Cotton|Roses|Wool|And almost nothing else.
+N1|What does a bee make honey from?|Nectar from flowers|Dew|Only fir tree sap|Rain|She carries it home in a special little stomach, then the hive dries it out.
+N2|How much honey does a worker bee make in her whole life?|Less than a teaspoon|A full jar|Ten jars|A bucket|So one jar is the work of hundreds of bees.
+N2|What is a slow worm?|A lizard without legs|A small snake|A fat worm|An eel|Unlike snakes, it can close its eyelids.
+N1|Which tree do acorns grow on?|The oak|The beech|The maple|The lime|It often has to wait several decades before bearing its first ones.
+N1|Which tree is known for its white bark?|The birch|The oak|The walnut|The cherry|It is one of the first trees to grow on bare ground.
+N1|What are wine corks made from?|The bark of an oak|The wood of a pine|A dried mushroom|A sort of seaweed|It is harvested every nine years or more, and then it grows back.
+N2|Which tree put chemists on the trail of aspirin?|The willow|The hazel|The cypress|The fig|Its bark contains salicin. It was already used against fever in the 18th century.
+N2|How old are the oldest trees in the world?|Nearly 5,000 years|Nearly 500 years|Nearly 1,000 years|Nearly 200 years|They are pines in California, already standing in the days of the pyramids.
+N2|What is the largest single flower in the world?|The rafflesia|The sunflower|The water lily|The peony|It can be nearly a metre wide, and smells of rotten meat.
+N1|Which plant folds up its leaves when you touch it?|Mimosa pudica|The nettle|Ivy|Mint|In Latin, pudica means bashful. It is also called the sensitive plant.
+N1|Which yellow flower turns into a fluffy ball that you blow on?|The dandelion|The daffodil|The buttercup|The sunflower|Each tuft carries off a seed, sometimes very far.
+N1|Which little white flower tells us winter is ending?|The snowdrop|The poppy|Lavender|The cornflower|It often opens as early as January or February.
+N1|On which day do the French give each other lily of the valley?|1 May|14 July|25 December|21 June|Pretty, sweet-smelling… and poisonous, right down to the water in the vase.
+N2|Which mushroom is picked mainly in spring?|The morel|The penny bun|The chanterelle|The hedgehog mushroom|It must be well cooked: raw, it is poisonous.
+N1|What do we call a circle of mushrooms in the grass?|A fairy ring|A goblin’s hat|A witch’s well|A king’s crown|The fungus grows underground and spreads a little wider each year.
+N2|Which living thing spreads under nearly ten square kilometres of Oregon forest?|A fungus|A worm|An ant colony|A redwood|A single honey fungus, several thousand years old.
+N2|Where is the largest part of a woodland mushroom?|Under the ground|Up in the trees|In its cap|In the water|The cap is only the fruit. The rest is a web of fine threads, the mycelium.
+N1|Why do gardeners love ladybirds?|They eat greenfly|They sow flowers|They chase moles away|They water the plants|A single one can munch dozens in a day.
+N2|How many wings does a housefly have?|Two|Four|Six|Eight|In place of the other two, it has tiny balancers that keep it steady.
+N1|How many wings does a butterfly have?|Four|Two|Six|Eight|They are covered in tiny scales, like the tiles on a roof.
+N2|Which insect can pull more than a thousand times its own weight?|A dung beetle|The mosquito|The butterfly|The dragonfly|For one of us, that would mean dragging several buses.
+N1|Which animal sleeps hanging upside down?|The bat|The beaver|The fox|The wood mouse|Its claws lock by themselves, so it hangs on without any effort.
+N2|How many young does a European bat usually have in a year?|Just one|About ten|Thirty|None|That is very few for such a small animal, which is why bats need protecting.
+N2|What is the lightest mammal in the world?|The Etruscan shrew|The wood mouse|The dormouse|The squirrel|About two grams. It lives around the Mediterranean, among other places.
+N1|How many hours a day does a koala spend asleep or resting?|About twenty|Eight|Four|Just one|Eucalyptus leaves are poor food, so it saves its strength.
+N2|What may a zebra’s stripes be for, according to recent studies?|Confusing flies|Counting zebras|Running faster|Keeping warm|Horseflies find it hard to land on a stripy coat.
+N1|Which mountain animal whistles to raise the alarm?|The marmot|The wolf|The brown bear|The sheep|One short whistle, and everyone dives into the burrow.
+N2|How long does the Alpine marmot stay underground in winter?|About six months|A week|A month|All year|It plugs the way into its burrow with earth and hay.
+N1|Which animal is the dog descended from?|The wolf|The fox|The badger|The bear|It was the first animal that humans ever tamed.
+N1|Which cat with tufted ears lives in the mountains of Europe?|The lynx|The puma|The cheetah|The tiger|It is very shy, and people hardly ever see it.
+N1|Which river animal loves sliding down muddy banks?|The otter|The beaver|The hedgehog|The hare|Its fur is so thick that the water never reaches its skin.
+N1|Among seahorses, who carries the young?|The father|The mother|The grandparents|Nobody|He keeps them in a pouch on his belly until they are born.
+N1|Where does the clownfish take shelter?|In a sea anemone|In a nest|In a bottle|Under the ice|A coat of slime protects it from the tentacles, which sting other fish.
+N1|How many arms do most starfish have?|Five|Two|Three|Four|If one is lost, it can grow back.
+N2|What is a sea sponge?|An animal|A seaweed|A rock|A fruit|Fixed to the sea floor, it filters water all day long to feed.
+N2|What colour is an octopus’s blood?|Blue|Red|Green|Black|It carries oxygen with copper, not with iron as ours does.
+N1|What is a jellyfish mostly made of?|Water|Bone|Sand|Air|More than ninety-five per cent of it.
+N2|Why does the fennec fox have such big ears?|To lose heat|To swim|To shade its cubs|To glide|They also help it to hear its prey moving under the sand.
+N1|Where does the polar bear live?|Around the North Pole|At the South Pole|In the Alps|In Patagonia|It spends much of its life on the sea ice.
+N2|Why does the glow-worm light up?|To attract a mate|To see where it is going|To keep warm|To attract cats|It is the wingless female who lights her lantern in the grass.
+N2|How does the cicada sing?|By clicking two membranes|By rubbing its legs|By blowing|By tapping on bark|Only the male sings, and only when it is warm enough.
+N2|Why do some ants look after greenfly?|For their sweet juice|For their company|For their silk|To use them as beds|They even defend them against ladybirds.
+N2|Which butterfly travels between Africa and Europe every year?|The painted lady|The peacock|The large white|The swallowtail|None of them makes the whole round trip: several generations take turns.
+N2|Which yellow butterfly is out on the first fine days of February?|The brimstone|The swallowtail|The peacock|The red admiral|It spends the winter as an adult, hidden in ivy or under leaves.
+N2|In European gardens, what is often mistaken for a hummingbird?|A hawk-moth|A dragonfly|A baby wren|A bat|It hovers in front of the flowers and drinks through a very long tongue.
+N1|Which animal can live for over a hundred and fifty years?|The giant tortoise|The hamster|The dog|The hen|Jonathan, who lives on the island of Saint Helena, is thought to have hatched around 1832.
+N2|How warm do bees keep the hive around their larvae?|About 35 °C|About 10 °C|About 20 °C|About 60 °C|They warm them with their muscles and cool them by fanning their wings.
+N2|Which small animal, rather like a marmot, is a cousin of the elephant?|The hyrax|The armadillo|The raccoon|The hamster|Millions of years separate them, but their ancestors were close.
+N2|Which hedgerow bush do sloes grow on?|Blackthorn|Hawthorn|The dog rose|Holly|They are small, very sour wild plums. The hawthorn gives haws, and the dog rose gives hips.
+N2|Where are the true fruits of a strawberry?|On the outside: the tiny pips|In the middle|In the stalk|Under the ground|The sweet red part is the base of the flower, all swollen up.
+N1|To a botanist, what is a tomato?|A fruit|A root|A leaf|A fungus|It grows from the flower and holds the seeds.
+N2|Which blue-flowered fibre plant does France grow more of than any other country?|Flax|Cotton|Hemp|Jute|In June, whole fields in Normandy turn blue, but only in the morning. It gives us linen.
+N1|Which plant stings with tiny hairs full of liquid?|The nettle|Clover|The fern|Ivy|Yet it makes a very good soup: cooking takes away the sting.
+N2|Which poisonous plant is sometimes mistaken for wild garlic?|Lily of the valley|The dandelion|Mint|Parsley|Rub a wild garlic leaf and it smells of garlic. Lily of the valley leaves do not.
+N1|What do we call a group of wolves?|A pack|A shoal|A swarm|A flock|A shoal for fish, a swarm for bees, a flock for birds.
+N2|What do we call a group of wild boar?|A sounder|A shoal|A swarm|A covey|A covey is for partridges.
+N1|Which animal is on the WWF logo?|The giant panda|The koala|The tiger|The elephant|Being black and white, it was also cheaper to print.
+N1|In Europe, when is the longest day of the year?|In June|In August|In March|In December|It is the summer solstice. After that, the days slowly grow shorter.
+N2|Where does the sloth spend almost all its life?|In the trees|In the water|Underground|In a cave|Algae grow in its fur and turn it a little green.
+N2|What do the roots of many trees do with fungi?|They swap sugar for water|They wage war|They build a nest|Nothing at all|The tree gives sugar, and the fungus brings it water and minerals.
+N1|Which animal carries its young in a pouch?|The kangaroo|The rabbit|The beaver|The sheep|At birth, the baby is no bigger than a bean.
+N1|What is a wasps’ nest made of?|A kind of paper|Wax|Wool|Feathers|They chew wood to turn it into a pulp.
+N2|Which animal has a tongue longer than its body?|The chameleon|The cat|The cow|The rabbit|It shoots it out and pulls it back in less than a second.
+N1|How does a hedgehog defend itself?|It rolls into a ball|It shouts very loudly|It plays the drum|It flies away|It has about five thousand spines.
+N2|Which fish can change sex as it gets older?|The clownfish|The carp|The trout|The pike|They are all born male. The largest in the group becomes female.
+N1|Where does amber come from?|Tree resin|An oyster|Lava|An egg|Turned to fossil, it sometimes still holds an insect millions of years old.
+O1|Which pink bird eats with its head upside down?|The flamingo|The roller|The spoonbill|The bullfinch|It strains water and mud through its beak, held upside down like a ladle.
+O1|What is a female peacock called?|A peahen|A peachick|A peaduck|A peagull|Together, he and she are peafowl. The peachicks are their young.
+O1|In the nursery rhyme, what are four and twenty blackbirds baked in?|A pie|A cake|A loaf|A pudding|When the pie was opened, the birds began to sing.
+O2|What is a baby pigeon called?|A squab|A poult|A cygnet|A leveret|We rarely see one: when it leaves the nest, it is almost as big as its parents.
+O1|Where does the tawny owl like to nest?|In a hollow tree|On a chimney|Among the reeds|On the water|A nest box or an old crow’s nest will do nicely too.
+O2|Which bird walks on lily pads thanks to its very long toes?|The jacana|The flamingo|The pelican|The cormorant|Its enormous toes spread its weight. It lives in the tropics.
+O2|Which African raptor hunts on foot and stamps on snakes?|The secretary bird|The osprey|The vulture|The buzzard|It strides across the savannah on very long legs.
+O2|What does the African honeyguide want from the hives it shows people?|Wax and grubs|Flowers|A place to nest|Live queens|People take the honey, and the bird tidies up. It is one of the few that can digest wax.
+O2|How much can an old stork’s nest weigh?|Several hundred kilos|Two kilos|Five kilos|Twenty kilos|Every year, the pair adds more branches, hay and earth.
+O2|What does a ringed plover do when a fox comes near its eggs?|It pretends to be hurt|It attacks with its beak|It carries the eggs away|It calls its neighbours|It drags a wing to lead the fox far away, then flies off.
+O2|Where does the little ringed plover lay its eggs?|Straight on the pebbles|In a hollow tree|In a burrow|Under a bridge|They look so much like stones that you can walk past without seeing them.
+O2|What is the use of a vulture’s almost bare neck?|Staying clean and cool|Looking scary|Swimming|Singing better|Long feathers would soon get dirty at mealtimes.
+O1|What do griffon vultures eat?|Animals already dead|Sleeping marmots|Fish|Seeds|They clean up the mountains, and help to prevent disease.
+O1|Which bird likes to follow tractors to catch worms?|The black-headed gull|The puffin|The gannet|The kingfisher|It is as much at home inland as by the sea.
+O1|How does a herring gull differ from a black-headed gull?|It is much bigger|It cannot fly|It never swims|It is bright blue|Its beak is stronger too, and its cry is louder.
+O1|Why does the cormorant often stand with its wings wide open?|To dry its feathers|To look scary|To say hello|To catch the wind|Its feathers soak up water, which helps it to dive.
+O2|In which countries do people traditionally fish with cormorants?|China and Japan|Sweden and Norway|Egypt and Sudan|Canada and Iceland|A cord around the neck stops the bird from swallowing the big fish.
+O2|In which bird have scientists recorded real naps in mid-flight?|The frigatebird|The hen|The penguin|The sparrow|Just a few seconds at a time, and less than an hour a day.
+O1|What are feathers made of?|Keratin|Gristle|Chalk|Wax|The same stuff as your nails and your hair.
+O2|Roughly how many feathers does a tit have?|Two thousand|A hundred|Twenty thousand|A million|A swan has more than twenty thousand.
+O1|Which bird runs the fastest?|The ostrich|The pheasant|The hen|The emu|Seventy kilometres an hour. No other two-legged animal does better.
+O2|Which land animal has the largest eyes?|The ostrich|The elephant|The horse|The eagle owl|Five centimetres across, and each one bigger than its brain.
+O2|Which bird has the loudest call ever measured?|The white bellbird|The cockerel|The peacock|The herring gull|In the Amazon, it reaches 125 decibels, louder than a chainsaw.
+O1|Which is the most numerous bird on Earth?|The chicken|The sparrow|The pigeon|The crow|More than twenty billion: at least two for every human being.
+O2|Which wild bird are our hens descended from?|An Asian junglefowl|A Russian pheasant|An American turkey|An African guineafowl|It still lives in the forests of South-East Asia.
+O2|Which continent does the guineafowl come from?|Africa|Asia|America|Australia|The Romans called it the Numidian hen.
+O2|Where did the pheasant of our countryside first come from?|Asia|America|Australia|South Africa|Its name comes from the Phasis, a river in what is now Georgia.
+O2|Why does a herring gull chick peck the red spot on its parent’s beak?|To ask for food|To play|To wake its parent|To clean the spot|At this signal, the adult brings up some fish.
+O2|Which scientist was followed about by goslings who took him for their mother?|Konrad Lorenz|Charles Darwin|Louis Pasteur|Isaac Newton|As soon as they hatch, they grow attached to the first moving thing they see.
+O1|Which bird is famous for singing at night in spring?|The nightingale|The sparrow|The magpie|The swift|It sings by day as well, but we notice it less.
+O1|Which bird has become the symbol of peace?|The dove|The eagle|The swan|The peacock|In the Bible, it brings Noah an olive leaf.
+O1|Which bird brings the babies, in the old tale?|The stork|The pelican|The heron|The goose|It builds its nest on chimneys, close to families.
+O2|How does the kingfisher swallow a fish?|Head first|Tail first|In small pieces|After drying it|That way, the scales and fins do not catch in its throat.
+O2|Which bird eats the hairy caterpillars that others avoid?|The cuckoo|The sparrow|The pigeon|The heron|Even processionary caterpillars do not put it off.
+O2|Which cuckoo sings “cuckoo”?|The male|The female|The chick in the nest|The whole family|The female makes more of a bubbling chuckle.
+O2|Which robins sing in winter?|Males and females|Only the males|Only the females|None of them|Each one defends its own patch of garden.
+O1|Why does the robin like to follow people who are gardening?|For worms in the dug soil|For the music|To steal seeds|To keep warm|In the forest, it follows wild boar in just the same way.
+O2|Which little birds sleep huddled in a row on a branch in winter?|Long-tailed tits|Blackbirds|Woodpeckers|Kingfishers|A line of feathery balls, with long tails sticking out.
+O2|How much does a wren weigh?|About ten grams|One gram|A hundred grams|Half a kilo|As much as two sheets of paper. Yet its song fills the whole garden.
+O2|How are most woodpeckers’ toes arranged?|Two in front, two behind|All four in front|Three in front, one behind|One in front, three behind|With their stiff tail as a prop, they can cling to a trunk without slipping.
+O2|What is the long-tailed tit’s nest made of?|Moss and spiders’ webs|Mud and straw|Pebbles|Dry twigs|It stretches as the chicks grow.
+O2|What does the nuthatch do to the entrance of its nest?|Narrows it with mud|Paints it|Seals it completely|Makes it wider|The hole is just its size: anyone bigger stays outside.
+O1|Where does the blue tit make its nest?|In a hole|On the ground|On the water|At the top of a cliff|A hollow tree, a wall, a nest box, and sometimes even a letter box.
+O2|How many pellets of mud does a pair of swallows need for a nest?|About a thousand|About ten|About a hundred|A hundred thousand|That makes a lot of trips. Better to mend last year’s nest.
+O1|What do swallows eat?|Insects caught in flight|Seeds|Earthworms|Cherries|That is why they leave when the cold weather comes.
+O2|When do swifts start leaving Europe for Africa?|In late July|In October|At Christmas|In March|They only stay with us for about three months.
+O2|Why do we almost never see a swift walking on the ground?|Its legs are very short|It is afraid of cats|It cannot see the ground|Its feathers are sticky|They are made for clinging to walls, not for going for walks.
+O1|What does water do on a duck’s feathers?|It rolls off|It sticks them together|It washes out the colour|It makes them heavy|They are packed very close together, and slightly oily.
+N1|How many legs does an insect have?|Six|Four|Eight|Ten|So the spider, with its eight legs, is not one.
+N2|Which group does the woodlouse belong to?|Crustaceans|Insects|Spiders|Worms|It is a distant cousin of the crab that came to live under stones.
+N2|How many legs has the record millipede, described in Australia in 2021?|1,306|100|365|10,000|Until then, no millipede had ever truly reached a thousand.
+N1|What does the beaver eat?|Bark and plants|Fish|Frogs|Eggs|Whatever the stories say, it never eats fish.
+N2|What colour is a giraffe’s tongue?|Blue-black|Bright pink|Yellow|White|The dark colour probably protects it from sunburn.
+N2|What is the main reason a chameleon changes colour?|To send messages|For fun|Because it has eaten|Because it is bored|And to warm up or cool down. At rest, it is already well hidden.
+N2|What is a baby hare called?|A leveret|A kitten|A fawn|A cub|A baby rabbit is called a kitten, or kit.
+N1|What is a baby deer called?|A fawn|A piglet|A lamb|A foal|If you see one alone in the grass, its mother is not far away: best to leave it there.
+N2|What is a female roe deer called?|A doe|A hind|A mare|A nanny|A hind is a female red deer: they are two different species.
+N2|What is an otter’s den called?|A holt|A sett|A form|A hive|The way in is often hidden underwater.
+N2|Where does the hare sleep?|In a dip in the grass|In a burrow|In a tree|In a cave|This spot is called a form. The rabbit prefers to dig.
+N1|What does the hedgehog mostly eat?|Insects and worms|Lettuces|Roots|Hazelnuts|Good news for the vegetable patch.
+N2|Which tree is hung with yellow catkins in the middle of winter?|The hazel|The oak|The cherry|The horse chestnut|They shed their pollen from January on, long before the leaves appear.
+N1|What are marrons glacés, a French Christmas treat, made from?|Sweet chestnuts|Conkers|Acorns|Walnuts|Conkers, from the horse chestnuts in our streets, are poisonous.
+N2|What shape is a ginkgo leaf?|A fan|A hand|A needle|A heart|This tree was already here in the days of the dinosaurs.
+N2|How do you tell a spruce from a fir?|Spruce cones hang down|Spruces have broad leaves|Firs are hollow|Firs grow in water|Fir cones stand up on the branches like candles.
+N1|Which plant do wild blackberries grow on?|The bramble|The dog rose|Holly|The nettle|Mulberries look similar but grow on a tree, whose leaves feed silkworms.
+N2|What colour were the first carrots that people grew?|Purple and yellow|Bright orange|Blue and green|Black and white|Orange carrots spread from the Netherlands.
+N1|What makes a Venus flytrap snap shut?|Two touches in a row|The smell of a fly|A loud noise|The sunset|It can count! A single raindrop or speck of dust is not enough to fool it.
+N1|What is the red mushroom with white spots called?|The fly agaric|The penny bun|The chanterelle|The field mushroom|Very pretty, but poisonous. The spots are what is left of the veil that wrapped it.
+N1|Which animal is used most to find truffles?|The dog|The cat|The rabbit|The sheep|The pig is very good at it too, but far too keen on eating them.
+N2|Which is the only continent without ants?|Antarctica|Australia|Asia|Europe|Everywhere else, there are thought to be over two million for each human being.
+N1|Where does beeswax come from?|The workers’ bellies|Flowers|Tree bark|Dew|It comes out in little flakes, which they chew before building.
+N2|Which honeybees can sting?|Only the females|Only the males|Only the youngest|All of them|The male, called a drone, has no sting.
+N1|Which mosquitoes bite?|The females|The males|Both|The young ones|Blood helps them to make their eggs. The males drink nectar.
+N2|Which moth squeaks, and slips into beehives?|The death’s-head hawk-moth|The emperor moth|The garden tiger|The cinnabar|It goes there to drink the honey. The odd pattern on its back looks like a skull.
+N2|What is the largest moth in Europe?|The giant peacock moth|The garden tiger moth|The cinnabar moth|The magpie moth|Up to twenty centimetres from wing tip to wing tip. As an adult, it eats nothing at all.
+N1|How many arms does an octopus have?|Eight|Six|Ten|Twelve|Cuttlefish and squid have ten limbs, two of them longer.
+N1|Which mammal is covered in scales?|The pangolin|The badger|The sloth|The otter|When in danger, it rolls up into a ball, like a pine cone.
+N2|Which animal is wrongly said to shoot its quills?|The porcupine|The badger|The sea urchin|The beaver|They come off easily, that is all. And that is quite enough.
+N1|Which animal with a striped face digs large family burrows?|The badger|The rabbit|The marmot|The mole|Some have been used by the same family for dozens of years.
+N2|How long does an elephant carry her baby before it is born?|Twenty-two months|Six months|Nine months|Four years|It is the longest wait of any mammal.
+N1|Which animal climbs windows and walks on the ceiling?|The gecko|The salamander|The tortoise|The toad|Hundreds of thousands of tiny hairs hold it there, without any glue.
+N1|Which black and yellow animal comes out on rainy nights?|The fire salamander|The hornet|The grass snake|The hamster|People once believed it could live in flames. It much prefers wet leaves.
+N2|What is the hippopotamus’s closest living relative?|The whale|The pig|The rhinoceros|The elephant|Whales and dolphins are descended from animals that walked on land.
+N2|What is a rhinoceros’s horn made of?|Keratin|Ivory|Bone|Stone|The same stuff as our nails.
+N2|Which is the largest turtle in the world?|The leatherback|The hawksbill|The green turtle|The loggerhead|It follows jellyfish across the ocean, and can weigh over five hundred kilos.
+N2|What decides whether a sea turtle hatches male or female?|The warmth of the sand|The Moon|The size of its mother|The colour of the egg|In warmer sand, most of the hatchlings are female.
+N1|Which crop turns the fields yellow in April?|Oilseed rape|Flax|Lavender|Maize|We press oil from its seeds, and bees find plenty of nectar in its flowers.
+N1|Where do cocoa beans grow?|In the fruit of a tree|Under the ground|Beside ponds|In ears, like wheat|The cacao tree’s tiny flowers open straight from the trunk.
+N2|What do bananas grow on?|A giant herb|A palm tree|A creeper|A thorny bush|The banana plant has no wood, so it is not really a tree.
+N1|Where does the pineapple grow?|Close to the ground|At the top of a tree|Under the ground|On a creeper|A rosette of leaves, with a single fruit in the middle.
+N1|What part of the globe artichoke do we eat?|The flower bud|The root|The fruit|The seed|Forgotten in the garden, it opens into a big purple flower.
+N2|To a botanist, what is a potato?|A swollen stem|A root|A fruit|A seed|The plant keeps its food stores there. The “eyes” are its buds.
+N2|Which tree is the most common in the forests of France?|The oak|The fir|The beech|The sweet chestnut|Counting all kinds of oak together, it is far ahead of the others.
+N2|How much of mainland France is covered by forest?|Nearly a third|A tenth|Half|Three quarters|The area has almost doubled since the middle of the 19th century.
+N2|What is the word for trees that keep their dead leaves all winter?|Marcescent|Evergreen|Deciduous|Coniferous|Hornbeams and oaks often let theirs rustle until spring.
+N1|What does the daisy do when evening comes?|It closes up|It changes colour|It loses its leaves|It lights up|Its name comes from Old English and means “the day’s eye”.
+N1|Which flower do people pluck, saying “loves me, loves me not”?|The daisy|The rose|The tulip|The lilac|To end on “loves me”, you need an odd number of petals.
+N2|To a botanist, what is a daisy?|A bunch of tiny flowers|A fruit|A leaf|A fungus|Each white petal is a flower, and the yellow heart holds many more.
+N2|Which land animal travels the furthest every year?|The caribou|The wild boar|The lion|The badger|Some herds cover more than a thousand kilometres between winter and summer.
+N2|Which whale is famous for its long songs?|The humpback whale|The sperm whale|The orca|The narwhal|Males in the same region all sing the same tune, which changes over the years.
+N1|How does a cat land on its feet?|It twists as it falls|It opens a fur parachute|Its paws are heavier|By luck|First the front of its body, then the back, in less than a second.

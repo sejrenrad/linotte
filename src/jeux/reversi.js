@@ -1,5 +1,5 @@
 import './reversi.css';
-import {h,svg,anime,vider,maj,pluriel,calme} from '../noyau/dom.js'; import {son} from '../noyau/son.js'; import {vibrer} from '../noyau/natif.js'; import {outil,annonce,consigne} from '../noyau/ui.js'; import {lire,ecrire} from '../noyau/memoire.js'; import {neuf,prises,coups,jouer,compte,reflechir} from './othello.js';
+import {h,svg,anime,vider,maj,pluriel,calme,dit,ANGLAIS} from '../noyau/dom.js'; import {son} from '../noyau/son.js'; import {vibrer} from '../noyau/natif.js'; import {outil,annonce,consigne} from '../noyau/ui.js'; import {lire,ecrire} from '../noyau/memoire.js'; import {neuf,prises,coups,jouer,compte,reflechir} from './othello.js';
 const RAYONS=Array.from({length:12},(_,i)=>`<path d="M20 3.2 21.8 8.6H18.2Z" transform="rotate(${i*30} 20 20)"/>`).join('');
 const FACE={1:`<circle cx="20" cy="20" r="19" fill="#F2B33D"/><g fill="#FFF3CC">${RAYONS}</g><circle cx="20" cy="20" r="9.6" fill="#FFF3CC"/>`, 2:'<circle cx="20" cy="20" r="18.200" fill="#24344A" stroke="#DCE6F2" stroke-width="1.600"/><path d="M25.5 8.2A12.6 12.6 0 1 0 31.8 26 10.4 10.4 0 0 1 25.5 8.2Z" fill="#DCE6F2"/><circle cx="29.5" cy="14.5" r="1.4" fill="#DCE6F2"/><circle cx="33" cy="20.500" r="1" fill="#DCE6F2"/>'};
 const face=j=>svg(FACE[j],'0 0 40 40','astre a'+j);
@@ -17,7 +17,7 @@ export default {
     const N=s.n, M=ctx.duel({chiffres:true}), C=consigne(), G=h('div.voute',{style:{'--n':N}}), E=s.p.map((_,k)=>{const e=h('button.case-r',{type:'button',onclick:()=>poser(k)});G.append(e);return e}); let libre=false,occupe=false; const INVITE='*Touche une case dorée :* tu coinces des lunes.';
     M.signe(0,face(1)); M.signe(1,face(2));
     zone.append(M.el,C,h('div.grandit.cadre-jn',G),h('div.pied',h('div.outils',outil('indice','Indice',conseil))));
-    const nommer=k=>E[k].setAttribute('aria-label',`Ligne ${(k/N|0)+1}, colonne ${k%N+1}, ${['vide','soleil','lune'][s.p[k]]}`);
+    const nommer=k=>E[k].setAttribute('aria-label',`Ligne ${(k/N|0)+1}, colonne ${k%N+1}, ${dit(['vide','soleil','lune'])[s.p[k]]}`);
     function peindre(){ s.p.forEach((v,k)=>{const a=E[k].firstChild;if(+(a?a.dataset.j:0)!==v){vider(E[k]);if(v){const x=h('span.jeton-r',{data:{j:v}},face(v));E[k].append(x)}}nommer(k)}); scores(false) }
     function scores(anim){ const [x,y]=compte(s.p); M.points(0,x,anim); M.points(1,y,anim) }
     const montrer=()=>{const L=libre?coups(s.p,N,1):[];E.forEach((e,k)=>{const p=L.includes(k);e.classList.toggle('permis',p);if(!s.p[k]){vider(e);if(p)e.append(face(1))}e.classList.toggle('dernier',k===s.der);e.classList.remove('conseil')})};
@@ -28,7 +28,7 @@ export default {
       for(const t of T){ const a=E[t].firstChild; anime(a,[{transform:'rotateY(0deg)'},{transform:'rotateY(90deg)'}],110).then(()=>{ if(!a.isConnected)return; a.dataset.j=j; vider(a).append(face(j)); anime(a,[{transform:'rotateY(-90deg)'},{transform:'rotateY(0deg)'}],130) }); son.graine(d(t)); nommer(t); await ctx.attendre(calme()?10:70) }
       await ctx.attendre(calme()?20:260); scores(true); if(T.length>=6&&rng.chance(.7))M.dire(j===1?'bravo':'gagne'); occupe=false; tour() }
     function conseil(){ if(!libre||occupe)return; montrer(); const k=reflechir(s.p,N,1,1,()=>.5); E[k].classList.add('conseil'); const n=prises(s.p,N,k,1).length; C.dire('indice',`*Ici*, tu retournerais ${pluriel(n,'lune')}.`); son.crayon(); annonce(`Ligne ${(k/N|0)+1}, colonne ${k%N+1}`) }
-    async function conclure(){ libre=false; montrer(); M.tour(null); const [x,y]=compte(s.p); C.dire('compte',s.p.includes(0)?'Plus personne ne peut jouer.':'Le plateau est plein !'); await ctx.attendre(1500); ctx.fin({gagnant:x>y?0:x<y?1:null,remarque:x>y?'Il fait grand jour !':x<y?'La nuit l’emporte':'Crépuscule parfait !',titre:`${x} soleils, ${y} lunes`,oiseau:x>=y?'alouette':'chevechette'}) }
+    async function conclure(){ libre=false; montrer(); M.tour(null); const [x,y]=compte(s.p); C.dire('compte',s.p.includes(0)?'Plus personne ne peut jouer.':'Le plateau est plein !'); await ctx.attendre(1500); ctx.fin({gagnant:x>y?0:x<y?1:null,remarque:x>y?'Il fait grand jour !':x<y?'La nuit l’emporte':'Crépuscule parfait !',titre:`${x} ${ANGLAIS&&x===1?dit('soleil'):dit('soleils')}, ${y} ${ANGLAIS&&y===1?dit('lune'):dit('lunes')}`,oiseau:x>=y?'alouette':'chevechette'}) }
     peindre(); if(!ctx.etat){C.dire('doigt',INVITE);ctx.apres(400,()=>M.dire('debut'))} ctx.apres(ctx.etat?150:420,tour);
     return {s,jouerBien(){ if(!libre||occupe)return false; coup(reflechir(s.p,N,1,2,rng)); return true }};
   }

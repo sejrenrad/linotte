@@ -1,10 +1,11 @@
 import './ronde.css';
-import {h,vider,anime,pause,calme} from '../noyau/dom.js'; import {son} from '../noyau/son.js'; import {vibrer} from '../noyau/natif.js'; import {outil,glisser,annonce,consigne} from '../noyau/ui.js'; import {lire,ecrire} from '../noyau/memoire.js'; import {charger,existe} from '../noyau/mots.js'; import {GRILLES} from '../donnees/ronde.js'; import {SOLS} from '../donnees/sols.js';
+import {h,vider,anime,pause,calme,ANGLAIS} from '../noyau/dom.js'; import {son} from '../noyau/son.js'; import {vibrer} from '../noyau/natif.js'; import {outil,glisser,annonce,consigne} from '../noyau/ui.js'; import {lire,ecrire} from '../noyau/memoire.js'; import {charger,existe} from '../noyau/mots.js'; import {GRILLES} from '../donnees/ronde.js'; import {SOLS} from '../donnees/sols.js';
+const MOT=ANGLAIS?'owl':'nid';
 export default {
   paysage:'fixe',
   resume:'Glisse le doigt de lettre en lettre pour écrire les mots de la grille.',
   but:'Remplis toute la grille pour gagner.',
-  async demo(d){ const C=[0,1,2].map(i=>d.met(h('span.cell',h('i','nid'[i])),42+i*44,95,42,42)), R=d.met(h('span.roue'),234,95,140,140), P=[[234,46],[282,96],[234,144],[186,96]], L=['n','i','d','e'].map((l,i)=>d.met(h('span.boule',l),P[i][0],P[i][1],46,46)), t=h('span.fil-r'); d.scene.insertBefore(t,L[0].pose);
+  async demo(d){ const C=[0,1,2].map(i=>d.met(h('span.cell',h('i',MOT[i])),42+i*44,95,42,42)), R=d.met(h('span.roue'),234,95,140,140), P=[[234,46],[282,96],[234,144],[186,96]], L=[...MOT,ANGLAIS?'s':'e'].map((l,i)=>d.met(h('span.boule',l),P[i][0],P[i][1],46,46)), t=h('span.fil-r'); d.scene.insertBefore(t,L[0].pose);
     await d.attend(700); await d.tire([P[0],P[1],P[2]].map(([x,y])=>[x+9,y+15]),560,k=>{L[k].classList.add('la'); if(k<2){const [a,b]=[P[k],P[k+1]],l=Math.hypot(b[0]-a[0],b[1]-a[1]),e=h('i',{style:{left:a[0]+'px',top:a[1]+'px',width:l+'px',transform:`rotate(${Math.atan2(b[1]-a[1],b[0]-a[0])}rad)`}});t.append(e);anime(e,[{width:0},{width:l+'px'}],{duration:560,easing:'cubic-bezier(.4,.1,.3,1)'})}}); d.cache(); for(let k=0;k<3;k++){C[k].classList.add('la');d.anime(C[k],[{transform:'scale(.4)'},{transform:'scale(1.12)'},{transform:'none'}],280);await d.attend(110)} await d.attend(400); t.remove(); L.forEach(e=>e.classList.remove('la')) },
   regle:['Pose le doigt sur une lettre, puis glisse vers les suivantes sans le lever. Chaque mot trouvé vient se ranger dans la grille.','Si tu trouves un mot qui n’est pas dans la grille, il est noté en marge : c’est un mot en plus, pour la beauté du geste.','Ça coince ? L’indice dévoile une lettre, autant de fois que tu veux.'],
   jouer(ctx){

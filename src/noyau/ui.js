@@ -1,4 +1,4 @@
-import {h,svg,vider,ajouter,sprite,image,pause,anime,calme} from './dom.js';
+import {h,svg,vider,ajouter,sprite,image,pause,anime,calme,dit,plusieurs} from './dom.js';
 import {ico} from './icones.js'; import {son} from './son.js'; import {vibrer} from './natif.js'; import {hasard} from './alea.js';
 // --- Retour système : une pile de gestionnaires, le dernier posé répond. ---
 const pile=[];
@@ -36,7 +36,7 @@ export function consigne(total=0,nom=''){
   const ecrire=x=>{vider(t);x.split('*').forEach((m,i)=>{if(m)t.append(i%2?h('b',m):m)})}, colle=x=>x.replace(/([.:!?…,]\*|[.:!?…]|\*) (\S{1,3}) (?=\S)/g,'$1 $2\u00a0');
   el.dire=(picto,texte,ton='')=>{ const nom=picto&&picto.nodeType?picto.dataset.nom||'vue':picto&&picto.id||picto, c=nom+'|'+texte+'|'+ton; if(c===clef)return el; const bouge=clef&&clef.split('|')[0]!==String(nom); clef=c; if(bouge||!p.firstChild){vider(p).append(typeof picto==='string'?ico(picto):picto&&picto.nodeType?picto:tete(picto)); p.classList.toggle('objet',!!(picto&&picto.nodeType)); p.classList.toggle('bec',typeof picto!=='string')}
     el.dataset.ton=ton; texte=String(texte); const lie=colle(texte); ecrire(lie); if(lie!==texte)requestAnimationFrame(()=>{if(clef===c&&t.offsetHeight>parseFloat(getComputedStyle(t).lineHeight)*2.5)ecrire(texte)}); if(bouge)anime(p,[{transform:'scale(.72)'},{transform:'none'}],280); return el };
-  el.avance=(k,R=[])=>{ S.forEach((e,i)=>{e.className=R[i]===true?'ok':R[i]===false?'non':i===k&&!Array.isArray(nom)?'la':i<k?'fait':''}); if(suivi){ if(k>=0)rang=Math.min(k+1,total); const n=R.filter(x=>x===true).length, d=(Array.isArray(nom)?`${n} ${nom[n>1?1:0]}`:`${nom} ${rang}`).trim()+` sur ${total}`; suivi.setAttribute('aria-label',d); if(mot)mot.textContent=d } return el };
+  el.avance=(k,R=[])=>{ S.forEach((e,i)=>{e.className=R[i]===true?'ok':R[i]===false?'non':i===k&&!Array.isArray(nom)?'la':i<k?'fait':''}); if(suivi){ if(k>=0)rang=Math.min(k+1,total); const n=R.filter(x=>x===true).length, d=(Array.isArray(nom)?`${n} ${nom[plusieurs(n)?1:0]}`:`${nom} ${rang}`).trim()+`${dit(' sur ')}${total}`; suivi.setAttribute('aria-label',d); if(mot)mot.textContent=d } return el };
   return el }
 // Une zone qui défile le montre : un bouton rond au bas, tant qu'il reste quelque chose dessous.
 export function defilant(el){ const b=h('button.voir-bas',{type:'button','aria-label':'Voir la suite',onclick:e=>{e.stopPropagation();el.scrollBy({top:Math.max(60,el.clientHeight*.7),behavior:calme()?'auto':'smooth'})}},svg('<path d="m6 9.500 6 6 6-6"/>'));
@@ -55,7 +55,7 @@ export function marque(robot,{max=0,chiffres=false}={}){
   const taire=()=>{bulle&&bulle.remove();const f=el.closest('.feuillet');f&&f.classList.remove('parle')};
   // Texte agrandi, score à deux chiffres : les cartes se resserrent d'elles-mêmes, ensemble, plutôt que de couper un nom.
   const serrer=()=>{const N=['etroit-j','etroit-2'];J.forEach(({e})=>e.classList.remove(...N));for(const c of N)if(J.some(({e})=>{const b=e.querySelector('b');return b.scrollWidth>b.clientWidth}))J.forEach(({e})=>e.classList.add(c))}; if(window.ResizeObserver)new ResizeObserver(serrer).observe(el);
-  const pts=(j,n,anim=true)=>{const x=J[j],long=String(n).length!==x.v.textContent.length;x.p=n;x.v.textContent=n;if(x.G)[...x.G.children].forEach((e,i)=>e.classList.toggle('la',i<n));if(long)requestAnimationFrame(serrer);if(anim)anime(x.G?x.G.children[Math.max(0,n-1)]:x.v,[{transform:'scale(1.5)'},{transform:'none'}],320); x.e.setAttribute('aria-label',`${j?robot.nom:'Toi'} : ${n}${max>0?' sur '+max:''}`)}; pts(0,0,false);pts(1,0,false);
+  const pts=(j,n,anim=true)=>{const x=J[j],long=String(n).length!==x.v.textContent.length;x.p=n;x.v.textContent=n;if(x.G)[...x.G.children].forEach((e,i)=>e.classList.toggle('la',i<n));if(long)requestAnimationFrame(serrer);if(anim)anime(x.G?x.G.children[Math.max(0,n-1)]:x.v,[{transform:'scale(1.5)'},{transform:'none'}],320); x.e.setAttribute('aria-label',`${j?robot.nom:'Toi'} : ${n}${max>0?dit(' sur ')+max:''}`)}; pts(0,0,false);pts(1,0,false);
   return {el,points:pts,plus:(j,n=1)=>pts(j,J[j].p+n),valeur:j=>J[j].p,
     // Ce que l'oiseau marmonne en réfléchissant s'efface dès que c'est à toi : la bulle ne doit pas te faire attendre.
     // tour(2) : les deux jouent en même temps, les deux cartes sont allumées.

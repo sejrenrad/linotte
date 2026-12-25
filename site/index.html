@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linotte · calm little brain games among birds</title>
+<meta name="description" content="Twenty-eight calm little brain games among birds, for Android. English and French, no ads, no account, works offline. Play it in your browser.">
+<meta property="og:title" content="Linotte">
+<meta property="og:description" content="Twenty-eight calm little brain games among birds. No ads, no account, works offline.">
+<meta property="og:image" content="https://sejrenrad.github.io/linotte/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Jost;src:url(play/fonts/jost.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Ecole;src:url(play/fonts/ecole.woff2) format("woff2");font-display:swap}
+:root{--papier:#F3F4FA;--plat:#fff;--encre:#2B2160;--doux:#5A5385;--trait:#D5D3E8;--ton:#4B3391;--surton:#fff;--ligne:#E3E4F2}
+@media(prefers-color-scheme:dark){:root{--papier:#1E2B27;--plat:#2A3A35;--encre:#F3F0E4;--doux:#BFCBC2;--trait:#455A52;--ton:#F1D37A;--surton:#2A2416;--ligne:#263630}}
+*{box-sizing:border-box}html{background:var(--papier);color:var(--encre);font:400 18px/1.5 Jost,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;background:repeating-linear-gradient(transparent 0 31px,var(--ligne) 31px 32px)}
+main{max-width:1080px;margin:0 auto;padding:28px 22px 60px}
+a{color:inherit}img{display:block;max-width:100%}
+.langues{display:flex;justify-content:flex-end;gap:4px}.langues button{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border:0;border-radius:12px;background:none;color:var(--doux);cursor:pointer}.langues button[aria-pressed=true]{color:var(--encre);font-weight:600;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.haut{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:56px;align-items:center;padding:12px 0 56px}
+h1{font:400 clamp(52px,9vw,88px)/1.25 Ecole,cursive;margin:0 0 6px;color:var(--ton)}
+h2{font-size:30px;line-height:1.2;font-weight:600;margin:0 0 18px;text-wrap:balance}
+.chapo{font-size:23px;line-height:1.4;max-width:30ch;margin:0 0 16px;text-wrap:pretty}.haut p{max-width:46ch}
+.boutons{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 12px}.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;border-radius:16px;font-weight:600;text-decoration:none;background:var(--ton);color:var(--surton)}.btn.clair{background:var(--plat);color:var(--encre);box-shadow:inset 0 0 0 2px var(--trait)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--ton);outline-offset:3px}
+.note{font-size:16px;color:var(--doux);margin:0}
+.tel{width:372px;height:760px;padding:10px;border-radius:44px;background:#17132F;box-shadow:0 30px 60px -30px rgba(23,19,47,.55)}.tel iframe{width:100%;height:100%;border:0;border-radius:34px;background:var(--papier)}
+.vues{display:flex;gap:16px;overflow-x:auto;padding:4px 4px 18px;margin:0 -4px 48px;scroll-snap-type:x proximity}.vues figure{margin:0;flex:0 0 212px;scroll-snap-align:start}.vues img{border-radius:20px;border:1px solid var(--trait);width:212px;height:auto}.vues figcaption{font-size:16px;color:var(--doux);margin-top:8px}
+.plus{background:var(--plat);border-radius:24px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;margin-bottom:40px}.plus h2{grid-column:1/-1;margin:0}.plus p{margin:0}.plus b{display:block}
+footer{font-size:16px;color:var(--doux)}
+@media(max-width:860px){.haut{grid-template-columns:1fr;gap:0;padding-bottom:40px}.tel{display:none}.plus{grid-template-columns:1fr;padding:26px 22px}}
+</style>
+</head>
+<body>
+<main>
+<div class="langues" role="group" aria-label="Language"><button type="button" data-l="en">English</button><button type="button" data-l="fr">Français</button></div>
+<section class="haut">
+<div>
+<h1>Linotte</h1>
+<p class="chapo" data-fr="Vingt-huit petits jeux d’esprit au milieu des oiseaux.">Twenty-eight little brain games among birds.</p>
+<p data-fr="Mémoire, lettres, nombres, logique et devinettes, dans de vieux cahiers d’école couverts de papier à motifs. Seul, ou contre un moineau distrait, une pie vive ou un corbeau qui réfléchit.">Memory, words, numbers, logic and riddles, in old school notebooks covered with patterned paper. On your own, or against an absent-minded sparrow, a sharp-eyed magpie or a raven who thinks things over.</p>
+<div class="boutons"><a class="btn" href="https://github.com/sejrenrad/linotte/releases/latest/download/Linotte.apk" data-fr="Télécharger pour Android">Download for Android</a><a class="btn clair jouer" href="play/" data-fr="Jouer dans le navigateur">Play in your browser</a></div>
+<p class="note" data-fr="Android 7 ou plus récent, 25 Mo. Gratuit, sans publicité ni compte, sans connexion.">Android 7 or later, 25 MB. Free, no ads, no account, works offline.</p>
+</div>
+<div class="tel"><iframe title="Linotte" loading="lazy"></iframe></div>
+</section>
+<section>
+<h2 data-fr="Quelques cahiers">A few of the notebooks</h2>
+<div class="vues" tabindex="0">
+<figure><img data-v="home" width="360" height="720" alt=""><figcaption data-fr="La promenade du jour">The walk of the day</figcaption></figure>
+<figure><img data-v="table" width="360" height="720" alt=""><figcaption data-fr="À table !">Dinner time!</figcaption></figure>
+<figure><img data-v="territories" width="360" height="720" alt=""><figcaption data-fr="Territoires">Territories</figcaption></figure>
+<figure><img data-v="mist" width="360" height="720" alt=""><figcaption data-fr="Dans la brume">In the mist</figcaption></figure>
+<figure><img data-v="wheel" width="360" height="720" alt=""><figcaption data-fr="La ronde des lettres">Letter wheel</figcaption></figure>
+<figure><img data-v="goose" width="360" height="720" alt=""><figcaption data-fr="Le jeu de l’oie">The goose game</figcaption></figure>
+<figure><img data-v="mahjong" width="360" height="720" alt=""><figcaption data-fr="Le mah-jong">Mah-jong</figcaption></figure>
+<figure><img data-v="feather" width="360" height="720" alt=""><figcaption data-fr="À qui la plume ?">Whose feather?</figcaption></figure>
+</div>
+</section>
+<section class="plus">
+<h2 data-fr="Un jeu qui te laisse tranquille">A game that leaves you in peace</h2>
+<p><b data-fr="Il propose lui-même de s’arrêter">It suggests stopping</b><span data-fr="La promenade du jour, trois petits jeux, a une fin. Ni vies, ni pièces, ni série à tenir, ni notification.">The daily walk is three short games, then it ends. No lives, no coins, no streaks, no notifications.</span></p>
+<p><b data-fr="Rien ne quitte ton téléphone">Nothing leaves your phone</b><span data-fr="L’application ne demande aucune permission, pas même internet.">The app asks for no permission at all, not even internet access.</span></p>
+<p><b data-fr="De vrais oiseaux">Real birds</b><span data-fr="72 espèces en planches du XIXe siècle, 69 voix enregistrées, 80 vraies plumes.">72 species in nineteenth-century plates, 69 recorded voices, 80 real feathers.</span></p>
+<p><b data-fr="En français et en anglais">In English and French</b><span data-fr="Le jeu suit la langue du téléphone. Les mots, les devinettes et les questions sont écrits pour chaque langue.">The game follows your phone’s language. Words, riddles and questions are written for each language.</span></p>
+</section>
+<footer><a href="https://github.com/sejrenrad/linotte" data-fr="Code source, crédits et licences des images et des sons">Source code, credits and licences of pictures and sounds</a></footer>
+</main>
+<script>
+// English is in the page, French in data-fr. The choice follows the browser, then the buttons.
+var T=[].map.call(document.querySelectorAll('[data-fr]'),function(e){return [e,e.textContent,e.dataset.fr]}),F=document.querySelector('.tel iframe'),large=matchMedia('(min-width:861px)');
+function langue(l){document.documentElement.lang=l;T.forEach(function(t){t[0].textContent=t[l==='fr'?2:1]});document.querySelectorAll('[data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
+  document.querySelectorAll('[data-v]').forEach(function(i){i.src='screenshots/'+l+'/'+i.dataset.v+'.webp';i.alt=i.parentNode.querySelector('figcaption').textContent});document.querySelector('.jouer').href='play/?langue='+l;if(large.matches)F.src='play/?langue='+l}
+document.querySelectorAll('[data-l]').forEach(function(b){b.addEventListener('click',function(){langue(b.dataset.l)})});langue((navigator.language||'en').slice(0,2)==='fr'?'fr':'en');
+</script>
+</body>
+</html>
