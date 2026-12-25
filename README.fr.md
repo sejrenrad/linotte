@@ -1,6 +1,8 @@
-# Linotte
+<p align="center"><img src="docs/icon.webp" width="140" alt="L’icône de Linotte : un rouge-gorge sur une branche"></p>
 
-[English](README.md) · **Français**
+<h1 align="center">Linotte</h1>
+
+<p align="center"><a href="README.md">English</a> · <b>Français</b></p>
 
 Vingt-huit petits jeux d'esprit au grand air, pour Android : oiseaux, mémoire, lettres, nombres, logique, patience et curiosité.
 Seize d'entre eux se jouent contre un oiseau : Pierrot le moineau (distrait), Margot la pie (vive) ou Maître Corbeau (il réfléchit).

@@ -1,6 +1,8 @@
-# Linotte
+<p align="center"><img src="docs/icon.webp" width="140" alt="The Linotte icon: a robin on a twig"></p>
 
-**English** · [Français](README.fr.md)
+<h1 align="center">Linotte</h1>
+
+<p align="center"><b>English</b> · <a href="README.fr.md">Français</a></p>
 
 Twenty-eight little brain games in the open air, for Android: birds, memory, words, numbers, logic, patience and curiosity.
 Sixteen of them can be played against a bird: Pip the sparrow (absent-minded), Maggie the magpie (sharp) or Old Raven (he thinks things over).
