@@ -22,13 +22,14 @@ def oiseau(larg):
 def devant(etiquette=True):
     d = Image.new('RGBA', (N, N)); c = N / 2; S = 3
     if etiquette:
-        g = Image.new('RGBA', (N, N)); q = ImageDraw.Draw(g); r = 29 * DP
+        g = Image.new('RGBA', (N, N)); q = ImageDraw.Draw(g); r = 33 * DP
         q.ellipse([c - r, c - r + 1.2 * DP, c + r, c + r + 1.2 * DP], fill=(20, 12, 50, 110)); d.alpha_composite(g.filter(ImageFilter.GaussianBlur(1.6 * DP)))
         e = Image.new('RGBA', (N * S, N * S)); q = ImageDraw.Draw(e)
-        for r, coul in ((29, CREME), (26.9, ENCRE), (25.9, CREME), (25.1, ENCRE), (24.7, CREME)):
+        for r, coul in ((33, CREME), (31.7, ENCRE), (30.8, CREME)):
             a = [(c - r * DP) * S, (c - r * DP) * S, (c + r * DP) * S, (c + r * DP) * S]; q.ellipse(a, fill=coul + (255,))
         d.alpha_composite(e.resize((N, N), Image.LANCZOS))
-    o = oiseau(62); x, y = round(c - o.width / 2 + .8 * DP), round(c - o.height / 2 + .2 * DP)
+    # Tout l'oiseau tient dans le rond clair : sa tête grise et sa queue noire se perdraient dans le violet.
+    o = oiseau(53); x, y = round(c - o.width / 2 + .7 * DP), round(c - o.height / 2 + 1.6 * DP)
     om = Image.new('RGBA', (N, N)); noir = Image.new('RGBA', o.size, (30, 18, 40, 0)); noir.putalpha(o.getchannel('A').point(lambda v: v * 80 // 255)); om.alpha_composite(noir, (x, y + round(.9 * DP)))
     d.alpha_composite(om.filter(ImageFilter.GaussianBlur(.9 * DP))); d.alpha_composite(o, (x, y)); return d
 
@@ -50,7 +51,7 @@ for nom, px in (('mdpi', 1), ('hdpi', 1.5), ('xhdpi', 2), ('xxhdpi', 3), ('xxxhd
     # icône classique (Android 7) : découpe ronde des 72 dp visibles
     v = entier.crop([round(18 * DP)] * 2 + [round(90 * DP)] * 2); m = Image.new('L', v.size, 0); ImageDraw.Draw(m).ellipse([8, 8, v.width - 9, v.height - 9], fill=255); v.putalpha(m); ecrit(v, 'mipmap-' + nom, 'ic_launcher.png', round(48 * px))
 # Écran de démarrage avant Android 12 : l'étiquette et l'oiseau, sans papier.
-os.makedirs(os.path.join(RES, 'drawable-xxhdpi'), exist_ok=True); D.crop([round(20 * DP)] * 2 + [round(88 * DP)] * 2).resize((480, 480), Image.LANCZOS).save(os.path.join(RES, 'drawable-xxhdpi/depart.webp'), quality=92, method=6)
+os.makedirs(os.path.join(RES, 'drawable-xxhdpi'), exist_ok=True); D.crop([round(19 * DP)] * 2 + [round(89 * DP)] * 2).resize((480, 480), Image.LANCZOS).save(os.path.join(RES, 'drawable-xxhdpi/depart.webp'), quality=92, method=6)
 v = entier.crop([round(18 * DP)] * 2 + [round(90 * DP)] * 2).resize((512, 512), Image.LANCZOS).convert('RGB'); v.save(os.path.join(R, 'android/icone-512.png'))
 # Coins arrondis, pour les README et la page de présentation.
 m = Image.new('L', (2048, 2048), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, 2047, 2047], 460, fill=255); w = v.copy(); w.putalpha(m.resize(w.size, Image.LANCZOS)); w.resize((320, 320), Image.LANCZOS).save(os.path.join(R, 'docs/icon.webp'), quality=90, method=6)
