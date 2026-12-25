@@ -2,7 +2,7 @@
   "name": "linotte",
   "private": true,
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Linotte : petits jeux d'esprit au grand air (jeu Android)",
   "scripts": {
     "construire": "node outils/construire.mjs",

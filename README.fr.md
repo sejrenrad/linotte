@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/icon.webp" width="140" alt="L’icône de Linotte : un rouge-gorge sur une branche"></p>
+<p align="center"><img src="docs/icon.webp" width="140" alt="L’icône de Linotte : une linotte sur une branche"></p>
 
 <h1 align="center">Linotte</h1>
 
@@ -14,14 +14,14 @@ Le jeu existe en français et en anglais, et suit la langue du téléphone.
 **[Jouer dans le navigateur](https://sejrenrad.github.io/linotte/)** · **[Télécharger pour Android](../../releases/latest/download/Linotte.apk)** · [toutes les versions](../../releases)
 
 <p align="center">
-<img src="docs/screenshots/fr/home.webp" width="190" alt="L’accueil">
-<img src="docs/screenshots/fr/table.webp" width="190" alt="À table !">
-<img src="docs/screenshots/fr/territories.webp" width="190" alt="Territoires">
-<img src="docs/screenshots/fr/mist.webp" width="190" alt="Dans la brume">
-<img src="docs/screenshots/fr/wheel.webp" width="190" alt="La ronde des lettres">
-<img src="docs/screenshots/fr/goose.webp" width="190" alt="Le jeu de l’oie">
-<img src="docs/screenshots/fr/mahjong.webp" width="190" alt="Le mah-jong">
-<img src="docs/screenshots/fr/feather.webp" width="190" alt="À qui la plume ?">
+<img src="https://sejrenrad.github.io/linotte/screenshots/fr/home.webp" width="190" alt="L’accueil">
+<img src="https://sejrenrad.github.io/linotte/screenshots/fr/table.webp" width="190" alt="À table !">
+<img src="https://sejrenrad.github.io/linotte/screenshots/fr/territories.webp" width="190" alt="Territoires">
+<img src="https://sejrenrad.github.io/linotte/screenshots/fr/mist.webp" width="190" alt="Dans la brume">
+<img src="https://sejrenrad.github.io/linotte/screenshots/fr/wheel.webp" width="190" alt="La ronde des lettres">
+<img src="https://sejrenrad.github.io/linotte/screenshots/fr/goose.webp" width="190" alt="Le jeu de l’oie">
+<img src="https://sejrenrad.github.io/linotte/screenshots/fr/mahjong.webp" width="190" alt="Le mah-jong">
+<img src="https://sejrenrad.github.io/linotte/screenshots/fr/feather.webp" width="190" alt="À qui la plume ?">
 </p>
 
 ## Installer sur un téléphone

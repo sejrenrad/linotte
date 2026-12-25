@@ -42,7 +42,7 @@
 
 Chaque jeu se montre avant de s'expliquer : sa première page joue un tour en boucle, avec une seule phrase, puis dit comment on gagne. Le niveau le plus facile est choisi d'avance ; « Changer » ouvre le choix de l'adversaire et du niveau. Pendant la partie, un bandeau dit toujours quoi faire, en deux lignes au plus, et une main montre le premier geste la première fois. Les signes d'un jeu sont expliqués à côté du plateau. Le bouton « ? » rejoue la démonstration.
 
-La **promenade du jour** enchaîne trois jeux, montre un tableau de saison, puis dit au revoir. Une partie quittée en route est gardée, on la reprend là où on en était. Le **carnet** présente les 72 oiseaux : leur planche, leur histoire, leur voix et leurs plumes.
+La **promenade du jour** enchaîne trois jeux, montre un tableau de saison, puis dit au revoir. Une partie quittée en route est gardée, on la reprend là où on en était. Le **carnet** présente les 73 oiseaux : leur planche, leur histoire, leur voix et leurs plumes.
 
 Dans les réglages : sons, bruits du jardin, vibrations, sablier (désactivé par défaut), pause nature après 25 minutes, couleurs papier ou tableau noir.
 
@@ -50,10 +50,10 @@ Dans les réglages : sons, bruits du jardin, vibrations, sablier (désactivé pa
 
 Le jeu pioche ce que l'on n'a pas encore vu avant de recommencer.
 
-- 1 120 questions, 353 devinettes, 216 intrus, 720 indices sur 72 oiseaux
-- 69 voix d'oiseaux, 80 vraies plumes de 65 espèces, 201 détails à la loupe
+- 1 120 questions, 353 devinettes, 216 intrus, 730 indices sur 73 oiseaux
+- 70 voix d'oiseaux, 80 vraies plumes de 65 espèces, 204 détails à la loupe
 - 565 rondes de lettres, 46 thèmes de mots mêlés et 78 phrases cachées, 10 catégories de petit bac
 - 460 territoires, 237 nids, 107 motifs à broder puis des frises sans fin, 17 formes de mah-jong
-- 40 tableaux, dont on tire 76 rosaces et, avec les planches, 112 puzzles ; 73 phrases de saison et 52 vers
+- 40 tableaux, dont on tire 76 rosaces et, avec les planches, 113 puzzles ; 73 phrases de saison et 52 vers
 
 Les autres jeux (troc, migration, œufs du coucou, fil, compte, repas, semailles, reversi…) composent une partie nouvelle à chaque fois.

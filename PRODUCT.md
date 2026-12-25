@@ -41,7 +41,7 @@ Required theme: birds and nature. Required tone: calm, not addictive. The name, 
 
 ## Evidence on Hand
 
-72 bird plates, 69 voices, 80 feathers, 40 paintings, 1,120 questions, 353 riddles, 216 odd-one-out puzzles, 720 clues, 565 letter wheels (438 in English), 460 Territories grids, 237 nest puzzles, 107 cross-stitch patterns, 46 word search themes: everything is in the app, with its sources in the credits. No player reviews and no tests on a real phone so far: do not make any up.
+73 bird plates, 70 voices, 80 feathers, 40 paintings, 1,120 questions, 353 riddles, 216 odd-one-out puzzles, 730 clues, 565 letter wheels (438 in English), 460 Territories grids, 237 nest puzzles, 107 cross-stitch patterns, 46 word search themes: everything is in the app, with its sources in the credits. No player reviews and no tests on a real phone so far: do not make any up.
 
 ## Product Principles
 

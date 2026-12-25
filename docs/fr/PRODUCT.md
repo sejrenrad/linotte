@@ -41,7 +41,7 @@ Thème imposé : les oiseaux, la nature. Ton imposé : tranquille, pas addictif.
 
 ## Evidence on Hand
 
-72 planches d'oiseaux, 69 voix, 80 plumes, 40 tableaux, 1 120 questions, 353 devinettes, 216 intrus, 720 indices, 565 rondes de lettres (438 en anglais), 460 territoires, 237 nids, 107 motifs à broder, 46 thèmes de mots mêlés : tout est dans l'application, avec ses sources dans les crédits. Aucun avis de joueur, aucun essai sur un vrai téléphone à ce jour : ne pas en inventer.
+73 planches d'oiseaux, 70 voix, 80 plumes, 40 tableaux, 1 120 questions, 353 devinettes, 216 intrus, 730 indices, 565 rondes de lettres (438 en anglais), 460 territoires, 237 nids, 107 motifs à broder, 46 thèmes de mots mêlés : tout est dans l'application, avec ses sources dans les crédits. Aucun avis de joueur, aucun essai sur un vrai téléphone à ce jour : ne pas en inventer.
 
 ## Product Principles
 

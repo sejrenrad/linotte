@@ -15,12 +15,8 @@ def fond():
     return Image.blend(f, Image.new('RGB', (N, N), VIOLET), .18)
 
 def oiseau(larg):
-    """Le rouge-gorge et sa branche, sans les feuilles : la silhouette doit rester lisible en tout petit."""
-    o = Image.open(f'{W}/oiseaux/rougegorge.webp').convert('RGBA'); o = o.crop(o.getbbox()); a = np.asarray(o).copy(); H, L = a.shape[:2]; y, x = np.mgrid[0:H, 0:L]; X, Y = x / L, y / H
-    m = Image.new('L', (L, H), 0); q = ImageDraw.Draw(m)
-    for P in (((0, .69), (.215, .69), (.215, 1.01), (0, 1.01)), ((.715, 0), (.93, 0), (.93, .368), (.76, .384), (.745, .393), (.728, .388), (.715, .37)), ((.735, .50), (.753, .497), (.753, .536), (.735, .536)), ((.715, .612), (.745, .592), (.77, .585), (.77, .67), (.745, .692), (.72, .692))): q.polygon([(u * L, v * H) for u, v in P], fill=255)
-    lum = (a[..., :3] * [.3, .59, .11]).sum(-1) / 255; feuille = (X > .40) & (X < .56) & (Y > .708) & (Y < .825) & (lum > .5)
-    a[..., 3] = np.where((np.asarray(m) > 0) | feuille, 0, a[..., 3]); o = Image.fromarray(a); o = o.crop(o.getbbox()); k = larg * DP / o.width
+    """La linotte et le bout de branche où elle se tient : la silhouette doit rester lisible en tout petit."""
+    o = Image.open(f'{W}/oiseaux/linotte.webp').convert('RGBA'); o = o.crop(o.getbbox()); k = larg * DP / o.width
     return o.resize((round(o.width * k), round(o.height * k)), Image.LANCZOS)
 
 def devant(etiquette=True):
@@ -56,6 +52,8 @@ for nom, px in (('mdpi', 1), ('hdpi', 1.5), ('xhdpi', 2), ('xxhdpi', 3), ('xxxhd
 # Écran de démarrage avant Android 12 : l'étiquette et l'oiseau, sans papier.
 os.makedirs(os.path.join(RES, 'drawable-xxhdpi'), exist_ok=True); D.crop([round(20 * DP)] * 2 + [round(88 * DP)] * 2).resize((480, 480), Image.LANCZOS).save(os.path.join(RES, 'drawable-xxhdpi/depart.webp'), quality=92, method=6)
 v = entier.crop([round(18 * DP)] * 2 + [round(90 * DP)] * 2).resize((512, 512), Image.LANCZOS).convert('RGB'); v.save(os.path.join(R, 'android/icone-512.png'))
+# Coins arrondis, pour les README et la page de présentation.
+m = Image.new('L', (2048, 2048), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, 2047, 2047], 460, fill=255); w = v.copy(); w.putalpha(m.resize(w.size, Image.LANCZOS)); w.resize((320, 320), Image.LANCZOS).save(os.path.join(R, 'docs/icon.webp'), quality=90, method=6)
 # Planche de contrôle : masques rond, carré arrondi, thème, petite taille
 if os.environ.get('CONTROLE'):
     P = Image.new('RGB', (1500, 420), (235, 235, 240)); z = entier.crop([round(18 * DP)] * 2 + [round(90 * DP)] * 2)

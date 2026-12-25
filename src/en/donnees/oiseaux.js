@@ -5,6 +5,7 @@ charbonniere|Great tit|Great tit|f|Parus major|14|jardin|2|Its “tea-cher, tea-
 merle|Blackbird|Common blackbird|m|Turdus merula|25|jardin|1|The male is black, with a bright yellow bill. The female is brown and speckled. He sings from the rooftops from first light.
 troglodyte|Wren|Eurasian wren|m|Troglodytes troglodytes|10|jardin|2|The male builds several ball-shaped nests; the female visits them and picks hers. Barely ten grams, and a voice that fills the whole garden.
 chardonneret|Goldfinch|European goldfinch|m|Carduelis carduelis|13|champs|1|Its Latin name comes from the thistle: it picks out the seeds with its sharp bill.
+linotte|Linnet|Common linnet|f|Linaria cannabina|13|champs|2|It gave this game its name: linotte is French for linnet. Both words come from flax, whose seeds it loves. In spring, the male has a red forehead and breast.
 verdier|Greenfinch|European greenfinch|m|Chloris chloris|15|jardin|2|Its stout bill husks sunflower seeds. In spring it sings while flying in slow motion, a little like a bat.
 grive|Song thrush|Song thrush|f|Turdus philomelos|23|foret|2|It smashes snail shells on a stone, often the same one, known as its anvil. It repeats each phrase of its song two or three times.
 moineau|Sparrow|House sparrow|m|Passer domesticus|15|jardin|1|It has lived beside us since farming began. Its dust baths help to keep its feathers in good order.
@@ -75,7 +76,7 @@ export const MILIEUX={jardin:'In the garden',champs:'In the fields',foret:'In th
 export const OISEAUX=T.split('\n').map(l=>{const [id,nom,complet,g,latin,cm,milieu,niv,texte]=l.split('|');return {id,nom,complet,g,latin,cm:+cm,milieu,niv:+niv,texte}});
 export const OISEAU=Object.fromEntries(OISEAUX.map(o=>[o.id,o]));
 // Les gravures dont l'oiseau regarde vers la gauche ; les autres regardent à droite, ou de face.
-export const VERS_GAUCHE=new Set('rougegorge mesange-bleue verdier moineau pie choucas hirondelle etourneau rougequeue bruant pinson bouvreuil faisan perdrix caille pic-vert roitelet martin-pecheur cygne poule-deau pingouin goeland fou aigle milan corbeau loriot'.split(' '));
+export const VERS_GAUCHE=new Set('rougegorge mesange-bleue linotte verdier moineau pie choucas hirondelle etourneau rougequeue bruant pinson bouvreuil faisan perdrix caille pic-vert roitelet martin-pecheur cygne poule-deau pingouin goeland fou aigle milan corbeau loriot'.split(' '));
 const bas=o=>o.nom.charAt(0).toLowerCase()+o.nom.slice(1);
 export const le=o=>'the '+bas(o);
 export const du=o=>'of the '+bas(o);

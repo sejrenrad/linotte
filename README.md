@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/icon.webp" width="140" alt="The Linotte icon: a robin on a twig"></p>
+<p align="center"><img src="docs/icon.webp" width="140" alt="The Linotte icon: a linnet on a twig"></p>
 
 <h1 align="center">Linotte</h1>
 
@@ -12,14 +12,14 @@ No ads, no account, no lives, no coins, no streaks, no notifications. The app as
 **[Play in your browser](https://sejrenrad.github.io/linotte/)** · **[Download for Android](../../releases/latest/download/Linotte.apk)** · [all versions](../../releases)
 
 <p align="center">
-<img src="docs/screenshots/en/home.webp" width="190" alt="Home page">
-<img src="docs/screenshots/en/table.webp" width="190" alt="Dinner time!">
-<img src="docs/screenshots/en/territories.webp" width="190" alt="Territories">
-<img src="docs/screenshots/en/mist.webp" width="190" alt="In the mist">
-<img src="docs/screenshots/en/wheel.webp" width="190" alt="Letter wheel">
-<img src="docs/screenshots/en/goose.webp" width="190" alt="The goose game">
-<img src="docs/screenshots/en/mahjong.webp" width="190" alt="Mah-jong">
-<img src="docs/screenshots/en/feather.webp" width="190" alt="Whose feather?">
+<img src="https://sejrenrad.github.io/linotte/screenshots/en/home.webp" width="190" alt="Home page">
+<img src="https://sejrenrad.github.io/linotte/screenshots/en/table.webp" width="190" alt="Dinner time!">
+<img src="https://sejrenrad.github.io/linotte/screenshots/en/territories.webp" width="190" alt="Territories">
+<img src="https://sejrenrad.github.io/linotte/screenshots/en/mist.webp" width="190" alt="In the mist">
+<img src="https://sejrenrad.github.io/linotte/screenshots/en/wheel.webp" width="190" alt="Letter wheel">
+<img src="https://sejrenrad.github.io/linotte/screenshots/en/goose.webp" width="190" alt="The goose game">
+<img src="https://sejrenrad.github.io/linotte/screenshots/en/mahjong.webp" width="190" alt="Mah-jong">
+<img src="https://sejrenrad.github.io/linotte/screenshots/en/feather.webp" width="190" alt="Whose feather?">
 </p>
 
 ## Install it on a phone

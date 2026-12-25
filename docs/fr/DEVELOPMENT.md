@@ -21,6 +21,7 @@ Le jeu est écrit en français ; la construction en tire `web/app.js` (français
 - `src/en/donnees/` : questions, devinettes, oiseaux, grilles… écrits pour l'anglais. Chaque fichier remplace celui du même nom dans `src/donnees/`.
 - `src/en/textes/` : les textes de chaque script, « français » → « anglais ». `node outils/langue.mjs` dit ce qui manque ou ne sert plus, et la construction s'arrête s'il manque un texte.
 - Dans un navigateur, `?langue=en` ou `?langue=fr` choisit la langue. `LANGUE=en npm run tester -- …` essaie la version anglaise.
+- `node outils/captures.mjs` prend les captures d'écran du README et de la page de présentation. GitHub les refait à chaque envoi sur `main` : elles montrent toujours le jeu du moment.
 
 Le plus simple à enrichir : les fichiers `src/donnees/questions-*.txt`, `devinettes.txt`, `intrus.txt` et `indices.txt`, une ligne par entrée, sur le modèle des lignes voisines. `npm run tester -- moteurs` signale les entrées mal formées.
 

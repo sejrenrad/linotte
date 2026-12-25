@@ -42,4 +42,4 @@
 
 Every game shows itself before it explains itself: its first page plays a turn in a loop, with a single sentence, then says how you win. During play a banner always says what to do, in two lines at most.
 
-The **walk of the day** links three games, shows a painting for the season, then says goodbye. The **bird book** introduces the 72 birds: their plates, stories, voices and feathers.
+The **walk of the day** links three games, shows a painting for the season, then says goodbye. The **bird book** introduces the 73 birds: their plates, stories, voices and feathers.

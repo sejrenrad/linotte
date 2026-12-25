@@ -5,6 +5,7 @@ charbonniere|Charbonnière|Mésange charbonnière|f|Parus major|14|jardin|2|Son 
 merle|Merle|Merle noir|m|Turdus merula|25|jardin|1|Le mâle est noir, le bec jaune vif. La femelle, brune et mouchetée, s’appelle la merlette. Il chante du haut des toits, dès l’aube.
 troglodyte|Troglodyte|Troglodyte mignon|m|Troglodytes troglodytes|10|jardin|2|Le mâle bâtit plusieurs nids en boule ; la femelle les visite et choisit le sien. Dix grammes à peine, et une voix qui traverse tout le jardin.
 chardonneret|Chardonneret|Chardonneret élégant|m|Carduelis carduelis|13|champs|1|Il doit son nom au chardon, dont il extrait les graines du bout de son bec pointu.
+linotte|Linotte|Linotte mélodieuse|f|Linaria cannabina|13|champs|2|C’est elle qui a donné son nom à ce jeu. Le sien vient du lin, dont elle aime les graines. Au printemps, le mâle a le front et la poitrine rouges.
 verdier|Verdier|Verdier d’Europe|m|Chloris chloris|15|jardin|2|Son gros bec décortique les graines de tournesol. Au printemps, il chante en volant au ralenti, un peu comme une chauve-souris.
 grive|Grive|Grive musicienne|f|Turdus philomelos|23|foret|2|Elle casse les coquilles d’escargot sur une pierre, souvent la même, qu’on appelle son enclume. Elle répète chaque motif de son chant deux ou trois fois.
 moineau|Moineau|Moineau domestique|m|Passer domesticus|15|jardin|1|Il vit à côté de nous depuis les débuts de l’agriculture. Ses bains de poussière lui servent à entretenir ses plumes.
@@ -75,7 +76,7 @@ export const MILIEUX={jardin:'Au jardin',champs:'Dans les champs',foret:'En for�
 export const OISEAUX=T.split('\n').map(l=>{const [id,nom,complet,g,latin,cm,milieu,niv,texte]=l.split('|');return {id,nom,complet,g,latin,cm:+cm,milieu,niv:+niv,texte}});
 export const OISEAU=Object.fromEntries(OISEAUX.map(o=>[o.id,o]));
 // Les gravures dont l'oiseau regarde vers la gauche ; les autres regardent à droite, ou de face.
-export const VERS_GAUCHE=new Set('rougegorge mesange-bleue verdier moineau pie choucas hirondelle etourneau rougequeue bruant pinson bouvreuil faisan perdrix caille pic-vert roitelet martin-pecheur cygne poule-deau pingouin goeland fou aigle milan corbeau loriot'.split(' '));
+export const VERS_GAUCHE=new Set('rougegorge mesange-bleue linotte verdier moineau pie choucas hirondelle etourneau rougequeue bruant pinson bouvreuil faisan perdrix caille pic-vert roitelet martin-pecheur cygne poule-deau pingouin goeland fou aigle milan corbeau loriot'.split(' '));
 const voyelle=n=>/^[aeiouyhâàéèêëîïôöûüœ]/i.test(n)&&!/^(huppe|héron|harfang|hulotte|hibou)/i.test(n);
 export const le=o=>(voyelle(o.nom)?'l’':o.g==='f'?'la ':'le ')+o.nom.charAt(0).toLowerCase()+o.nom.slice(1);
 export const du=o=>voyelle(o.nom)?'de l’'+o.nom.charAt(0).toLowerCase()+o.nom.slice(1):(o.g==='f'?'de la ':'du ')+o.nom.charAt(0).toLowerCase()+o.nom.slice(1);

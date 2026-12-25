@@ -40,6 +40,8 @@ npm run tester -- doigt 0/8      real touches on every button of every game
 
 Put `LANGUE=en` in front to test the English version; it also reports any French word left on screen.
 
+`node outils/captures.mjs` takes the screenshots shown in the README and on the website. GitHub Actions takes them again at every push to `main`, so they always match the game.
+
 ## What is where
 
 - `src/`: the game, in JavaScript without any library. `noyau/` holds what is shared, `jeux/` one file per game, `donnees/` texts and grids, `style/` the looks, `en/` the English version.
