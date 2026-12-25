@@ -1,0 +1,216 @@
+Chêne|Hêtre|Frêne|Merle|Le merle chante volontiers dans les trois autres.
+Hirondelle|Martinet|Coucou|Moineau|Le moineau reste ici toute l’année. Les autres partent vers l’Afrique.
+Pie|Corneille|Geai|Mouette|Les trois autres sont des corvidés, une famille très maligne.
+Autruche|Manchot|Émeu|Pélican|Le pélican est le seul à savoir voler.
+Renard|Hérisson|Loir|Pinson|Les trois autres sont des mammifères.
+Hulotte|Effraie|Grand-duc|Buse|La buse chasse le jour, les trois autres la nuit.
+Loire|Seine|Rhône|Léman|Le Léman est un lac. Le Rhône le traverse, d’ailleurs.
+Flûte|Hautbois|Clarinette|Violon|Le violon a des cordes, les autres demandent du souffle.
+Violon|Harpe|Guitare|Tambour|Le tambour n’a pas de cordes à faire vibrer.
+Monet|Renoir|Degas|Chopin|Chopin écrivait de la musique, les autres peignaient.
+Mozart|Ravel|Bizet|Cézanne|Cézanne peignait, les autres composaient.
+Carré|Losange|Rectangle|Triangle|Il lui manque un côté.
+4|9|16|20|Les trois autres sont des carrés : 2 × 2, 3 × 3 et 4 × 4.
+8|14|36|7|Sept est le seul nombre impair.
+5|11|13|9|Neuf se divise par trois. Les autres sont des nombres premiers.
+10|25|40|32|Les trois autres se divisent par cinq.
+Mars|Vénus|Jupiter|Lune|La Lune n’est pas une planète.
+Avril|Juin|Septembre|Mars|Mars a trente et un jours, les autres trente.
+Abeille|Fourmi|Coccinelle|Araignée|L’araignée a huit pattes. Les insectes en ont six.
+Saumon|Truite|Brochet|Dauphin|Le dauphin est un mammifère, pas un poisson.
+Cerise|Pêche|Prune|Fraise|La fraise n’a pas de noyau.
+Carotte|Radis|Navet|Laitue|De la laitue, on mange les feuilles. Des autres, la racine.
+Paris|Madrid|Rome|Barcelone|Barcelone n’est pas la capitale de son pays.
+Printemps|Été|Automne|Janvier|Janvier est un mois, pas une saison.
+Mésange|Pinson|Fauvette|Libellule|La libellule est un insecte.
+Stylo|Crayon|Craie|Gomme|La gomme efface ce que les autres écrivent.
+Bec|Aile|Plume|Museau|Aucun oiseau n’a de museau.
+Canard|Cygne|Oie|Héron|Le héron n’a pas les pieds palmés.
+Sapin|Épicéa|Pin|Bouleau|Le bouleau n’a pas d’aiguilles.
+Jonquille|Tulipe|Perce-neige|Marguerite|Les trois autres poussent à partir d’un bulbe.
+Girolle|Cèpe|Morille|Fougère|La fougère n’est pas un champignon.
+Renard|Loup|Chien|Chat|Le chat est un félin, les autres sont des canidés.
+Zola|Hugo|Balzac|Matisse|Matisse peignait. Les autres écrivaient, et beaucoup.
+Kayak|Radar|Ici|Canot|Les trois autres se lisent dans les deux sens.
+Chouette|Buse|Faucon|Pigeon|Les trois autres sont des rapaces.
+Vache|Mouton|Chèvre|Cheval|Le cheval ne rumine pas.
+Rose|Violette|Orange|Bleuet|Les trois autres sont aussi des noms de couleur.
+Terrier|Ruche|Nid|Rivière|Les trois autres sont des maisons.
+Alouette|Rossignol|Pinson|Brochet|Le brochet est un poisson, et il ne chante pas.
+Grenouille|Crapaud|Triton|Lézard|Le lézard est un reptile, les autres des amphibiens.
+Pic vert|Pic épeiche|Pic noir|Pic du Midi|Le pic du Midi est un sommet des Pyrénées. Il ne creuse pas les arbres.
+Grand-duc|Moyen-duc|Petit-duc|Archiduc|Les trois autres sont des hiboux.
+Héron|Cigogne|Grue|Canard|Les trois autres sont montés sur de très longues pattes.
+Épervier|Autour|Milan|Étourneau|Les trois autres sont des rapaces.
+Moineau|Pigeon|Hirondelle|Chauve-souris|La chauve-souris est un mammifère : elle a des poils et elle allaite.
+Macareux|Fou de Bassan|Goéland|Geai|Le geai vit dans les bois, les autres près de la mer.
+Colibri|Toucan|Condor|Autruche|L’autruche vit en Afrique, les trois autres en Amérique.
+Poule|Dinde|Pintade|Perruche|Les trois autres vivent à la basse-cour.
+Oison|Caneton|Poussin|Chaton|Le chaton n’est jamais sorti d’un œuf.
+Roucouler|Gazouiller|Siffler|Aboyer|Aucun oiseau n’aboie. Ou alors, c’est l’étourneau qui imite le chien.
+Nid|Aire|Nichoir|Niche|La niche est la maison du chien.
+Jabot|Gésier|Bec|Crinière|La crinière va au cheval et au lion.
+Rémige|Rectrice|Duvet|Écaille|Les trois autres sont des plumes.
+Pondre|Couver|Éclore|Brouter|On ne broute pas dans un nid.
+Autruche|Kiwi|Nandou|Martinet|Le martinet vit en l’air. Les autres ne volent pas.
+Roitelet|Troglodyte|Mésange|Buse|La buse pèse plus que cent roitelets. Les autres sont minuscules.
+Pierrot|Margot|Jacquot|Médor|Pierrot est un moineau, Margot une pie, Jacquot un perroquet. Médor est un chien.
+Loriot|Verdier|Bouvreuil|Papillon|Le papillon vole aussi, mais sans plumes.
+Chêne|Érable|Hêtre|Muguet|Le muguet pousse à leurs pieds.
+Coquelicot|Bleuet|Pâquerette|Fougère|La fougère ne fait jamais de fleurs.
+Cerf|Chevreuil|Daim|Sanglier|Le sanglier n’a pas de bois sur la tête.
+Lynx|Lion|Panthère|Loup|Le loup est un canidé, les autres sont des félins.
+Python|Couleuvre|Boa|Orvet|L’orvet est un lézard qui a perdu ses pattes.
+Papillon|Libellule|Moustique|Scorpion|Le scorpion n’a pas d’ailes, et il a huit pattes.
+Baleine|Dauphin|Orque|Requin|Le requin est un poisson, les autres sont des mammifères.
+Crabe|Homard|Crevette|Pieuvre|La pieuvre n’a pas de carapace.
+Framboise|Mûre|Myrtille|Noisette|La noisette a une coque. Les autres tachent les doigts.
+Citron|Orange|Pamplemousse|Banane|La banane n’est pas un agrume.
+Noix|Amande|Noisette|Cerise|Des autres, on mange la graine. De la cerise, la chair.
+Tomate|Courgette|Aubergine|Carotte|La carotte est une racine. Les autres sont des fruits, pour un botaniste.
+Menthe|Thym|Basilic|Cannelle|La cannelle est une écorce. Des autres, on mange les feuilles.
+Blé|Seigle|Avoine|Lentille|Les trois autres sont des céréales.
+Pluie|Neige|Grêle|Vent|Le vent ne tombe pas du ciel. Enfin si, mais seulement quand il s’arrête.
+Cumulus|Cirrus|Stratus|Papyrus|Le papyrus est une plante. Les autres sont des nuages.
+Lac|Étang|Mare|Colline|On ne se baigne pas dans une colline.
+Granit|Marbre|Ardoise|Ébène|L’ébène est un bois, les autres sont des roches.
+Rubis|Saphir|Émeraude|Perle|La perle vient d’une huître, les autres viennent de la terre.
+Or|Argent|Cuivre|Verre|Les trois autres sont des métaux.
+Saturne|Neptune|Mercure|Pluton|Depuis 2006, Pluton est classée parmi les planètes naines.
+Soleil|Sirius|Bételgeuse|Vénus|Vénus est une planète. Les autres sont des étoiles.
+France|Espagne|Italie|Afrique|L’Afrique est un continent, pas un pays.
+Alpes|Pyrénées|Jura|Garonne|La Garonne coule. Les autres montent.
+Nil|Danube|Amazone|Sahara|Le Sahara est un désert. Le Nil, lui, le traverse.
+Corse|Sicile|Crète|Bretagne|On peut aller en Bretagne à pied sec.
+Londres|Berlin|Lisbonne|Milan|Les trois autres sont des capitales.
+Japon|Chine|Inde|Pérou|Le Pérou est en Amérique du Sud, les autres en Asie.
+Marseille|Lyon|Lille|Genève|Genève est en Suisse.
+Atlantique|Pacifique|Arctique|Baltique|La Baltique est une mer. Les autres sont des océans.
+Etna|Vésuve|Stromboli|Cervin|Les trois autres sont des volcans.
+Brésil|Argentine|Chili|Portugal|Le Portugal est en Europe.
+France|Belgique|Canada|Mexique|Au Mexique, on parle espagnol. Dans les trois autres, le français est langue officielle.
+Seine|Garonne|Loire|Danube|Le Danube ne passe pas en France.
+Finistère|Gironde|Landes|Vosges|Les Vosges ne touchent pas l’océan.
+Molière|Racine|Corneille|Vivaldi|Vivaldi écrivait de la musique, les autres du théâtre.
+Piano|Orgue|Clavecin|Trompette|La trompette n’a pas de clavier.
+Valse|Tango|Samba|Sonate|On danse les trois autres.
+Louis XIV|Henri IV|François Ier|Napoléon|Napoléon était empereur, les autres étaient rois.
+Astérix|Tintin|Gaston Lagaffe|Pinocchio|Pinocchio vient d’un roman italien, les autres de la bande dessinée.
+Cendrillon|Le Petit Poucet|Barbe-Bleue|Blanche-Neige|Blanche-Neige vient des frères Grimm, les trois autres de Perrault.
+Zeus|Athéna|Hermès|Cléopâtre|Cléopâtre était une reine bien réelle.
+Matisse|Monet|Cézanne|Rodin|Rodin sculptait surtout. Les autres peignaient.
+Cercle|Carré|Ovale|Cube|Le cube a une épaisseur. Les autres tiennent sur une feuille.
+Aquarelle|Gouache|Pastel|Boléro|Le boléro se danse ou se porte.
+Renard|Corbeau|Cigale|Licorne|La Fontaine n’a pas fait parler de licorne.
+3|6|9|10|Dix ne se divise pas par trois.
+12|24|36|40|Quarante ne fait pas un nombre entier de douzaines.
+11|22|33|46|Les trois autres se divisent par onze.
+2|4|8|15|On double à chaque fois : 2, 4, 8, puis 16.
+1|8|27|30|Les trois autres sont des cubes : 1 × 1 × 1, 2 × 2 × 2 et 3 × 3 × 3.
+7|14|21|30|Les trois autres sont dans la table de sept.
+121|232|454|123|Les trois autres se lisent dans les deux sens.
+Quatre|Huit|Douze|Quinze|Quinze est le seul nombre impair.
+50|100|150|75|Les trois autres finissent par un zéro.
+Hôpital|Journal|Canal|Bal|On dit « des bals ». Les autres finissent en « -aux ».
+Caillou|Bijou|Joujou|Clou|Un clou, des clous. Les autres prennent un x au pluriel.
+Chanter|Danser|Sauter|Finir|Finir est un verbe du deuxième groupe.
+Mais|Ou|Donc|Avec|« Mais où est donc Ornicar ? » Avec n’y est pas.
+Vite|Souvent|Jamais|Rapide|Rapide est un adjectif. Les autres sont des adverbes.
+Parapluie|Parasol|Paravent|Paradis|Les trois autres protègent. Paradis vient d’un vieux mot persan, « jardin clos ».
+Thermomètre|Baromètre|Chronomètre|Kilomètre|Les trois autres sont des instruments de mesure.
+Portefeuille|Porte-clés|Porte-monnaie|Portrait|On ne met rien dans un portrait.
+Marteau|Scie|Tournevis|Fourchette|La fourchette est rangée dans un autre tiroir.
+Bêche|Râteau|Arrosoir|Aspirateur|L’aspirateur ne va pas au jardin.
+Vélo|Trottinette|Patins à roulettes|Luge|La luge glisse. Les autres roulent.
+Bonnet|Écharpe|Moufles|Sandales|On range les sandales quand on sort les trois autres.
+Tambour|Cymbales|Triangle|Sifflet|On souffle dans le sifflet. On frappe les autres.
+Beurre|Crème|Fromage|Miel|Le miel vient des abeilles. Les autres viennent du lait.
+Montre|Horloge|Sablier|Boussole|La boussole donne le nord, pas l’heure.
+Laine|Soie|Cachemire|Coton|Le coton vient d’une plante, les autres d’un animal.
+Livre|Journal|Lettre|Radio|La radio s’écoute. Les autres se lisent.
+Aube|Aurore|Matin|Soir|Le soir est à l’autre bout de la journée.
+Siècle|Année|Mois|Litre|Le litre ne mesure pas le temps.
+Fémur|Tibia|Humérus|Biceps|Le biceps est un muscle. Les autres sont des os.
+Cœur|Foie|Poumon|Coude|Les trois autres sont des organes.
+Bouleau|Peuplier|Saule|Rosier|Le rosier est un arbuste, les autres sont de grands arbres.
+Têtard|Chenille|Asticot|Grenouille|La grenouille a fini sa métamorphose. Les autres vont encore se transformer.
+Jonquille|Poussin|Canari|Coquelicot|Le coquelicot est rouge. Les autres sont jaunes.
+Banquise|Glacier|Iceberg|Dune|La dune est faite de sable, pas de glace.
+Ruche|Fourmilière|Termitière|Toile|On vit seul dans une toile d’araignée. Ailleurs, on est des milliers.
+Écluse|Pont|Quai|Clocher|Le clocher ne se trouve pas sur la rivière.
+Sucré|Salé|Amer|Rugueux|Rugueux se sent avec les doigts, pas avec la langue.
+Rire|Sourire|Pouffer|Bouder|Il faut se dérider pour rejoindre les autres.
+Colvert|Sarcelle|Eider|Foulque|La foulque est cousine de la poule d’eau. Les trois autres sont des canards.
+Guêpier|Martin-pêcheur|Rollier|Corneille|La corneille est toute noire. Les autres comptent parmi nos oiseaux les plus colorés.
+Hulotte|Effraie|Chevêche|Crécerelle|La crécerelle est un faucon, les autres sont des chouettes.
+Vautour|Condor|Gypaète|Cygne|Le cygne mange des herbes. Les autres se nourrissent d’animaux morts.
+Manchot|Pingouin|Macareux|Flamant|Le flamant ne porte pas d’habit noir et blanc, et ne plonge pas.
+Coq|Faisan|Paon|Hirondelle|Les trois autres sont des cousins : ils grattent le sol et volent peu.
+Serre|Griffe|Ergot|Nageoire|Les trois autres se trouvent au bout d’une patte.
+Hennir|Braire|Meugler|Pépier|Ce sont les oiseaux qui pépient. Les autres cris viennent d’animaux à sabots.
+Poulain|Veau|Agneau|Biche|La biche est une adulte. Les autres sont des petits.
+Jument|Brebis|Truie|Bélier|Le bélier est un mâle, les trois autres sont des femelles.
+Loutre|Castor|Ragondin|Blaireau|Le blaireau préfère les bois. Les autres vivent au bord de l’eau.
+Hérisson|Porc-épic|Oursin|Taupe|La taupe est toute douce, les autres piquent.
+Kangourou|Koala|Wombat|Zèbre|Le zèbre vit en Afrique. Les autres sont des marsupiaux d’Australie.
+Girafe|Zèbre|Hippopotame|Tigre|Le tigre vit en Asie, les trois autres en Afrique.
+Chameau|Dromadaire|Lama|Girafe|Les trois autres sont de la même famille, celle des camélidés.
+Sapin|Houx|Lierre|Tilleul|Le tilleul perd ses feuilles en hiver, les autres restent verts.
+Chêne|Noisetier|Noyer|Saule|Le saule ne donne ni gland, ni noisette, ni noix.
+Rose|Ronce|Chardon|Tulipe|La tulipe ne pique pas.
+Tournesol|Pissenlit|Bouton-d’or|Coquelicot|Le coquelicot est rouge, les autres sont jaunes.
+Bleuet|Myosotis|Pervenche|Jonquille|Trois fleurs bleues, et une jaune.
+Oignon|Poireau|Ail|Carotte|Les trois autres sont de proches cousins, et ils piquent un peu le nez.
+Fraise|Framboise|Cassis|Abricot|L’abricot cache un gros noyau.
+Pain|Brioche|Croissant|Yaourt|Le yaourt ne passe pas chez le boulanger.
+Chaise|Tabouret|Fauteuil|Armoire|On ne s’assoit pas sur une armoire.
+Fourchette|Couteau|Cuillère|Assiette|Les trois autres sont des couverts.
+Everest|Mont Blanc|Kilimandjaro|Amazone|L’Amazone est un fleuve, les autres sont des sommets.
+Ottawa|Canberra|Brasília|New York|New York est immense, mais ce n’est pas une capitale.
+Oslo|Stockholm|Copenhague|Athènes|Les trois autres sont des capitales du Nord.
+Pô|Tibre|Arno|Tage|Le Tage coule en Espagne et au Portugal, les autres en Italie.
+Auvergne|Bretagne|Normandie|Bavière|La Bavière est en Allemagne.
+Madagascar|Islande|Cuba|Suisse|La Suisse n’est pas une île. Elle n’a même pas de mer.
+Portugais|Espagnol|Italien|Russe|Les trois autres langues viennent du latin.
+Euro|Dollar|Yen|Kilo|Le kilo ne se dépense pas, il se pèse.
+Baudelaire|Verlaine|Rimbaud|Debussy|Debussy était compositeur, les autres sont des poètes.
+Picasso|Dalí|Miró|Monet|Monet était français, les trois autres sont nés en Espagne.
+Harpe|Guitare|Piano|Clarinette|La clarinette n’a pas de cordes.
+Sonnet|Haïku|Ballade|Roman|Les trois autres sont des formes de poèmes.
+Comédie|Tragédie|Farce|Aquarelle|L’aquarelle se peint, les autres se jouent.
+Dupond|Dupont|Tournesol|Obélix|Obélix suit Astérix. Les autres accompagnent Tintin.
+Milou|Idéfix|Snoopy|Garfield|Garfield est un chat, les autres sont des chiens.
+Nautilus|Titanic|Santa Maria|Concorde|Le Concorde volait, les autres naviguaient.
+Hamlet|Othello|Macbeth|Cyrano|Cyrano vient d’Edmond Rostand, les autres de Shakespeare.
+13|17|19|21|21, c’est 3 fois 7. Les autres sont des nombres premiers.
+1789|1830|1848|1969|Trois années de révolution en France. En 1969, on a marché sur la Lune.
+La moitié|0,5|50 %|0,25|0,25, c’est un quart. Les autres disent tous la moitié.
+Trio|Triangle|Tricycle|Quatuor|Dans un quatuor, on compte jusqu’à quatre.
+Centimètre|Mètre|Kilomètre|Kilogramme|Le kilogramme ne mesure pas une longueur.
+Cube|Sphère|Cylindre|Triangle|Le triangle est plat, les autres sont en volume.
+Fer|Cuivre|Zinc|Quartz|Le quartz est un minéral, les autres sont des métaux.
+Oxygène|Azote|Hélium|Mercure|Le mercure est un métal liquide, les autres sont des gaz.
+Newton|Galilée|Marie Curie|Victor Hugo|Victor Hugo écrivait des romans, les autres ont étudié la nature.
+Pique|Cœur|Trèfle|Valet|Le valet est une figure, les autres sont des couleurs du jeu de cartes.
+Tour|Fou|Cavalier|Valet|Le valet vit dans les cartes, les autres sur l’échiquier.
+Football|Handball|Basket|Natation|On nage sans ballon.
+Escrime|Judo|Boxe|Aviron|En aviron, on rame. Les autres sports se jouent face à face.
+Bonjour|Salut|Coucou|Merci|Les trois autres servent à saluer. Et l’un d’eux est aussi un oiseau.
+Heureux|Joyeux|Content|Fâché|Les trois autres sourient.
+Ver|Vert|Verre|Vol|Les trois autres se prononcent de la même façon.
+Pot|Peau|Pau|Pas|Les trois autres se prononcent « po ».
+Mer|Mère|Maire|Mur|Les trois autres se prononcent de la même façon.
+Cent|Sang|Sans|Cinq|Les trois autres se prononcent de la même façon.
+Chien|Niche|Chine|Chat|Les trois autres s’écrivent avec exactement les mêmes lettres.
+Nous|Vous|Ils|Des|« Des » est un article, les autres sont des pronoms.
+Fleur|Plume|Rivière|Nuage|Le mot nuage est masculin, les trois autres sont féminins.
+Corail|Vitrail|Travail|Portail|On dit des portails, mais des coraux, des vitraux et des travaux.
+Pétale|Ivoire|Ambre|Oasis|Oasis est féminin. Les autres sont masculins, même si l’on hésite.
+Anglais|Français|Espagnol|Belge|En Belgique, on parle surtout néerlandais et français. Le belge n’existe pas.
+Crocus|Perce-neige|Primevère|Dahlia|Le dahlia attend la fin de l’été. Les autres sortent dès la fin de l’hiver.
+Lézard|Serpent|Tortue|Salamandre|La salamandre est un amphibien, les autres sont des reptiles.
+Crabe|Crevette|Cloporte|Araignée|Le cloporte est bien un crustacé. L’araignée, non.
+Grillon|Cigale|Sauterelle|Papillon|Le papillon ne chante pas. Les autres donnent un concert tout l’été.
+Ver luisant|Coccinelle|Scarabée|Bourdon|Le bourdon est cousin de l’abeille. Les autres sont des coléoptères.
+Marmotte|Hérisson|Loir|Écureuil|L’écureuil reste actif l’hiver, les autres hibernent.
+Baleine|Chauve-souris|Loutre|Autruche|L’autruche pond des œufs. Les autres allaitent leurs petits.

@@ -1,0 +1,387 @@
+G1|Quel est le plus long fleuve de France ?|La Loire|La Seine|Le Rhône|La Garonne|Un peu plus de mille kilomètres, du mont Gerbier-de-Jonc à l’Atlantique.
+G2|Quelle est la capitale de l’Australie ?|Canberra|Sydney|Melbourne|Perth|Une ville créée exprès, pour départager Sydney et Melbourne.
+G1|Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver|Toronto et Montréal sont pourtant bien plus peuplées.
+G2|Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya|Elle a remplacé Istanbul en 1923.
+G1|Quel est le plus petit pays du monde ?|Le Vatican|Monaco|Saint-Marin|Malte|Moins d’un demi-kilomètre carré, en plein cœur de Rome.
+G1|Quel est le plus grand pays du monde ?|La Russie|Le Canada|La Chine|Les États-Unis|Elle s’étend sur onze fuseaux horaires.
+G1|Quel est le plus grand océan ?|Le Pacifique|L’Atlantique|L’océan Indien|L’océan Arctique|À lui seul, il est plus vaste que toutes les terres réunies.
+G2|Quel est le plus grand désert du monde, déserts froids compris ?|L’Antarctique|Le Sahara|Le désert de Gobi|L’Atacama|Un désert, c’est un endroit où il ne tombe presque rien. Le Sahara est le plus grand désert chaud.
+G1|Quelle est la plus haute montagne d’Afrique ?|Le Kilimandjaro|Le mont Kenya|Le Toubkal|Le mont Cameroun|5 895 mètres, et de la neige tout près de l’équateur.
+G1|Dans quel pays se trouve le Machu Picchu ?|Le Pérou|Le Mexique|Le Chili|La Bolivie|La cité inca est perchée à plus de 2 400 mètres.
+G2|À quel pays appartient l’île de Pâques ?|Le Chili|La France|Le Pérou|La Nouvelle-Zélande|Elle est pourtant à plus de trois mille cinq cents kilomètres des côtes chiliennes.
+G2|En 2016, la France métropolitaine est passée de vingt-deux régions à combien ?|Treize|Douze|Dix-huit|Dix|En comptant la Corse. Avec les cinq d’outre-mer, cela faisait dix-huit.
+G1|Quelle est la plus grande île du monde ?|Le Groenland|Madagascar|Bornéo|L’Islande|L’Australie est plus grande, mais on la compte comme un continent.
+G2|Quelle est la plus grande île de la Méditerranée ?|La Sicile|La Corse|La Sardaigne|Chypre|La Sardaigne la suit de près, et la Corse arrive quatrième.
+G1|Quel fleuve passe à Vienne, Budapest et Belgrade ?|Le Danube|Le Rhin|La Volga|L’Elbe|Il naît en Forêt-Noire et finit dans la mer Noire, au milieu des pélicans.
+G2|Quel pays compte le plus d’habitants ?|L’Inde|La Chine|Les États-Unis|L’Indonésie|Elle est passée devant la Chine en 2023.
+G1|Quelle langue parle-t-on au Brésil ?|Le portugais|L’espagnol|Le brésilien|L’italien|C’est même le pays qui compte le plus de lusophones.
+G2|Quel est le plus haut sommet des Pyrénées ?|L’Aneto|Le Vignemale|Le pic du Midi de Bigorre|Le Canigou|3 404 mètres, en Espagne. Côté français, c’est le Vignemale.
+G2|Quel est le plus haut sommet des Vosges ?|Le Grand Ballon|Le Hohneck|Le Donon|Le ballon d’Alsace|1 424 mètres, et parfois des chamois au petit matin.
+G1|Quel volcan endormi domine Clermont-Ferrand ?|Le puy de Dôme|Le piton de la Fournaise|Le Vésuve|Le plomb du Cantal|Il fait partie d’une chaîne de quatre-vingts petits volcans.
+G1|Quelle ville surnomme-t-on la Ville rose ?|Toulouse|Bordeaux|Lyon|Albi|À cause de ses briques, qui rosissent au soleil couchant.
+G1|Quel pays est surnommé le pays du Soleil-Levant ?|Le Japon|La Chine|La Corée du Sud|La Thaïlande|Vu de Chine, le soleil se lève en effet de ce côté.
+G1|Combien d’États les États-Unis comptent-ils ?|Cinquante|Quarante-huit|Treize|Cinquante-deux|Un par étoile sur le drapeau. Les treize bandes rappellent les premières colonies.
+G2|Quel pays a un drapeau qui n’est ni rectangulaire ni carré ?|Le Népal|La Suisse|Le Bhoutan|Le Sri Lanka|Deux triangles superposés, qui évoquent les sommets de l’Himalaya.
+G1|Quel détroit les cigognes survolent-elles entre l’Espagne et le Maroc ?|Gibraltar|Le Bosphore|Le pas de Calais|Béring|Quatorze kilomètres seulement au plus étroit. En vol plané, c’est appréciable.
+G2|Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Queenstown|Auckland est la plus peuplée, mais Wellington est au centre du pays.
+G2|Quel est le lac le plus profond du monde ?|Le Baïkal|Le Léman|Le Tanganyika|Le lac Supérieur|Plus de 1 600 mètres. Il contient environ un cinquième de l’eau douce liquide à la surface du globe.
+G1|Quelle ville s’étend sur deux continents ?|Istanbul|Le Caire|Athènes|Moscou|Un pont, et l’on passe de l’Europe à l’Asie.
+G2|En dehors du Vatican, quel petit pays est entièrement entouré par l’Italie ?|Saint-Marin|Monaco|Andorre|Le Liechtenstein|Il se dit la plus vieille république du monde.
+G1|Quelle est la capitale du Maroc ?|Rabat|Casablanca|Marrakech|Fès|Casablanca est plus grande, mais c’est à Rabat que siège le gouvernement.
+G2|Quelle île habitée est la plus à l’ouest de la France métropolitaine ?|Ouessant|Belle-Île|Groix|Noirmoutier|Une étape précieuse pour les oiseaux migrateurs, et pour ceux qui les observent.
+G1|Quel pays produit le plus de café ?|Le Brésil|La Colombie|L’Italie|L’Éthiopie|Plus d’un tiers du café mondial. La plante, elle, vient d’Éthiopie.
+G2|Quelles montagnes séparent traditionnellement l’Europe de l’Asie ?|L’Oural|Les Carpates|Les Alpes|L’Himalaya|Une chaîne très ancienne, étirée sur plus de deux mille kilomètres.
+G2|À quel pays appartiennent les îles Galápagos ?|L’Équateur|Le Pérou|Le Costa Rica|Le Chili|Darwin en a rapporté des oiseaux dont le bec changeait d’une espèce à l’autre.
+G1|De quel pays Reykjavik est-elle la capitale ?|L’Islande|La Finlande|La Norvège|Le Groenland|Une grande partie de la ville se chauffe avec l’eau chaude du sous-sol.
+G1|Quel fleuve arrose Le Caire ?|Le Nil|Le Niger|Le Congo|L’Euphrate|Les anciens Égyptiens vivaient au rythme de ses crues.
+G2|Quel pays a pour capitale Vilnius ?|La Lituanie|La Lettonie|L’Estonie|La Slovénie|Du nord au sud : Estonie, Lettonie, Lituanie. L’ordre alphabétique aide.
+G2|Quelle est la plus haute chute d’eau du monde ?|Le Salto Ángel|Les chutes du Niagara|Les chutes Victoria|Les chutes d’Iguazú|Au Venezuela : près de mille mètres. L’eau arrive en bas presque en brume.
+H1|En quelle année la Bastille a-t-elle été prise ?|1789|1799|1815|1715|Le 14 juillet. Il n’y restait que sept prisonniers.
+H1|Qui est devenu empereur des Français en 1804 ?|Napoléon Ier|Louis XVI|Charlemagne|Louis-Philippe|Il a posé lui-même la couronne sur sa tête.
+H2|De quoi Cléopâtre est-elle la plus proche dans le temps ?|Des premiers pas sur la Lune|De la grande pyramide de Khéops|Des premiers pharaons|De l’invention de l’écriture|Environ deux mille ans la séparent de nous, et deux mille cinq cents de la grande pyramide.
+H1|Qui a marché le premier sur la Lune ?|Neil Armstrong|Youri Gagarine|Buzz Aldrin|Michael Collins|Le 21 juillet 1969, heure de Paris. Buzz Aldrin est descendu peu après.
+H1|En quelle année le mur de Berlin est-il tombé ?|1989|1979|1961|1999|Il était resté debout vingt-huit ans.
+H1|À qui doit-on la première Bible imprimée en Europe, vers 1455 ?|Gutenberg|Copernic|Érasme|Léonard de Vinci|Les caractères mobiles existaient déjà en Chine et en Corée.
+H2|En quelle année les Françaises ont-elles obtenu le droit de vote ?|1944|1918|1936|1968|Elles ont voté pour la première fois au printemps 1945.
+H1|Quel roi surnommait-on le Roi-Soleil ?|Louis XIV|Henri IV|François Ier|Louis XVI|Il a régné soixante-douze ans, un record.
+H2|Combien d’années la guerre de Cent Ans a-t-elle duré ?|Cent seize|Cent|Quatre-vingt-dix|Cent quarante|De 1337 à 1453, avec de longues pauses.
+H1|Qui a traversé les Alpes avec des éléphants ?|Hannibal|Jules César|Alexandre le Grand|Vercingétorix|En 218 avant notre ère, pour aller surprendre Rome.
+H1|Quelle ville romaine le Vésuve a-t-il ensevelie en 79 ?|Pompéi|Naples|Ostie|Syracuse|La cendre a tout conservé, jusqu’aux pains dans les fours.
+H1|Quelle scientifique a reçu deux prix Nobel ?|Marie Curie|Ada Lovelace|Rosalind Franklin|Émilie du Châtelet|Physique en 1903, chimie en 1911. Personne d’autre n’a été récompensé dans deux sciences différentes.
+H2|Quel âge ont à peu près les peintures de Lascaux ?|20 000 ans|2 000 ans|5 000 ans|200 000 ans|Quatre adolescents ont découvert la grotte en 1940.
+H1|Pourquoi le coq est-il devenu un emblème français ?|Gallus veut dire coq et gaulois|Napoléon en élevait|Il a réveillé Paris|Louis XIV l’adorait|Un jeu de mots latin. Napoléon, lui, préférait l’aigle.
+H2|Selon la légende, quels oiseaux ont sauvé Rome d’une attaque de nuit ?|Les oies du Capitole|Les aigles des légions|Les pigeons du Forum|Les coqs du marché|Leurs cris ont donné l’alerte quand les Gaulois grimpaient, vers 390 avant notre ère.
+H2|Quel oiseau portait des messages pendant la Première Guerre mondiale ?|Le pigeon|Le corbeau|Le faucon|La mouette|En 1916, Vaillant, le dernier pigeon du fort de Vaux, près de Verdun, a porté l’appel au secours de la garnison.
+H2|Quel oiseau accompagne la déesse Athéna ?|La chouette|L’aigle|Le paon|Le cygne|On la voit encore sur les pièces grecques d’un euro.
+H2|Quels oiseaux renseignaient le dieu nordique Odin ?|Deux corbeaux|Deux aigles|Deux cygnes|Deux hiboux|Hugin et Munin, « pensée » et « mémoire ». Chaque jour, ils lui racontaient le monde.
+H2|La tour Eiffel devait être démontée au bout de vingt ans. Qu’est-ce qui l’a sauvée ?|Elle servait d’antenne|Elle était trop lourde|On l’avait oubliée|Le roi s’y opposait|La télégraphie sans fil avait besoin de hauteur.
+H1|Quel roi Jeanne d’Arc a-t-elle fait sacrer à Reims ?|Charles VII|Louis IX|Philippe Auguste|Henri IV|C’était en juillet 1429.
+H1|Quel roi a fait construire le château de Chambord ?|François Ier|Louis XIV|Henri II|Charles V|Il n’y a passé que quelques semaines en tout dans sa vie.
+H2|Qu’a permis de lire la pierre de Rosette ?|Les hiéroglyphes|Le latin|Les runes|Le grec|Le même texte y figure en trois écritures. Champollion a trouvé la clé en 1822.
+H2|Quel roi franc l’histoire associe-t-elle au vase de Soissons ?|Clovis|Dagobert|Charlemagne|Pépin le Bref|Un soldat l’a frappé de sa hache plutôt que de le céder. Un an plus tard, dit-on, Clovis a fait de même avec le soldat.
+H1|Quel jour de l’an 800 Charlemagne a-t-il été couronné empereur ?|À Noël|À Pâques|Le 14 juillet|Le 1er mai|À Rome, par le pape Léon III.
+H1|Où avaient lieu les Jeux olympiques de l’Antiquité ?|À Olympie|À Athènes|À Sparte|À Rome|Les vainqueurs recevaient une couronne d’olivier sauvage.
+H2|Que portaient les sans-culottes ?|Des pantalons|Des jupes|Des robes|Des armures|La culotte, serrée au genou, était l’habit des nobles.
+H2|Qui a bouclé le premier tour du monde, en 1522 ?|L’équipage d’Elcano|Christophe Colomb|Vasco de Gama|James Cook|Magellan commandait l’expédition, mais il est mort en route. Dix-huit marins sont rentrés sur le dernier navire, la Victoria.
+H1|Quel peuple a donné son nom à la Normandie ?|Les Vikings|Les Romains|Les Gaulois|Les Celtes|On les appelait aussi les Normands, « hommes du Nord ». En 911, leur chef Rollon a reçu les terres autour de Rouen.
+H1|Quelle tombe presque intacte a-t-on découverte en Égypte en 1922 ?|Celle de Toutânkhamon|Celle de Cléopâtre|Celle de Ramsès II|Celle de Khéops|Après des années de fouilles, Howard Carter a trouvé une première marche dans le sable.
+H2|Quels ont été les passagers de la montgolfière lancée à Versailles en 1783 ?|Un mouton, un canard et un coq|Le roi et la reine|Deux chiens et un chat|Les frères Montgolfier|Tous les trois sont redescendus vivants. Deux mois plus tard, deux hommes réussissaient le premier vol libre.
+H1|Qui a traversé la Manche en avion le premier ?|Louis Blériot|Charles Lindbergh|Clément Ader|Antoine de Saint-Exupéry|En 1909, en un peu plus d’une demi-heure.
+H2|En quelle année l’esclavage a-t-il été définitivement aboli en France ?|1848|1789|1802|1914|Une première abolition, en 1794, avait été annulée par Bonaparte.
+H1|Quel navigateur a atteint les Caraïbes en 1492 ?|Christophe Colomb|Magellan|Marco Polo|Jacques Cartier|Il a cru jusqu’au bout avoir touché l’Asie.
+H2|Quel animal les Égyptiens associaient-ils au dieu Thot ?|L’ibis|Le chat|Le crocodile|Le scarabée|Thot est le dieu de l’écriture et du savoir.
+A1|Que tient le corbeau dans son bec, chez La Fontaine ?|Un fromage|Une noix|Un ver|Une cerise|La Fontaine n’a jamais dit lequel. Maître Corbeau refuse d’en parler.
+A1|Qui a peint La Joconde ?|Léonard de Vinci|Michel-Ange|Raphaël|Botticelli|Il l’a gardée avec lui jusqu’à la fin de sa vie, en France.
+A1|Qui a peint La Nuit étoilée ?|Vincent van Gogh|Claude Monet|Paul Cézanne|Paul Gauguin|C’était la vue de sa fenêtre à Saint-Rémy-de-Provence, avec un village ajouté.
+A2|Dans quelle ville se trouve le musée du Prado ?|Madrid|Lisbonne|Barcelone|Séville|On peut y voir un étonnant concert d’oiseaux, peint par Snyders.
+A1|Que demande le Petit Prince à l’aviateur ?|De lui dessiner un mouton|De réparer sa planète|De lui offrir une rose|De lui apprendre à voler|Le dessin qui lui plaît, finalement, est celui d’une caisse.
+A1|Qui a composé Les Quatre Saisons ?|Vivaldi|Mozart|Bach|Rossini|Dans Le Printemps, les violons imitent des oiseaux.
+A1|Qui a composé Le Lac des cygnes ?|Tchaïkovski|Beethoven|Chopin|Ravel|La première, en 1877, n’a pas vraiment plu. Le succès est venu plus tard.
+A2|Qui a composé L’Oiseau de feu ?|Stravinsky|Debussy|Prokofiev|Berlioz|Ce ballet l’a rendu célèbre à Paris, en 1910. Il avait vingt-huit ans.
+A2|Quel compositeur a noté des chants d’oiseaux toute sa vie ?|Olivier Messiaen|Erik Satie|Georges Bizet|Camille Saint-Saëns|Il en a tiré un Catalogue d’oiseaux pour piano, presque trois heures de musique.
+A1|Dans Pierre et le Loup, quel instrument joue l’oiseau ?|La flûte|Le hautbois|Le basson|Le cor|Le hautbois joue le canard, et le basson le grand-père.
+A1|Qui a dessiné la célèbre colombe de la paix, en 1949 ?|Pablo Picasso|Salvador Dalí|Henri Matisse|Joan Miró|La même année, il a appelé sa fille Paloma : « colombe », en espagnol.
+A1|Qui a sculpté Le Penseur ?|Auguste Rodin|Camille Claudel|Alberto Giacometti|Michel-Ange|Au départ, il devait représenter le poète Dante.
+A1|Quel peintre a passé des années devant ses nymphéas ?|Claude Monet|Edgar Degas|Édouard Manet|Auguste Renoir|Environ deux cent cinquante tableaux, nés du bassin de son jardin, à Giverny.
+A1|Comment s’appelle le capitaine du Nautilus ?|Nemo|Achab|Haddock|Crochet|En latin, nemo veut dire « personne ».
+A2|Quel oiseau annonce le matin à Roméo et Juliette ?|L’alouette|Le rossignol|Le coq|Le merle|Juliette voudrait croire que c’est encore le rossignol, l’oiseau de la nuit.
+A1|Qui a réalisé le film Les Oiseaux, en 1963 ?|Alfred Hitchcock|François Truffaut|Orson Welles|Steven Spielberg|Pas de musique de film, seulement des cris d’oiseaux, souvent électroniques.
+A1|Qui a comparé le poète à un albatros ?|Charles Baudelaire|Paul Verlaine|Victor Hugo|Jacques Prévert|« Ses ailes de géant l’empêchent de marcher. »
+A1|Qui a écrit « Pour faire le portrait d’un oiseau » ?|Jacques Prévert|Robert Desnos|Paul Éluard|Raymond Queneau|Premier conseil : peindre d’abord une cage, avec une porte ouverte.
+A1|Combien de cordes un violon a-t-il ?|Quatre|Cinq|Six|Huit|Sol, ré, la, mi. La guitare classique en a six.
+A2|Combien de touches un piano a-t-il d’habitude ?|88|76|100|64|52 blanches et 36 noires.
+A2|Quel mouvement doit son nom à un tableau de Monet ?|L’impressionnisme|Le cubisme|Le romantisme|Le surréalisme|Impression, soleil levant. Un critique s’en était moqué, et le nom est resté.
+A1|Qui a écrit Le Vilain Petit Canard ?|Hans Christian Andersen|Charles Perrault|Les frères Grimm|La comtesse de Ségur|Andersen disait que c’était un peu sa propre histoire.
+A1|De quel instrument Sherlock Holmes joue-t-il ?|Du violon|Du piano|De la flûte|De la harpe|De préférence très tard le soir, au grand désespoir de Watson.
+A1|Quel gâteau réveille les souvenirs du narrateur, chez Proust ?|La madeleine|Le macaron|L’éclair|Le mille-feuille|Trempée dans du thé, un jour d’hiver.
+A1|Contre quoi se bat Don Quichotte ?|Des moulins à vent|Des dragons|Des ours|Des pirates|Il les prend pour des géants. Sancho avait pourtant prévenu.
+A2|Qui a peint Le Baiser, couvert de feuilles d’or ?|Gustav Klimt|Egon Schiele|Edvard Munch|Marc Chagall|Son père était graveur sur métaux précieux.
+A2|Qui est l’auteur de La Grande Vague de Kanagawa ?|Hokusai|Hiroshige|Utamaro|Kurosawa|Regarde bien : le petit triangle, au fond, c’est le mont Fuji.
+A2|Combien de syllabes un alexandrin compte-t-il ?|Douze|Dix|Huit|Quatorze|« Je fais souvent ce rêve étrange et pénétrant… » Tu peux compter.
+A1|Qu’est-ce qu’un haïku ?|Un poème japonais très court|Une danse|Un arbre nain|Un plat de riz|Trois vers, souvent une saison, parfois un oiseau.
+A1|Dans Le Petit Poucet, que deviennent les miettes de pain ?|Des oiseaux les mangent|La pluie les emporte|L’ogre les ramasse|Elles se changent en or|La fois d’avant, il avait semé des cailloux blancs. C’était plus sûr.
+A1|Quel oiseau en papier la tradition japonaise invite-t-elle à plier mille fois ?|La grue|Le cygne|La cigogne|Le moineau|La légende promet d’exaucer le vœu de qui arrive au bout.
+A2|Que veut dire « piaf », le nom de scène d’Édith Gassion ?|Moineau|Fauvette|Rossignol|Chanson|C’est de l’argot parisien. Elle mesurait moins d’un mètre cinquante.
+A2|Quel est le métier de Papageno, dans La Flûte enchantée ?|Il attrape des oiseaux|Il fabrique des flûtes|Il garde des moutons|Il cuit le pain|Il porte d’ailleurs un costume tout en plumes.
+A2|Quelle lettre Georges Perec n’utilise-t-il jamais dans La Disparition ?|Le e|Le a|Le s|Le w|Trois cents pages sans la lettre la plus fréquente du français.
+A1|Que fabrique un luthier ?|Des instruments à cordes|Des lits|Des lustres|Des livres|Le mot vient du luth, un très ancien instrument en forme de demi-poire.
+A2|Que veut dire chanter « a cappella » ?|Sans instrument|Très fort|En canon|En latin|En italien : comme à la chapelle.
+A2|Qui a dessiné la pyramide du Louvre ?|Ieoh Ming Pei|Le Corbusier|Jean Nouvel|Gustave Eiffel|Inaugurée en 1989, elle a fait beaucoup crier avant de faire l’unanimité, ou presque.
+A1|Qui a écrit Les Misérables ?|Victor Hugo|Émile Zola|Honoré de Balzac|Alexandre Dumas|Il en a écrit une bonne partie en exil, à Guernesey.
+A2|Dans quel musée parisien peut-on voir les tapisseries de La Dame à la licorne ?|Le musée de Cluny|Le musée d’Orsay|Le Louvre|Le musée Rodin|Cherche les oiseaux : il y a un héron, une pie et même une perruche.
+G1|Quel est le plus haut sommet des Alpes ?|Le mont Blanc|Le Cervin|Le mont Rose|La Meije|Un peu plus de 4 800 mètres. Sa hauteur exacte change selon la neige.
+G1|Quel fleuve traverse Toulouse et Bordeaux ?|La Garonne|La Loire|Le Rhône|La Seine|Elle naît dans les Pyrénées espagnoles.
+G1|Quel fleuve passe à Lyon avant de rejoindre la Méditerranée ?|Le Rhône|La Loire|La Garonne|La Meuse|La Saône s’y jette, tout au bout de la Presqu’île.
+G1|Quelle est la capitale du Portugal ?|Lisbonne|Porto|Madrid|Coimbra|Bâtie sur des collines, au bord du Tage.
+G2|Quelle est la capitale du Brésil ?|Brasília|Rio de Janeiro|São Paulo|Salvador|Inaugurée en 1960. Vu du ciel, son plan fait penser à un avion, ou à un oiseau.
+G2|Quelle ville est le siège du gouvernement suisse ?|Berne|Genève|Zurich|Lausanne|Son emblème est un ours.
+G2|Quelle est la capitale du Vietnam ?|Hanoï|Hô Chi Minh-Ville|Hué|Bangkok|On l’appelle souvent la ville des lacs.
+G1|Quelle est la capitale de l’Inde ?|New Delhi|Bombay|Calcutta|Jaipur|Elle fait partie de l’immense agglomération de Delhi.
+G2|Quelle est la capitale du Kenya ?|Nairobi|Mombasa|Kampala|Dakar|Un parc national, avec lions et girafes, commence aux portes de la ville.
+G1|Quelle est la capitale du Sénégal ?|Dakar|Bamako|Abidjan|Saint-Louis|C’est aussi l’une des villes les plus à l’ouest de l’Afrique.
+G1|Quelle est la capitale du Danemark ?|Copenhague|Oslo|Stockholm|Helsinki|Une petite sirène de bronze y regarde la mer.
+G2|Quelle est la capitale de la Norvège ?|Oslo|Bergen|Copenhague|Reykjavik|Bergen, au bord des fjords, est la deuxième ville du pays.
+G2|Quelle est la capitale de Madagascar ?|Antananarivo|Toamasina|Port-Louis|Nairobi|Les habitants l’appellent Tana.
+G2|Quelle est la capitale de la Mongolie ?|Oulan-Bator|Pékin|Astana|Séoul|C’est l’une des capitales les plus froides du monde.
+G1|Dans quel océan se trouve l’île de La Réunion ?|L’océan Indien|L’Atlantique|Le Pacifique|L’Arctique|À l’est de Madagascar, avec l’un des volcans les plus actifs du monde.
+G1|Quelle est la plus grande ville de la Martinique ?|Fort-de-France|Pointe-à-Pitre|Cayenne|Saint-Denis|Sa bibliothèque Schœlcher a été construite à Paris, puis remontée sur place.
+G1|Quelle île surnomme-t-on l’île de Beauté ?|La Corse|La Sicile|La Crète|Oléron|Des montagnes dans la mer : le monte Cinto dépasse 2 700 mètres.
+G1|Combien de pays l’Union européenne compte-t-elle depuis 2020 ?|27|15|32|50|Ils étaient six au tout début, en 1957.
+G2|Quel pays a le plus long littoral du monde ?|Le Canada|L’Australie|La Russie|Le Chili|Grâce à ses dizaines de milliers d’îles.
+G1|Quel désert couvre le nord de l’Afrique ?|Le Sahara|Le Gobi|Le Kalahari|L’Atacama|Il y a six mille ans, on y trouvait des lacs, des hippopotames et des crocodiles.
+G1|Quel fleuve traverse le Pérou et le Brésil ?|L’Amazone|Le Nil|Le Mississippi|Le Gange|Aucun fleuve ne verse autant d’eau dans la mer.
+G2|Dans quel pays se trouve Tombouctou ?|Le Mali|Le Maroc|Le Niger|L’Égypte|On y conserve des milliers de manuscrits anciens.
+G1|Dans quel pays se dresse le Taj Mahal ?|L’Inde|L’Iran|La Turquie|La Chine|Un empereur l’a fait construire au XVIIe siècle, en souvenir de son épouse.
+G1|Dans quel pays peut-on visiter les temples d’Angkor ?|Le Cambodge|Le Laos|Le Japon|Le Népal|Leur silhouette figure sur le drapeau du pays.
+G2|Dans quel pays se trouve la cité rose de Pétra ?|La Jordanie|L’Égypte|Le Liban|La Grèce|Ses façades sont taillées directement dans la falaise.
+G1|Dans quelle ville se dresse la Sagrada Família ?|Barcelone|Madrid|Rome|Lisbonne|Commencée en 1882, d’après les plans de Gaudí à partir de 1883.
+G1|Quel canal relie la Méditerranée à la mer Rouge ?|Le canal de Suez|Le canal de Panama|Le canal du Midi|Le canal de Corinthe|Il évite de faire le tour de l’Afrique.
+G1|Quel canal relie l’Atlantique au Pacifique ?|Le canal de Panama|Le canal de Suez|Le canal de Kiel|Le canal du Midi|Des écluses y élèvent les navires jusqu’à un lac, à vingt-six mètres d’altitude.
+G2|Quel détroit sépare l’Asie de l’Amérique ?|Béring|Gibraltar|Magellan|Le Bosphore|Il ne mesure que quatre-vingt-cinq kilomètres environ.
+G2|Quel département porte le numéro 29 ?|Le Finistère|Le Morbihan|Le Gard|La Creuse|Son nom vient du latin : la fin de la terre.
+G2|Combien de départements la France compte-t-elle ?|101|82|95|120|Dont cinq outre-mer.
+G1|Dans quelle ville se trouvent le Vieux-Port et la Bonne Mère ?|Marseille|Nice|Toulon|La Rochelle|Fondée par des Grecs il y a environ 2 600 ans.
+G1|Quelle ville est connue pour sa place Stanislas ?|Nancy|Metz|Strasbourg|Dijon|Stanislas, ancien roi de Pologne, fut le dernier duc de Lorraine.
+G1|Quelle ville surnomme-t-on la cité des Papes ?|Avignon|Arles|Orange|Nîmes|Plusieurs papes y ont vécu au XIVe siècle.
+G1|Quelle ville s’illumine début décembre pour la fête des Lumières ?|Lyon|Lille|Nantes|Grenoble|Les habitants posent aussi des bougies sur leurs fenêtres.
+G1|Où se trouve la plus haute dune d’Europe, celle du Pilat ?|En Gironde|En Camargue|En Normandie|En Corse|Elle culmine autour de cent mètres et avance un peu chaque année sur la forêt.
+G1|Quelle rivière a creusé les plus célèbres gorges de Provence ?|Le Verdon|Le Lot|La Dordogne|La Marne|Des vautours planent à nouveau au-dessus de ses falaises.
+G1|Quel est le plus haut sommet du Japon ?|Le mont Fuji|L’Everest|L’Etna|Le Kilimandjaro|C’est un volcan. Sa dernière éruption date de 1707.
+G1|Quel est le plus haut sommet du monde ?|L’Everest|Le K2|Le mont Blanc|L’Aconcagua|8 849 mètres au-dessus de la mer, entre le Népal et la Chine.
+G2|Quel est le plus grand lac du monde ?|La mer Caspienne|Le lac Victoria|Le Baïkal|Le lac Supérieur|On l’appelle « mer » et son eau est salée, mais elle ne communique avec aucun océan.
+G1|Quels pays se partagent le Léman ?|La France et la Suisse|La France et l’Italie|La Suisse et l’Autriche|La Suisse et l’Allemagne|Au milieu, il descend à plus de trois cents mètres de profondeur.
+G2|Quel est le plus petit des océans ?|L’Arctique|L’Indien|L’Atlantique|Le Pacifique|Une bonne partie est couverte de banquise.
+G1|Quelle ligne imaginaire partage la Terre en deux moitiés, nord et sud ?|L’équateur|Le méridien|Le tropique|Le pôle|Il mesure environ 40 000 kilomètres.
+G2|Où passe le méridien de référence, celui de longitude zéro ?|À Greenwich|À Paris|À New York|À Tokyo|C’est un quartier de Londres. Celui de Paris a longtemps été son rival.
+G1|Quelle feuille figure sur le drapeau du Canada ?|Une feuille d’érable|Une feuille de chêne|Un trèfle|Une fougère|C’est de la sève d’érable que l’on tire le fameux sirop.
+G1|Quel arbre figure sur le drapeau du Liban ?|Un cèdre|Un olivier|Un palmier|Un sapin|Certains cèdres du pays ont plus de mille ans.
+G2|Que tient l’aigle du drapeau mexicain ?|Un serpent|Une épée|Un poisson|Un rameau d’olivier|Selon la légende aztèque, il montrait l’endroit où fonder Mexico.
+G1|Quelle ville italienne est construite sur plus de cent petites îles ?|Venise|Naples|Florence|Milan|Des millions de pieux de bois, plantés dans la vase, la soutiennent.
+G2|Quel est le pays le plus peuplé d’Afrique ?|Le Nigeria|L’Égypte|L’Éthiopie|L’Afrique du Sud|Plus de deux cents millions de personnes y vivent.
+G1|Quelle est la plus grande forêt tropicale du monde ?|L’Amazonie|La forêt du Congo|La forêt des Landes|La forêt de Bornéo|Elle s’étend sur neuf pays et territoires, dont la Guyane.
+G2|Quelles chutes d’eau surnomme-t-on « la fumée qui gronde » ?|Les chutes Victoria|Les chutes du Niagara|Les chutes d’Iguaçu|La cascade de Gavarnie|Entre la Zambie et le Zimbabwe. Leur nuage se voit de très loin.
+G1|Quel fleuve traverse Londres ?|La Tamise|Le Rhin|Le Tibre|Le Danube|Un pont y lève encore ses deux bras pour laisser passer les bateaux.
+G2|Quel fleuve traverse Rome ?|Le Tibre|Le Pô|L’Arno|La Tamise|Selon la légende, Romulus et Rémus ont été recueillis sur sa rive.
+G1|Quel fleuve sépare Strasbourg de l’Allemagne ?|Le Rhin|La Moselle|Le Danube|La Meuse|Il naît en Suisse et finit aux Pays-Bas.
+G2|Quel pays couvre le plus de fuseaux horaires ?|La France|La Russie|Les États-Unis|La Chine|Douze, grâce à ses territoires d’outre-mer.
+G2|Dans quel pays se trouve la Cappadoce, avec ses cheminées de fées ?|La Turquie|La Grèce|L’Iran|L’Espagne|On y a longtemps élevé des pigeons dans des maisons creusées dans la roche.
+G2|Où se trouvent les îles Féroé ?|Dans l’Atlantique Nord|En mer Noire|En Méditerranée|En mer de Chine|Des macareux y nichent par centaines de milliers, entre l’Écosse et l’Islande.
+G1|Quel océan sépare la France des États-Unis ?|L’Atlantique|Le Pacifique|L’Indien|L’Arctique|Il s’élargit de quelques centimètres par an, à la vitesse où poussent les ongles.
+G2|Quelle mer est si salée que l’on y flotte sans nager ?|La mer Morte|La mer Baltique|La mer du Nord|La mer Noire|C’est aussi le rivage le plus bas du monde, à plus de quatre cents mètres sous le niveau des mers.
+H1|Que regardait-on surtout au Colisée ?|Des combats de gladiateurs|Des courses de bateaux|Des pièces de Molière|Des couronnements|Il pouvait accueillir environ cinquante mille personnes.
+H1|Qui était Vercingétorix ?|Un chef gaulois|Un empereur romain|Un roi franc|Un philosophe grec|Il a réuni une grande partie des peuples gaulois contre Jules César.
+H2|Où Vercingétorix a-t-il déposé les armes devant César ?|À Alésia|À Gergovie|À Lutèce|À Massalia|En 52 avant Jésus-Christ. À Gergovie, quelques mois plus tôt, il avait gagné.
+H1|Quel était le nom de Paris à l’époque romaine ?|Lutèce|Massalia|Lugdunum|Burdigala|Lugdunum est devenue Lyon, et Burdigala, Bordeaux.
+H1|Quel roi rêvait, dit-on, d’une poule au pot pour chaque famille ?|Henri IV|Louis XIV|François Ier|Charlemagne|La phrase est peut-être une légende, mais la recette est bien réelle.
+H2|Quel roi a signé l’édit de Nantes, en 1598 ?|Henri IV|Louis XVI|Clovis|Saint Louis|Le texte permettait aux protestants de pratiquer leur religion.
+H1|Quel jour célèbre-t-on l’armistice de 1918 ?|Le 11 novembre|Le 8 mai|Le 14 juillet|Le 1er janvier|Le bleuet en est la fleur du souvenir, en France.
+H1|Qui a lancé l’appel du 18 juin 1940 ?|Charles de Gaulle|Jean Moulin|Winston Churchill|Georges Clemenceau|Depuis Londres, au micro de la BBC.
+H1|Quel ministre a rendu l’école gratuite et obligatoire ?|Jules Ferry|Victor Hugo|Colbert|Richelieu|En 1881 et 1882. Certains continuaient quand même à faire l’école buissonnière.
+H1|Qui a inventé l’écriture en points pour les personnes aveugles ?|Louis Braille|Gutenberg|Champollion|Samuel Morse|Il n’avait qu’une quinzaine d’années.
+H1|Quel roi d’Angleterre a eu six épouses ?|Henri VIII|Charles Ier|Richard Cœur de Lion|Georges V|Il a aussi rompu avec le pape pour pouvoir se remarier.
+H1|Quelle reine a régné soixante-dix ans sur le Royaume-Uni ?|Élisabeth II|Victoria|Anne|Marie Stuart|De 1952 à 2022.
+H2|Quelle reine surnommait-on la grand-mère de l’Europe ?|Victoria|Élisabeth Ire|Catherine II|Marie-Antoinette|Ses petits-enfants sont montés sur plusieurs trônes, de l’Espagne à la Russie.
+H1|Qu’étaient les pyramides de Gizeh ?|Des tombeaux|Des greniers|Des phares|Des prisons|Celle de Khéops est restée le plus haut monument du monde pendant plus de 3 000 ans.
+H2|Qui a relié l’Europe à l’Inde par la mer, en 1498 ?|Vasco de Gama|Marco Polo|Jacques Cartier|James Cook|Il a contourné l’Afrique par le cap de Bonne-Espérance.
+H2|Quel navigateur a donné son prénom à l’Amérique ?|Amerigo Vespucci|Christophe Colomb|Vasco de Gama|Magellan|Un cartographe de Saint-Dié, dans les Vosges, a écrit ce nom sur une carte de 1507.
+H2|Quel navigateur de Saint-Malo a remonté le Saint-Laurent ?|Jacques Cartier|Surcouf|La Pérouse|Bougainville|En 1535, jusqu’à l’endroit où se trouve aujourd’hui Montréal.
+H1|Que raconte la tapisserie de Bayeux ?|La conquête de l’Angleterre|La vie de Jésus|La Révolution|Un voyage en Chine|C’est en fait une broderie, longue de près de soixante-dix mètres.
+H2|Que désignait « brumaire », pendant la Révolution ?|Un mois d’automne|Une loi|Une prison|Un vêtement|Les autres mois s’appelaient par exemple pluviôse, germinal ou fructidor.
+H1|Qui a été le premier humain dans l’espace ?|Youri Gagarine|Neil Armstrong|Buzz Aldrin|Thomas Pesquet|Le 12 avril 1961, pour un tour de la Terre d’un peu moins de deux heures.
+H2|Qui a été la première femme dans l’espace ?|Valentina Terechkova|Claudie Haigneré|Sally Ride|Amelia Earhart|En 1963. Son nom de code était « Mouette ».
+H2|Qui a écrit la Déclaration des droits de la femme, en 1791 ?|Olympe de Gouges|George Sand|Simone Veil|Louise Michel|Elle réclamait l’égalité, plus de cent cinquante ans avant le droit de vote.
+H2|Quelle aviatrice a traversé l’Atlantique en solitaire en 1932 ?|Amelia Earhart|Hélène Boucher|Valentina Terechkova|Joséphine Baker|Partie de Terre-Neuve, elle s’est posée dans un pré d’Irlande du Nord.
+H2|Qui a construit des citadelles tout autour de la France de Louis XIV ?|Vauban|Le Nôtre|Haussmann|Eiffel|Beaucoup ont la forme d’une étoile.
+H1|Quel jardinier a dessiné les jardins de Versailles ?|André Le Nôtre|Vauban|Molière|Lully|Il a aussi imaginé ceux de Vaux-le-Vicomte et de Chantilly.
+H2|Comment le courrier entrait-il dans Paris assiégé, en 1870 ?|Par pigeon voyageur|Par tunnel|Par sous-marin|Par téléphone|Des milliers de messages étaient photographiés en tout petit sur une pellicule.
+H2|Quel empereur du Moyen Âge a écrit un grand livre sur les faucons ?|Frédéric II|Charlemagne|Charles Quint|Napoléon|Il y corrigeait même Aristote, à partir de ses propres observations.
+H1|Quel oiseau ornait les enseignes des légions romaines ?|L’aigle|Le coq|Le corbeau|La chouette|Perdre son aigle était, pour une légion, le pire des déshonneurs.
+H2|Quel oiseau Benjamin Franklin trouvait-il plus respectable que l’aigle ?|Le dindon|Le pigeon|La poule|Le cygne|Il l’a écrit à sa fille, à moitié pour rire.
+H1|Avec quoi écrivait-on surtout avant la plume en métal ?|Une plume d’oie|Un crayon à bille|Une craie|Un pinceau|Il fallait la retailler souvent, avec un petit couteau : le canif.
+H1|Qui a déchiffré les hiéroglyphes en 1822 ?|Jean-François Champollion|Napoléon|Howard Carter|Ramsès II|Il savait lire le copte, la langue des chrétiens d’Égypte, et cela l’a beaucoup aidé.
+H1|Qu’ont inventé les frères Lumière ?|Le cinématographe|La lampe électrique|Le téléphone|La bicyclette|Leur première séance payante a eu lieu à Paris, le 28 décembre 1895.
+H2|Quel sculpteur a imaginé la statue de la Liberté ?|Auguste Bartholdi|Auguste Rodin|Antoine Bourdelle|Camille Claudel|Gustave Eiffel en a conçu l’ossature de fer.
+H2|De quelle époque date le mètre ?|De la Révolution française|De l’Antiquité|Du Moyen Âge|Du XXe siècle|Il devait être le même pour tous : une fraction du tour de la Terre.
+H1|Qui a découvert la grotte de Lascaux, en 1940 ?|Quatre adolescents|Un général|Une école entière|Un berger et ses moutons|On raconte qu’un chien nommé Robot les avait mis sur la piste.
+H1|Lequel de ces aliments est arrivé d’Amérique ?|La tomate|La carotte|Le blé|La pomme|Comme le maïs, la pomme de terre, le haricot et le cacao.
+H1|Qui a rendu la pomme de terre populaire en France ?|Parmentier|Pasteur|Molière|Vatel|On raconte qu’il faisait garder son champ le jour seulement, pour qu’on vienne en prendre la nuit.
+H1|Quelle ville grecque était célèbre pour ses guerriers ?|Sparte|Athènes|Corinthe|Delphes|On dit encore « spartiate » pour quelque chose de très austère.
+H1|Que voit-on très bien depuis la Lune, à l’œil nu ?|Les continents|La Grande Muraille|La tour Eiffel|Les pyramides|La Grande Muraille est très longue, mais bien trop étroite.
+H2|Quel pays a donné le premier le droit de vote à toutes les femmes ?|La Nouvelle-Zélande|La France|La Suisse|Les États-Unis|En 1893. Celui d’être élues au Parlement a attendu 1919.
+H2|Qui était Marco Polo ?|Un marchand de Venise|Un roi d’Espagne|Un peintre|Un pirate|Il a raconté son long voyage jusqu’en Chine, à la fin du XIIIe siècle.
+H1|Que portaient certains médecins pendant la peste, au XVIIe siècle ?|Un masque en forme de bec|Une armure|Une couronne|Des ailes|Le bec contenait des herbes parfumées, censées protéger du mauvais air.
+A1|Qui a écrit Vingt mille lieues sous les mers ?|Jules Verne|Victor Hugo|Alexandre Dumas|Hector Malot|Vingt mille lieues, c’est la distance parcourue, pas la profondeur.
+A1|Qui a écrit Le Petit Prince ?|Antoine de Saint-Exupéry|Jacques Prévert|Marcel Pagnol|Jules Verne|Il était aviateur, et il a dessiné lui-même les illustrations.
+A1|Qui a écrit Les Trois Mousquetaires ?|Alexandre Dumas|Victor Hugo|Molière|Jules Verne|Ils sont quatre, si l’on compte d’Artagnan.
+A1|Qui a écrit Le Malade imaginaire ?|Molière|Racine|La Fontaine|Voltaire|Molière jouait le rôle principal, et il s’est senti mal pendant la quatrième représentation.
+A2|Qui a écrit Germinal ?|Émile Zola|Honoré de Balzac|Stendhal|Guy de Maupassant|Pour préparer ce roman, il est descendu dans une mine.
+A2|Qui a écrit Madame Bovary ?|Gustave Flaubert|Émile Zola|George Sand|Marcel Proust|Il lisait ses phrases à voix haute pour en vérifier la musique.
+A2|Quel livre de Voltaire se termine par « il faut cultiver notre jardin » ?|Candide|Zadig|Micromégas|L’Ingénu|Un bon conseil, à prendre au pied de la lettre de temps en temps.
+A1|Qui a écrit Alice au pays des merveilles ?|Lewis Carroll|Charles Dickens|Roald Dahl|Beatrix Potter|On y croise un dodo, qui organise une course où tout le monde gagne.
+A1|Quel oiseau apporte le courrier à Harry Potter ?|Une chouette harfang|Un pigeon|Un corbeau|Une hirondelle|Elle s’appelle Hedwige.
+A2|Quel oiseau répète « Jamais plus » dans un poème d’Edgar Poe ?|Un corbeau|Une chouette|Un perroquet|Un cygne|En anglais : « Nevermore ». Baudelaire puis Mallarmé l’ont traduit.
+A2|Dans quelle pièce d’Edmond Rostand les personnages sont-ils des animaux ?|Chantecler|Cyrano de Bergerac|L’Aiglon|Les Romanesques|Le héros est un coq persuadé que son chant fait lever le soleil.
+A2|Quel auteur grec a écrit une comédie intitulée Les Oiseaux ?|Aristophane|Homère|Sophocle|Platon|Deux Athéniens y bâtissent une ville dans les nuages.
+A2|Quel oiseau est Zazu, dans Le Roi lion ?|Un calao|Un toucan|Un perroquet|Un aigle|Le calao vit bien en Afrique. Le toucan, lui, vit en Amérique.
+A1|Quel oiseau est Titi, que Grosminet voudrait attraper ?|Un canari|Un poussin|Un moineau|Une perruche|Il est né dans un dessin animé en 1942. À l’époque, il était rose.
+A1|Qui a dessiné Tintin ?|Hergé|Franquin|Uderzo|Morris|Son vrai nom était Georges Remi. Ses initiales à l’envers donnent Hergé.
+A1|Qui a créé Astérix ?|Goscinny et Uderzo|Hergé|Peyo|Morris|Le premier album est sorti en 1961.
+A1|Qui a peint Guernica ?|Pablo Picasso|Salvador Dalí|Joan Miró|Francisco de Goya|En 1937, tout en noir, en blanc et en gris.
+A1|Quel peintre aimait représenter des danseuses ?|Edgar Degas|Paul Cézanne|Claude Monet|Henri Rousseau|Il les observait surtout pendant les répétitions.
+A1|Qui a peint La Jeune Fille à la perle ?|Johannes Vermeer|Rembrandt|Frans Hals|Rubens|Le tableau se trouve à La Haye, dans le même musée que Le Chardonneret.
+A2|Qui a peint La Liberté guidant le peuple ?|Eugène Delacroix|Théodore Géricault|Jacques-Louis David|Gustave Courbet|En 1830, après trois journées de révolution à Paris.
+A2|Qui a peint La Naissance de Vénus, debout sur un coquillage ?|Sandro Botticelli|Raphaël|Titien|Michel-Ange|Le tableau se trouve à Florence, au musée des Offices.
+A2|Quel peintre a représenté des dizaines de fois la montagne Sainte-Victoire ?|Paul Cézanne|Vincent van Gogh|Auguste Renoir|Claude Monet|Il la voyait depuis Aix-en-Provence, sa ville.
+A2|Quel peintre a fait voler de grands oiseaux sur un plafond du Louvre ?|Georges Braque|Pablo Picasso|Fernand Léger|Henri Matisse|En 1953, dans une ancienne antichambre du roi Henri II.
+A2|Qui a sculpté L’Oiseau dans l’espace ?|Constantin Brancusi|Alberto Giacometti|Auguste Rodin|Alexander Calder|La douane américaine l’avait pris pour un objet ordinaire. Un procès a tranché : c’était de l’art.
+A2|Qui a peint le plafond de l’Opéra Garnier, à Paris ?|Marc Chagall|Pablo Picasso|Raoul Dufy|Joan Miró|En 1964. L’ancien plafond est toujours là, caché dessous.
+A2|Quel peintre découpait des formes dans des papiers de couleur ?|Henri Matisse|Paul Gauguin|Edgar Degas|Georges Seurat|Il disait qu’il dessinait avec des ciseaux.
+A1|Quelle peintre mexicaine se représentait avec des perroquets et des singes ?|Frida Kahlo|Berthe Morisot|Tamara de Lempicka|Rosa Bonheur|Ses animaux vivaient avec elle, dans sa maison bleue de Mexico.
+A1|Qui a composé La Flûte enchantée ?|Mozart|Bach|Verdi|Chopin|Créée en 1791, deux mois avant sa mort.
+A1|Qui a composé le Boléro ?|Maurice Ravel|Claude Debussy|Georges Bizet|Erik Satie|La caisse claire y répète le même rythme du début à la fin.
+A1|Dans quel opéra chante-t-on « L’amour est un oiseau rebelle » ?|Carmen|La Traviata|Faust|Aïda|La musique est de Georges Bizet.
+A2|Qui a composé Le Carnaval des animaux ?|Camille Saint-Saëns|Hector Berlioz|Gabriel Fauré|Paul Dukas|Il refusait qu’on le joue en public de son vivant, sauf Le Cygne.
+A2|Quel instrument joue « Le Cygne » dans Le Carnaval des animaux ?|Le violoncelle|La trompette|Le basson|Le xylophone|Deux pianos, derrière, imitent l’eau qui bouge.
+A1|Qui a composé l’Hymne à la joie ?|Beethoven|Mozart|Schubert|Haydn|Il était presque entièrement sourd. L’air est devenu l’hymne européen.
+A1|Combien de cordes une guitare classique a-t-elle ?|Six|Quatre|Cinq|Huit|Mi, la, ré, sol, si, mi.
+A2|À quelle famille le saxophone appartient-il ?|Les bois|Les cuivres|Les cordes|Les percussions|Il est en métal, mais il sonne grâce à une anche en roseau, comme la clarinette.
+A1|Comment s’appelle la baguette avec laquelle on joue du violon ?|L’archet|Le médiator|Le plectre|La sourdine|Sa mèche est faite de crins de cheval.
+A1|Combien de lignes une portée de musique compte-t-elle ?|Cinq|Quatre|Six|Sept|On les compte toujours en partant du bas.
+A2|Que demande le mot « piano » sur une partition ?|De jouer doucement|De jouer vite|De s’arrêter|De jouer au clavier|L’instrument s’appelait d’abord « piano-forte » : doucement et fort.
+A1|Que répond la fourmi à la cigale ?|« Eh bien ! dansez maintenant »|« Revenez demain »|« Servez-vous »|« Chantez encore »|La Fontaine ne dit pas ce que la cigale est devenue.
+A1|De quel animal la grenouille de La Fontaine veut-elle avoir la taille ?|Du bœuf|Du lion|De l’éléphant|Du loup|« La chétive pécore s’enfla si bien qu’elle creva. »
+A2|Dans quoi la cigogne sert-elle le dîner du renard ?|Un vase au col étroit|Une assiette plate|Un panier|Une marmite|Le renard, lui, avait servi le sien dans une assiette. Chacun son tour.
+A2|Quel oiseau se pare des plumes du paon, chez La Fontaine ?|Un geai|Un corbeau|Un coq|Un merle|Les paons s’en aperçoivent, et il perd même les siennes.
+A1|Qui a écrit les Contes de ma mère l’Oye ?|Charles Perrault|Les frères Grimm|Andersen|La Fontaine|En 1697 : La Belle au bois dormant, Le Chat botté, Cendrillon…
+A1|Qui traverse la Suède sur le dos d’un jars ?|Nils Holgersson|Peter Pan|Pinocchio|Mowgli|Selma Lagerlöf, son autrice, a été la première femme prix Nobel de littérature.
+A2|Qui a écrit la pièce L’Oiseau bleu ?|Maurice Maeterlinck|Jean Cocteau|Alfred de Musset|Jean Anouilh|Deux enfants y cherchent partout l’oiseau du bonheur… qui était chez eux.
+A1|Quel oiseau fabuleux renaît de ses cendres ?|Le phénix|Le griffon|La licorne|Le basilic|Les Grecs le faisaient venir d’Arabie.
+A2|Combien de vers un sonnet compte-t-il ?|Quatorze|Dix|Douze|Vingt|Deux strophes de quatre vers, puis six vers pour finir.
+A1|Quel art japonais consiste à plier du papier ?|L’origami|L’ikebana|Le sumo|Le kabuki|Ori, plier. Kami, le papier.
+A2|Qu’est-ce que l’ikebana ?|L’art d’arranger les fleurs|L’art du thé|Un théâtre d’ombres|Un poème|Au Japon, le vide entre les tiges compte autant que les fleurs.
+A2|Comment appelle-t-on l’art de tailler les arbustes en forme d’animaux ?|L’art topiaire|La marqueterie|Le bocage|L’herbier|Les Romains le pratiquaient déjà.
+A1|Quel héros s’approche trop du Soleil avec ses ailes de cire ?|Icare|Ulysse|Hercule|Persée|Dédale, son père, l’avait pourtant prévenu.
+A1|Quel dieu grec porte des sandales ailées ?|Hermès|Zeus|Poséidon|Hadès|Il faut bien cela pour porter les messages des dieux.
+A2|En quel oiseau Zeus se change-t-il pour séduire Léda ?|En cygne|En aigle|En paon|En coq|De leurs œufs naquit, dit-on, la belle Hélène.
+A2|D’après les Grecs, d’où viennent les yeux sur la queue du paon ?|D’un géant, Argos|Du Soleil|D’Athéna|D’un masque|Il avait cent yeux. À sa mort, la déesse Héra les offrit à son oiseau préféré.
+A1|Quelle chanteuse surnommait-on la Môme ?|Édith Piaf|Barbara|Juliette Gréco|Dalida|« Piaf » veut dire moineau, en argot parisien.
+A1|Comment s’appelle le vagabond au chapeau melon joué par Chaplin ?|Charlot|Laurel|Buster|Monsieur Hulot|Il apparaît pour la première fois en 1914.
+A1|Qui a réalisé Le Voyage dans la Lune, en 1902 ?|Georges Méliès|Louis Lumière|Charlie Chaplin|Abel Gance|C’est lui qui a planté un obus dans l’œil de la Lune.
+A2|Quel film de Jacques Perrin suit les oiseaux en plein vol ?|Le Peuple migrateur|Microcosmos|Océans|Le Grand Bleu|Des oiseaux avaient été habitués dès l’œuf aux petits avions de tournage.
+A1|Dans quel conte dit-on « Tire la chevillette, la bobinette cherra » ?|Le Petit Chaperon rouge|Cendrillon|Barbe-Bleue|Le Petit Poucet|« Cherra » est un vieux futur du verbe choir, tomber.
+A1|En quoi est la pantoufle de Cendrillon, chez Perrault ?|En verre|En or|En velours|En bois|On a cru à une erreur pour « vair », une fourrure. Mais Perrault a bien écrit « verre ».
+A2|Qui a été la première femme élue à l’Académie française ?|Marguerite Yourcenar|Colette|George Sand|Simone de Beauvoir|En 1980, plus de trois siècles après la fondation.
+A2|Quel naturaliste a peint Les Oiseaux d’Amérique grandeur nature ?|Jean-Jacques Audubon|Buffon|Charles Darwin|Carl von Linné|Pour faire tenir le flamant dans la page, il lui a fait baisser la tête.
+A2|Qui a écrit les Histoires naturelles, avec leurs portraits de coq, de pie et d’alouette ?|Jules Renard|Jules Verne|Buffon|Colette|Maurice Ravel a mis cinq de ces portraits en musique, dont celui du martin-pêcheur.
+G1|Quelle est la capitale de la Grèce ?|Athènes|Rome|Sofia|Istanbul|La chouette de ses pièces antiques orne aujourd’hui la pièce d’un euro grecque.
+G1|Quelle est la capitale de la Pologne ?|Varsovie|Cracovie|Prague|Budapest|Cracovie l’a été avant elle, jusqu’à la fin du XVIe siècle.
+G1|Quelle est la capitale de l’Argentine ?|Buenos Aires|Lima|Santiago|Montevideo|Son nom veut dire « bons airs ».
+G1|Quelle est la capitale de la Suède ?|Stockholm|Oslo|Helsinki|Göteborg|Elle est bâtie sur quatorze îles.
+G1|Quelle est la capitale de la Corée du Sud ?|Séoul|Tokyo|Pékin|Busan|Son nom veut tout simplement dire « capitale ».
+G2|Quelle est la capitale de la Côte d’Ivoire ?|Yamoussoukro|Abidjan|Accra|Bamako|Abidjan est bien plus grande, mais elle a cédé ce rôle en 1983.
+G2|Quelle est la capitale du Nigeria ?|Abuja|Lagos|Kano|Niamey|Une ville nouvelle, au centre du pays. Elle a remplacé Lagos en 1991.
+G1|Dans quelle mer la Seine se jette-t-elle ?|La Manche|La Méditerranée|La mer du Nord|La mer Noire|Son estuaire, près du Havre, accueille des milliers d’oiseaux d’eau.
+G1|Quel pays a la forme d’une botte ?|L’Italie|L’Espagne|La Grèce|La Suède|Elle semble donner un coup de pied à la Sicile.
+G1|Dans quelle ville la Petite Sirène est-elle assise sur un rocher ?|Copenhague|Oslo|Lisbonne|Venise|La statue, toute petite, regarde la mer depuis 1913.
+G1|Dans quelle ville entend-on Big Ben ?|Londres|Dublin|New York|Berlin|Big Ben est le nom de la cloche, pas celui de la tour.
+G1|Quelle ville est célèbre pour sa tour penchée ?|Pise|Florence|Milan|Naples|Elle penchait déjà pendant sa construction, au XIIe siècle.
+G1|Dans quelle ville le Parthénon se dresse-t-il ?|Athènes|Rome|Le Caire|Istanbul|Un temple de marbre pour Athéna, la déesse à la chouette.
+G2|Dans quel pays se trouve la Transylvanie ?|La Roumanie|La Hongrie|La Bulgarie|L’Autriche|Dracula est imaginaire, mais les forêts des Carpates sont bien réelles.
+G2|Quelle est la plus longue chaîne de montagnes sur la terre ferme ?|Les Andes|L’Himalaya|Les Alpes|L’Oural|Plus de sept mille kilomètres. Les condors y planent presque sans battre des ailes.
+G2|Dans quel océan se trouve le point le plus profond du monde ?|Le Pacifique|L’Atlantique|L’océan Indien|L’Arctique|La fosse des Mariannes descend à presque onze kilomètres.
+G1|De quelle région vient le kouign-amann ?|La Bretagne|L’Alsace|La Provence|Le Pays basque|Son nom veut dire « gâteau au beurre ». Personne n’a été trompé.
+G2|Quelle ville se dit la capitale du cassoulet ?|Castelnaudary|Limoges|Dijon|Quimper|Carcassonne et Toulouse ont aussi leur recette, et leur avis sur la question.
+G1|Quelle ville française est célèbre pour sa porcelaine ?|Limoges|Dijon|Reims|Bayonne|On a trouvé tout près de là une argile très blanche, le kaolin.
+G2|Dans quelle cathédrale un coq mécanique chante-t-il à midi et demi ?|Strasbourg|Reims|Chartres|Amiens|Il bat des ailes en haut de l’horloge astronomique.
+G1|Dans quelle région se trouve le Mont-Saint-Michel ?|La Normandie|La Bretagne|La Vendée|La Picardie|La Bretagne commence juste à côté, et la discussion aussi.
+G2|Quel département porte le numéro 2A ?|La Corse-du-Sud|L’Ain|La Savoie|Mayotte|Jusqu’en 1976, la Corse entière portait le numéro 20.
+G2|À quel archipel Tahiti appartient-elle ?|Les îles de la Société|Les Seychelles|Les Canaries|Les Antilles|En Polynésie française, à plus de quinze mille kilomètres de Paris.
+G2|Quelle est la ville principale de la Nouvelle-Calédonie ?|Nouméa|Papeete|Cayenne|Saint-Denis|Le cagou, un oiseau gris qui vole à peine, ne vit que sur cette terre.
+G2|Dans quelles îles françaises les manchots sont-ils des centaines de milliers ?|Crozet et Kerguelen|Les Marquises|Les Glorieuses|Saint-Pierre-et-Miquelon|Des îles froides du Sud, sans habitants permanents.
+G1|Quelle est la monnaie du Japon ?|Le yen|Le yuan|Le won|La roupie|Yen, yuan et won viennent tous d’un mot chinois qui veut dire « rond ».
+G1|Quel continent est le plus peuplé ?|L’Asie|L’Afrique|L’Europe|L’Amérique|Plus d’un être humain sur deux y vit.
+G2|Quel pays porte un perroquet sur son drapeau ?|La Dominique|La Barbade|La Jamaïque|Le Costa Rica|Cette amazone verte et violette ne vit que sur cette île des Antilles.
+G2|Quel oiseau vole sur le drapeau de la Papouasie-Nouvelle-Guinée ?|Un paradisier|Un émeu|Un perroquet|Un martin-chasseur|Plusieurs dizaines d’espèces de paradisiers vivent dans ses forêts.
+G2|Dans quel pays le Mékong rejoint-il la mer ?|Le Vietnam|La Thaïlande|Le Laos|La Chine|Il longe ou traverse six pays, du Tibet jusqu’à son grand delta.
+G2|Quelle mer sépare l’Italie de la Croatie ?|L’Adriatique|La mer Noire|La mer Égée|La mer Rouge|Venise se trouve tout en haut.
+G1|Quel détroit sépare la France de l’Angleterre ?|Le pas de Calais|Gibraltar|Le Bosphore|Messine|Une trentaine de kilomètres, que les migrateurs franchissent d’un coup d’aile.
+G1|Au large de quel pays s’étend la plus grande barrière de corail ?|L’Australie|Le Mexique|L’Inde|L’Égypte|Plus de deux mille kilomètres de long.
+G2|Quelle est la plus grande île française ?|La Grande Terre, en Nouvelle-Calédonie|La Corse|La Réunion|Tahiti|Elle est presque deux fois plus grande que la Corse.
+G2|Quelle est la plus vaste région de France métropolitaine ?|La Nouvelle-Aquitaine|L’Occitanie|La Bretagne|Le Grand Est|Elle est à peu près aussi grande que l’Autriche.
+G1|Quelle langue parle-t-on surtout en Argentine ?|L’espagnol|Le portugais|L’anglais|L’italien|C’est au Brésil, juste à côté, que l’on parle portugais.
+G1|Quelle est la plus grande île de Bretagne ?|Belle-Île|Ouessant|Groix|Bréhat|Claude Monet et Sarah Bernhardt ont succombé à son charme.
+H1|Quel peuple a construit le Machu Picchu ?|Les Incas|Les Mayas|Les Aztèques|Les Vikings|Sans outils de fer, avec des pierres si bien ajustées qu’une lame n’y passe pas.
+H2|Quel peuple a construit la grande pyramide de Chichén Itzá ?|Les Mayas|Les Incas|Les Aztèques|Les Égyptiens|Quand on tape dans ses mains devant elle, l’écho ressemble au cri d’un oiseau, le quetzal.
+H1|Quelle reine n’a sans doute jamais dit « qu’ils mangent de la brioche » ?|Marie-Antoinette|Cléopâtre|Victoria|Catherine de Médicis|Rousseau avait déjà écrit la phrase quand elle était enfant.
+H1|En quelle année la tour Eiffel a-t-elle été inaugurée ?|1889|1789|1900|1925|Pour les cent ans de la Révolution.
+H1|En quelle année la Première Guerre mondiale a-t-elle commencé ?|1914|1905|1918|1939|L’armistice a été signé quatre ans plus tard, un 11 novembre.
+H1|En quelle année la Seconde Guerre mondiale a-t-elle pris fin ?|1945|1918|1940|1950|Le 8 mai en Europe, au début de septembre dans le Pacifique.
+H2|Où se trouve le mur d’Hadrien ?|Dans le nord de l’Angleterre|En Chine|À Berlin|En Égypte|Cet empereur romain voulait marquer la limite de son empire.
+H1|Où a-t-on inventé le papier ?|En Chine|En Égypte|En Grèce|En France|Avec de l’écorce et de vieux chiffons, il y a environ deux mille ans.
+H1|D’où vient le mah-jong ?|De Chine|D’Australie|D’Inde|De Perse|Son nom veut dire « moineau » : les tuiles que l’on mélange pépient comme eux.
+H2|Où le jeu d’échecs est-il né ?|En Inde|En Grèce|En Angleterre|En Égypte|Il y a une quinzaine de siècles, avec des éléphants à la place des fous.
+H1|Que faisait un scribe, dans l’Égypte ancienne ?|Il écrivait|Il pêchait|Il dansait|Il soignait les chats|Avec un roseau taillé, sur du papyrus.
+H2|Avec quelle écriture les Sumériens marquaient-ils l’argile ?|Le cunéiforme|L’alphabet latin|Les hiéroglyphes|Le braille|De petits signes en forme de clou, parmi les plus vieux du monde.
+H1|Quel animal a recueilli Romulus et Rémus, dans la légende ?|Une louve|Une lionne|Une biche|Une ourse|Un pic leur apportait aussi à manger, dit-on.
+H2|Dans la légende, pourquoi est-ce Romulus qui fonde Rome ?|Il a vu plus de vautours|Il a gagné aux dés|Il courait plus vite|Il a dompté un cheval|Douze vautours contre six pour son frère Rémus.
+H2|Que faisaient les augures, à Rome ?|Ils observaient les oiseaux|Ils gardaient les portes|Ils écrivaient les lois|Ils frappaient la monnaie|Ils y lisaient l’avis des dieux. « Sous de bons auspices » vient de là.
+H1|Quel paquebot a coulé en 1912 après avoir heurté un iceberg ?|Le Titanic|Le France|Le Normandie|Le Nautilus|C’était son tout premier voyage. On le disait insubmersible.
+H2|Qui a atteint le pôle Sud en premier, en 1911 ?|Roald Amundsen|Robert Scott|Jean-Baptiste Charcot|James Cook|Avec des chiens de traîneau, un mois avant l’équipe de Scott.
+H2|Avant l’Everest, quel était le métier d’Edmund Hillary ?|Apiculteur|Boulanger|Facteur|Horloger|Il a atteint le sommet en 1953, avec le sherpa Tensing Norgay.
+H1|Quelle artiste, héroïne de la Résistance, est entrée au Panthéon en 2021 ?|Joséphine Baker|Édith Piaf|Colette|Sarah Bernhardt|Elle cachait des messages à l’encre invisible dans ses partitions.
+H1|Quel écrivain a défendu le capitaine Dreyfus avec « J’accuse… ! » ?|Émile Zola|Victor Hugo|Jules Verne|Honoré de Balzac|L’article a paru en 1898, à la une du journal L’Aurore.
+H2|Quelle fête du 14 juillet 1790 célèbre-t-on aussi à cette date ?|La fête de la Fédération|Le sacre de Napoléon|La fête des Lumières|La Saint-Jean|Un an après la Bastille, tout le pays s’était réuni à Paris.
+H2|Dans quelle ville La Marseillaise a-t-elle été écrite ?|Strasbourg|Marseille|Paris|Lyon|Des volontaires venus de Marseille l’ont chantée en entrant dans Paris.
+H2|Comment s’appelait le pigeon qui sauva un bataillon américain en 1918 ?|Cher Ami|Jacquot|Petit Prince|Vent d’Est|Touché en vol, il a quand même porté le message jusqu’au bout.
+H2|Qui étaient les grognards ?|Des soldats de Napoléon|Des loups d’Auvergne|Des moines|Des marins bretons|Ils râlaient, paraît-il, mais ils suivaient toujours.
+H2|Quelle machine des frères Chappe envoyait des messages de colline en colline ?|Le télégraphe à bras|Le téléphone|La montgolfière|Le gramophone|Dès 1794, de grands bras mobiles reliaient ainsi Paris à Lille.
+H2|Quelle reine d’Égypte connaît-on par un célèbre buste au long cou ?|Néfertiti|Cléopâtre|Isis|Didon|Il est exposé à Berlin.
+H1|Que protégeait le heaume d’un chevalier ?|Sa tête|Ses pieds|Son cheval|Son dos|Le haubert couvrait le corps, et l’écu servait de bouclier.
+H1|En quelle année les pièces et les billets en euros sont-ils arrivés ?|2002|1992|1999|2010|L’euro existait déjà depuis 1999, mais on ne pouvait pas le toucher.
+H2|Pourquoi a-t-on frappé le premier franc, en 1360 ?|Pour payer la rançon du roi|Pour fêter une victoire|Pour bâtir le Louvre|Pour acheter des chevaux|Jean le Bon était prisonnier des Anglais.
+A1|Quelles fleurs Van Gogh a-t-il peintes pour décorer la chambre de Gauguin ?|Des tournesols|Des roses|Des pivoines|Des lilas|C’était à Arles, en 1888.
+A1|Dans quel musée La Joconde sourit-elle ?|Au Louvre|Au musée d’Orsay|Au Prado|À l’Orangerie|Volée en 1911, elle a été retrouvée deux ans plus tard en Italie.
+A1|Qui a peint le plafond de la chapelle Sixtine ?|Michel-Ange|Raphaël|Botticelli|Léonard de Vinci|Quatre ans debout sur un échafaudage, la tête renversée en arrière.
+A2|Qui a peint Les Époux Arnolfini ?|Jan van Eyck|Rembrandt|Pierre Paul Rubens|Jérôme Bosch|Au fond, un petit miroir rond reflète toute la pièce.
+A2|Qui a peint Le Chardonneret, en 1654 ?|Carel Fabritius|Johannes Vermeer|Rembrandt|Jan Steen|L’oiseau, presque grandeur nature, semble posé juste devant le mur.
+A2|Qui a peint La Pie, perchée sur une barrière dans la neige ?|Claude Monet|Alfred Sisley|Camille Pissarro|Gustave Courbet|Le Salon de 1869 a refusé le tableau. Il est aujourd’hui au musée d’Orsay.
+A2|Quelle peintre de chevaux et de bœufs vivait avec une lionne ?|Rosa Bonheur|Berthe Morisot|Mary Cassatt|Suzanne Valadon|Elle a peint Le Labourage nivernais et Le Marché aux chevaux.
+A2|Quelle sculptrice a créé La Valse ?|Camille Claudel|Niki de Saint Phalle|Louise Bourgeois|Germaine Richier|Un couple de bronze qui semble tourner pour de bon.
+A1|Quel artiste a peint des boîtes de soupe ?|Andy Warhol|Henri Matisse|Edward Hopper|Paul Klee|Trente-deux tableaux, un pour chaque goût de la marque.
+A1|Qui a écrit « Ceci n’est pas une pipe » sous une pipe peinte ?|René Magritte|Salvador Dalí|Marc Chagall|Joan Miró|En effet : ce n’est que son image.
+A1|Quel peintre est célèbre pour ses montres molles ?|Salvador Dalí|René Magritte|Pablo Picasso|Andy Warhol|L’idée lui serait venue devant un camembert qui coulait.
+A1|Quelles couleurs de peinture mélange-t-on pour faire du vert ?|Du bleu et du jaune|Du rouge et du jaune|Du bleu et du rouge|Du noir et du blanc|Plus il y a de jaune, plus il ressemble au verdier.
+A1|Qui sonne les cloches de Notre-Dame, dans le roman de Victor Hugo ?|Quasimodo|Gavroche|Frollo|Jean Valjean|Le livre a donné envie de restaurer la cathédrale, qui tombait en ruine.
+A1|Qui parie de faire le tour du monde en quatre-vingts jours ?|Phileas Fogg|Le capitaine Nemo|Arsène Lupin|Robinson Crusoé|Il gagne grâce à un jour d’avance qu’il n’avait pas remarqué.
+A1|Quel est le vrai nom de Molière ?|Jean-Baptiste Poquelin|François-Marie Arouet|Henri Beyle|Aurore Dupin|François-Marie Arouet, c’est Voltaire, et Henri Beyle, c’est Stendhal.
+A2|Qui a écrit Le Rouge et le Noir ?|Stendhal|Honoré de Balzac|Gustave Flaubert|Guy de Maupassant|Il a pris le nom d’une ville allemande, Stendal, en ajoutant un « h ».
+A1|Qui a écrit Roméo et Juliette ?|William Shakespeare|Molière|Victor Hugo|Oscar Wilde|On lui doit aussi Hamlet et Le Songe d’une nuit d’été.
+A2|Quelle romancière, petite-fille d’un marchand d’oiseaux, signait d’un prénom d’homme ?|George Sand|Colette|Marguerite Duras|Françoise Sagan|Elle s’appelait Aurore Dupin. Son grand-père tenait boutique sur les quais de Paris.
+A2|Qui a écrit Pinocchio ?|Carlo Collodi|Les frères Grimm|Charles Perrault|Italo Calvino|L’histoire a d’abord paru en feuilleton, dans un journal pour enfants.
+A1|Qui a écrit Le Livre de la jungle ?|Rudyard Kipling|Jules Verne|Jack London|Mark Twain|Mowgli y grandit parmi les loups.
+A2|Qui a écrit « Les sanglots longs des violons de l’automne » ?|Paul Verlaine|Arthur Rimbaud|Charles Baudelaire|Victor Hugo|En juin 1944, ces vers ont servi de message secret à la Résistance.
+A2|Qui a écrit « Le Dormeur du val » ?|Arthur Rimbaud|Paul Verlaine|Alfred de Musset|Paul Éluard|Il avait à peine seize ans.
+A1|Quelle fable commence par « Rien ne sert de courir » ?|Le Lièvre et la Tortue|La Cigale et la Fourmi|Le Loup et l’Agneau|Le Lion et le Rat|« Il faut partir à point », dit la suite.
+A2|Combien de fables La Fontaine a-t-il écrites ?|Plus de deux cents|Douze|Une cinquantaine|Plus de mille|Environ deux cent quarante, souvent inspirées d’Ésope.
+A2|Quel compositeur a écrit La Mer, pour grand orchestre ?|Claude Debussy|Erik Satie|Georges Bizet|Hector Berlioz|La Vague de Hokusai ornait la couverture de sa partition.
+A2|Qui a composé les Gymnopédies ?|Erik Satie|Frédéric Chopin|Franz Liszt|Claude Debussy|On lui doit aussi des morceaux « en forme de poire ».
+A2|Dans un quatuor à cordes, quel instrument joue en double ?|Le violon|L’alto|Le violoncelle|La contrebasse|Deux violons, un alto et un violoncelle.
+A1|Quel est le plus grave des instruments à archet ?|La contrebasse|Le violon|L’alto|Le violoncelle|On en joue debout, ou sur un haut tabouret.
+A2|Que se passe-t-il quand on appuie sur une touche de piano ?|Un marteau frappe une corde|Une lame vibre|De l’air passe dans un tube|Un archet frotte une corde|Un tout petit marteau, couvert de feutre.
+A1|Que fait une soprano ?|Elle chante dans l’aigu|Elle danse sur pointes|Elle joue de la harpe|Elle dirige l’orchestre|À l’autre bout, la voix de basse descend très bas.
+A1|Quelle chanteuse a créé « L’Aigle noir » ?|Barbara|Dalida|Françoise Hardy|Juliette Gréco|La chanson lui serait venue d’un rêve.
+A1|Qui a réalisé Mon voisin Totoro ?|Hayao Miyazaki|Walt Disney|Tim Burton|Akira Kurosawa|Un esprit de la forêt très doux, qui joue de l’ocarina la nuit.
+A2|Quel poète a écrit les dialogues du film Le Roi et l’Oiseau ?|Jacques Prévert|Paul Éluard|Louis Aragon|Jean Cocteau|Avec Paul Grimault au dessin. Le film a demandé plus de trente ans.
+A1|Dans quel film un rat fait-il la cuisine à Paris ?|Ratatouille|Les Aristochats|Bernard et Bianca|Basil, détective privé|Rémy se cache sous la toque d’un commis.
+A2|Quel architecte a imaginé la Sagrada Família ?|Antoni Gaudí|Gustave Eiffel|Le Corbusier|Ieoh Ming Pei|Les travaux ont commencé en 1882.
+A2|Quel architecte a construit la Cité radieuse, à Marseille ?|Le Corbusier|Jean Nouvel|Gustave Eiffel|Antoni Gaudí|Il signait parfois d’un petit corbeau.
+A2|Sur quoi peint-on une vraie fresque ?|Sur un enduit encore frais|Sur une toile|Sur du bois|Sur du verre|En séchant, le mur emprisonne les couleurs. « Fresco » veut dire frais.
+A1|Que montre une nature morte ?|Des objets, des fruits, des fleurs|Une forêt en hiver|Un vieux château|Un animal qui dort|En anglais, on dit « still life », la vie immobile.
+A2|Que faisait un enlumineur ?|Il décorait des manuscrits|Il allumait les réverbères|Il soufflait le verre|Il fabriquait des bougies|Avec de l’or et des couleurs, souvent dans un monastère.
+A1|Quel légume devient carrosse, dans Cendrillon ?|Une citrouille|Un chou|Un navet|Un poireau|Et six souris deviennent de beaux chevaux gris.
+A2|Qui a composé La Pie voleuse ?|Rossini|Verdi|Mozart|Bizet|On y accuse une servante d’un vol commis par l’oiseau.
+A2|Dans quel ballet croise-t-on un roi des souris, le soir de Noël ?|Casse-Noisette|Giselle|Le Lac des cygnes|Coppélia|On y voit aussi danser des flocons de neige.
+A1|Comment s’appelle le chien d’Obélix ?|Idéfix|Milou|Rantanplan|Snoopy|Il pleure quand on arrache un arbre.
+A2|Dans quel pays se trouve Hamelin, la ville du joueur de flûte ?|L’Allemagne|La Suisse|L’Autriche|Le Danemark|La ville existe vraiment, et les rats y ont leur place dans les vitrines.
+A1|Combien de temps la Belle au bois dormant dort-elle ?|Cent ans|Dix ans|Une nuit|Mille ans|Une fée endort aussi tout le château, pour qu’elle ne se réveille pas seule.
+A1|Qui vit au Pays imaginaire et refuse de grandir ?|Peter Pan|Pinocchio|Le Petit Prince|Oliver Twist|L’écrivain J. M. Barrie l’a inventé au début du XXe siècle.

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Écran de démarrage avant Android 12. À partir d'Android 12, le système affiche l'icône lui-même. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/page" />
+    <item><bitmap android:gravity="center" android:src="@drawable/depart" /></item>
+</layer-list>

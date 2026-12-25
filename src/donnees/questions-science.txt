@@ -1,0 +1,338 @@
+S1|Quelle planète est la plus proche du Soleil ?|Mercure|Vénus|Mars|La Terre|Mais la plus chaude est Vénus, à cause de son atmosphère très épaisse.
+S1|Quelle est la plus grande planète du Système solaire ?|Jupiter|Saturne|Neptune|La Terre|On pourrait y ranger plus de mille fois la Terre.
+S1|Combien de planètes le Système solaire compte-t-il ?|Huit|Sept|Neuf|Douze|Depuis 2006, Pluton est classée parmi les planètes naines.
+S1|Pourquoi Mars est-elle rouge ?|Son sol contient de la rouille|Il y fait très chaud|Elle est couverte de lave|Elle reflète Vénus|C’est de l’oxyde de fer, en poussière très fine.
+S2|Combien de temps la lumière du Soleil met-elle pour nous parvenir ?|Huit minutes environ|Une seconde|Une heure|Un jour|Le Soleil que tu vois est donc toujours celui d’il y a huit minutes.
+S1|Combien d’os un squelette adulte compte-t-il ?|206|106|306|406|Un bébé en a bien davantage : certains se soudent en grandissant.
+S1|Quel est le plus grand organe du corps humain ?|La peau|Le foie|Le cerveau|Les poumons|Presque deux mètres carrés, et plusieurs kilos.
+S2|Où se cache le plus petit os du corps ?|Dans l’oreille|Dans le nez|Dans le pied|Dans la main|L’étrier : environ trois millimètres. Il transmet les sons.
+S2|Vers quelle température l’eau bout-elle au sommet du mont Blanc ?|85 °C|100 °C|120 °C|60 °C|L’air y est plus léger. Les pâtes, là-haut, demandent de la patience.
+S1|Quel gaz les plantes prennent-elles dans l’air pour grandir ?|Le dioxyde de carbone|L’hélium|L’azote|L’ozone|Avec de l’eau et de la lumière, elles en font du sucre, et rejettent de l’oxygène.
+S2|Quel gaz compose presque les quatre cinquièmes de l’air ?|L’azote|L’oxygène|Le dioxyde de carbone|L’hydrogène|L’oxygène n’en représente qu’environ un cinquième.
+S1|Pourquoi le ciel est-il bleu ?|L’air éparpille surtout le bleu|Il reflète la mer|L’espace est bleu|L’ozone le colore|Le soir, la lumière traverse plus d’air, le bleu se perd en route et il reste le rouge.
+S2|Après l’éclair, comment estimer en kilomètres la distance de l’orage ?|Diviser les secondes par trois|Multiplier les secondes par trois|Compter les éclairs|Diviser les secondes par dix|Le son parcourt un kilomètre en trois secondes environ.
+S1|Qui a découvert la pénicilline en 1928 ?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch|Une moisissure s’était invitée dans une boîte oubliée pendant ses vacances.
+S1|Quel savant a réfléchi en voyant tomber une pomme ?|Isaac Newton|Galilée|Albert Einstein|Blaise Pascal|Il a raconté lui-même l’histoire. Mais la pomme ne lui est pas tombée sur la tête.
+S1|Contre quelle maladie Pasteur a-t-il vacciné un enfant en 1885 ?|La rage|La grippe|La rougeole|La variole|Le petit Joseph Meister avait neuf ans.
+S1|Quelle forme les alvéoles des abeilles ont-elles ?|Un hexagone|Un carré|Un cercle|Un pentagone|Six côtés : aucune place perdue, et le moins de cire possible.
+S2|Quel est le seul nombre premier pair ?|2|0|4|6|Tous les autres nombres pairs se divisent par lui.
+S2|Combien d’œufs y a-t-il dans une grosse, c’est-à-dire douze douzaines ?|144|124|120|1 200|On vendait ainsi les boutons, les peignes et les dés à coudre.
+S1|Combien de secondes y a-t-il dans une heure ?|3 600|360|6 000|1 440|Soixante fois soixante. 1 440, c’est le nombre de minutes dans un jour.
+S1|Qu’est-ce qui provoque surtout les marées ?|La Lune|Le vent|Les courants|Les baleines|Le Soleil l’aide : quand ils s’alignent, les marées sont plus fortes.
+S2|Pourquoi y a-t-il des saisons ?|L’axe de la Terre est penché|La Terre s’éloigne du Soleil|Le Soleil chauffe moins|La Lune cache le Soleil|Début janvier, la Terre est même au plus près du Soleil.
+S1|Quel métal est liquide à température ambiante ?|Le mercure|Le plomb|L’étain|L’argent|On l’appelait autrefois vif-argent.
+S2|De quoi un diamant est-il fait ?|De carbone|De verre|De quartz|De sel|Comme le graphite d’une mine de crayon, mais rangé autrement.
+S2|Quel métal se cache derrière le symbole Au ?|L’or|L’argent|L’aluminium|Le cuivre|Du latin aurum. L’argent, c’est Ag, d’argentum.
+S2|D’où vient le bruit du tonnerre ?|De l’air chauffé d’un coup|Des nuages qui se cognent|De la pluie|De l’éclair qui touche le sol|L’éclair chauffe l’air à près de 30 000 °C : il se dilate et claque.
+S1|Que mesure un baromètre ?|La pression de l’air|La température|La force du vent|L’humidité|Quand elle baisse vite, le mauvais temps approche souvent.
+S2|Qu’étudie la mycologie ?|Les champignons|Les mouches|Les muscles|Les mythes|Le mot grec mukês veut dire champignon.
+S1|Combien de dents un adulte a-t-il, dents de sagesse comprises ?|32|28|24|36|Les dents de lait, elles, sont vingt.
+S1|Que mesure l’échelle de Beaufort ?|La force du vent|Les tremblements de terre|La hauteur des vagues|Le piquant des piments|De 0, la fumée monte tout droit, à 12, l’ouragan.
+S2|Au bout de combien d’années la comète de Halley revient-elle ?|76 ans environ|10 ans|200 ans|1 000 ans|Prochain passage en 2061. Cela laisse le temps de choisir un bon coin.
+S1|Que mesure une année-lumière ?|Une distance|Une durée|Une vitesse|Une température|Le trajet de la lumière en un an : presque dix mille milliards de kilomètres.
+S2|Quelle forme a une petite goutte de pluie qui tombe ?|Une bille|Une larme|Une virgule|Un cube|Les plus grosses s’aplatissent, un peu comme un petit pain.
+S1|Combien de branches un flocon de neige a-t-il le plus souvent ?|Six|Quatre|Cinq|Huit|En gelant, l’eau s’assemble presque toujours en hexagones.
+S2|Combien de levers de soleil voit-on chaque jour depuis la Station spatiale ?|Seize|Un|Deux|Quarante|Elle fait le tour de la Terre en une heure et demie.
+S2|Qui a mesuré la Terre grâce à une ombre, il y a plus de deux mille ans ?|Ératosthène|Pythagore|Archimède|Ptolémée|Il dirigeait la bibliothèque d’Alexandrie. Selon la valeur qu’on donne à son unité, le stade, son erreur va de presque rien à 16 %.
+S1|Qui aurait crié « Eurêka ! » en sortant de son bain ?|Archimède|Socrate|Euclide|Hippocrate|Eurêka veut dire « j’ai trouvé », en grec.
+S1|Pourquoi la glace flotte-t-elle ?|Elle est moins dense que l’eau|Elle est plus froide|Elle contient du sel|Elle est plus lisse|L’eau prend plus de place en gelant. C’est rare, pour un liquide.
+S1|Combien de fois ton cœur bat-il en une journée, à peu près ?|Cent mille fois|Mille fois|Dix mille fois|Un million de fois|Sans que tu aies à y penser une seule fois.
+S1|Que se passe-t-il quand on a la chair de poule ?|Les poils se dressent|La peau rétrécit|Le sang refroidit|Les os vibrent|Un souvenir du temps où nous avions une fourrure à gonfler, comme les oiseaux leurs plumes.
+S2|Quel est le nombre suivant : 1, 1, 2, 3, 5, 8… ?|13|11|12|16|Chaque nombre est la somme des deux précédents. On retrouve cette suite dans les pommes de pin.
+S2|Quel animal a été le premier à faire le tour de la Terre en orbite ?|Une chienne|Un singe|Un chat|Une souris|Laïka, en 1957, à bord de Spoutnik 2.
+S1|Quelle partie de l’œil change de taille selon la lumière ?|La pupille|La rétine|La paupière|Le blanc de l’œil|C’est l’iris, la partie colorée, qui l’ouvre ou la ferme.
+S2|Quel sens est le plus lié à la mémoire des émotions ?|L’odorat|La vue|Le toucher|Le goût|Les odeurs passent tout près des régions du cerveau qui s’occupent des souvenirs.
+S1|Que fait le cerveau pendant la nuit ?|Il trie les souvenirs|Il s’arrête|Il oublie tout|Il se vide|Bien dormir aide vraiment à retenir ce qu’on a appris.
+L1|Que veut dire « poser un lapin » ?|Ne pas venir au rendez-vous|Faire un cadeau|Mentir|Courir très vite|Et sans prévenir, sinon ce n’est pas un vrai lapin.
+L1|Qu’est-ce que « faire le pied de grue » ?|Attendre longtemps, debout|Danser|Boiter|Voyager vers le sud|Comme l’oiseau, qui se repose sur une seule patte.
+L1|Que fait quelqu’un qui « baye aux corneilles » ?|Il rêve, le nez en l’air|Il bâille de fatigue|Il chasse|Il parle trop|Bayer, sans i ni accent, voulait dire rester bouche ouverte.
+L2|D’où vient l’expression « un froid de canard » ?|De la chasse aux canards, l’hiver|Des canards congelés|Des lacs du Canada|D’un plat froid|On attendait des heures sans bouger, les pieds dans le marais.
+L1|Que veut dire « faire l’autruche » ?|Refuser de voir un problème|Courir très vite|Manger de tout|Être de grande taille|L’autruche, la vraie, ne cache jamais sa tête dans le sable.
+L1|Que veut dire « être le dindon de la farce » ?|Se faire avoir|Être le plus drôle|Trop manger|Arriver en dernier|La farce, ici, est une petite pièce de théâtre comique.
+L2|Lequel de ces mots est masculin ?|Pétale|Azalée|Anagramme|Ébène|On dit un pétale, mais une azalée, une anagramme et de l’ébène noire.
+L2|Qu’ont en commun amour, délice et orgue ?|Ils changent de genre au pluriel|Ils n’ont pas de pluriel|Ils viennent de l’arabe|Ils riment|Un bel amour, de belles amours. Un grand orgue, de grandes orgues.
+L1|Qu’est-ce qu’un palindrome ?|Un mot qui se lit dans les deux sens|Un mot très long|Un mot sans voyelle|Un mot inventé|Kayak, radar, ressasser. Tu peux vérifier à l’envers.
+L2|D’où vient le mot « poubelle » ?|D’un préfet de la Seine|D’une ville belge|D’un mot latin|D’une marque de savon|Eugène Poubelle a rendu les boîtes à ordures obligatoires à Paris, vers 1884.
+L2|D’où vient le mot « sandwich » ?|D’un comte anglais|D’un boulanger parisien|D’une plage de sable|D’une sorcière|Le comte de Sandwich mangeait ainsi pour ne pas quitter sa table de travail, ou de jeu.
+L2|Que veut dire « ornithorynque », en grec ?|Bec d’oiseau|Œuf de taupe|Queue plate|Eau douce|Même racine que l’ornithologie.
+L1|Qu’est-ce qu’un nid-de-poule ?|Un trou dans la route|Un dessert|Un point de broderie|Un panier|Le nid-d’abeilles, lui, est bien un point de broderie.
+L1|Que veut dire « à vol d’oiseau » ?|En ligne droite|Très haut|En chantant|Au printemps|Les vrais oiseaux, eux, font souvent des détours pour profiter du vent.
+L2|Que veut dire « vespéral » ?|Du soir|Du matin|De l’hiver|De la mer|Le chant vespéral du merle, par exemple.
+L1|Dans la fable, qu’est-ce que le « ramage » du corbeau ?|Son chant|Son nid|Ses plumes|Son arbre|« Si votre ramage se rapporte à votre plumage… » On connaît la suite.
+L2|Au XIXe siècle, que désignait un « canard » dans la presse ?|Une fausse nouvelle|Une photo|Un journaliste|Une publicité|Le mot a fini par désigner le journal tout entier.
+L1|Que trempe-t-on dans le café pour « faire un canard » ?|Un sucre|Un biscuit|Le doigt|Du pain|Il plonge, il remonte, et on le croque.
+L2|Qu’est-ce qu’un violon d’Ingres ?|Un passe-temps qu’on aime|Un violon très ancien|Un tableau célèbre|Une fausse note|Le peintre Ingres jouait du violon, et y tenait beaucoup.
+L2|Que veut dire « se parer des plumes du paon » ?|Se vanter du mérite d’un autre|S’habiller de bleu|Faire la roue|Marcher fièrement|Chez La Fontaine, c’est un geai qui s’y essaie. Il finit plumé.
+L2|« Cette obscure clarté qui tombe des étoiles… » Comment appelle-t-on cette figure ?|Un oxymore|Une rime|Un proverbe|Une charade|Deux mots qui se contredisent, côte à côte. C’est dans Le Cid.
+L1|Quel auteur du XVIIe siècle porte un nom d’oiseau ?|Pierre Corneille|Jean Racine|Molière|Blaise Pascal|La corneille est la petite cousine du grand corbeau.
+L2|Comment s’appelle le signe « & » ?|L’esperluette|L’arobase|Le dièse|La cédille|Au départ, c’étaient les lettres e et t, écrites d’un seul geste.
+L1|Que collectionne un philatéliste ?|Des timbres|Des papillons|Des pièces|Des cartes postales|Beaucoup de timbres portent des oiseaux. Coïncidence ?
+L1|Que veut dire « tirer les vers du nez » ?|Faire parler quelqu’un|Soigner un rhume|Pêcher|Réciter un poème|Avec un peu de patience, et l’air de rien.
+L2|Quel animal se cache dans le mot « robinet » ?|Un mouton|Un robin des bois|Un âne|Un coq|Robin était le petit nom du mouton. Les robinets portaient souvent une tête de bélier.
+L2|Quel petit animal se cache dans le mot « muscle » ?|Une souris|Un ver|Une puce|Une mouche|En latin, musculus veut dire petite souris : elle semble courir sous la peau.
+L2|Que voulait dire « formidable », autrefois ?|Qui fait peur|Très beau|Tout petit|Qui a une forme|On parlait d’une armée formidable. Personne n’avait envie d’applaudir.
+L1|Complète le proverbe : faute de grives, on mange des…|Merles|Cerises|Pigeons|Escargots|En clair : on se contente de ce qu’on a.
+L1|Complète le proverbe : une hirondelle ne fait pas…|Le printemps|Le nid|La pluie|Le voyage|On le trouve déjà chez Aristote, il y a plus de deux mille trois cents ans.
+L1|Que veut dire « avoir une tête de linotte » ?|Être tête en l’air|Avoir les cheveux courts|Chanter juste|Se lever tôt|La linotte est un petit oiseau chanteur, pas plus distrait qu’un autre.
+L2|Qu’appelle-t-on « le chant du cygne » ?|Une dernière œuvre|Une chanson triste|Un appel au secours|Un air d’opéra|Dans l’Antiquité, on racontait que le cygne chantait merveilleusement avant de mourir.
+L2|Que veut dire « voler dans les plumes » de quelqu’un ?|L’attaquer brusquement|Lui prendre son oreiller|L’imiter|Le féliciter|Merles et rouges-gorges le font pour de vrai, au printemps.
+L1|Une famille « huppée », c’est une famille…|Riche|Nombreuse|Bruyante|Matinale|Comme l’oiseau qui porte fièrement sa huppe.
+L2|Que veut dire le mot « nyctalope » ?|Qui voit bien la nuit|Qui dort debout|Qui a peur du noir|Qui vit la nuit|Le chat l’est, la chouette aussi.
+L1|Quand arrivera ce qui doit arriver « quand les poules auront des dents » ?|Jamais|Au printemps|Dans cent ans|Demain|Des biologistes ont pourtant vu des ébauches de dents chez des embryons de poulet.
+L2|Qui a formé le mot « avion », à partir du latin avis, « oiseau » ?|Clément Ader|Jules Verne|Gustave Eiffel|Louis Blériot|C’était le nom de ses drôles de machines, qui ressemblaient à des chauves-souris.
+L2|D’où vient le mot « pantalon » ?|D’un personnage de comédie italienne|D’une ville d’Espagne|D’un tissu indien|D’un général|Pantalone, un vieux marchand de Venise qui portait de longues chausses.
+L2|Quel mot vient de l’arabe ?|Abricot|Fromage|Pomme|Pain|Comme sucre, coton, algèbre, orange et magasin, tous arrivés en français par l’arabe.
+L2|Quel mot de six lettres contient cinq voyelles différentes et une seule consonne ?|Oiseau|Loriot|Cuivre|Sérieux|a, e, i, o, u, et un s tout seul au milieu. Il fallait que ce soit lui.
+S1|Combien de faces un cube a-t-il ?|Six|Quatre|Huit|Douze|Et douze arêtes, et huit sommets.
+S1|Combien de côtés un octogone a-t-il ?|Huit|Six|Sept|Dix|Octo, comme dans « octobre » : c’était le huitième mois chez les premiers Romains.
+S1|Combien font 15 % de 200 ?|30|15|20|45|10 % font 20, 5 % font 10.
+S1|Quelle planète est célèbre pour ses anneaux ?|Saturne|Mars|Vénus|Mercure|Ils sont faits surtout de blocs et de grains de glace. Dans sa petite lunette, Galilée avait cru voir deux oreilles.
+S2|Quelle planète serait assez légère pour flotter sur l’eau ?|Saturne|Mercure|La Terre|Mars|En moyenne, elle est moins dense que l’eau. Reste à trouver la baignoire.
+S2|Quelle planète tourne couchée sur le côté ?|Uranus|Jupiter|Mars|Mercure|Chacun de ses pôles passe une quarantaine d’années au soleil, puis autant dans la nuit.
+S1|Quelle planète est la plus éloignée du Soleil ?|Neptune|Uranus|Saturne|Jupiter|Il lui faut près de 165 ans pour en faire le tour.
+S2|Quelle planète met plus de temps à tourner sur elle-même qu’autour du Soleil ?|Vénus|Mars|Saturne|Neptune|Elle met 243 jours à tourner sur elle-même, et 225 à faire le tour du Soleil.
+S1|Qu’est-ce qu’une étoile filante ?|Une poussière qui brûle dans l’air|Une étoile qui tombe|Un satellite perdu|Un éclair|Souvent pas plus grosse qu’un grain de sable. On en voit beaucoup vers le 12 août.
+S1|Qu’est-ce que le Soleil ?|Une étoile|Une planète|Une comète|Un volcan|La lumière de l’étoile suivante met plus de quatre ans à nous parvenir.
+S1|Quelle étoile indique le nord ?|L’étoile Polaire|Sirius|Bételgeuse|L’étoile du Berger|L’étoile du Berger, elle, est une planète : Vénus.
+S1|Dans quelle galaxie habitons-nous ?|La Voie lactée|Andromède|Orion|La Grande Ourse|Loin des villes, elle dessine une longue traînée pâle dans le ciel d’été.
+S2|Combien de temps la Lune met-elle pour faire le tour de la Terre ?|Environ 27 jours|Un jour|Environ 7 jours|Un an|Il se passe un peu plus de 29 jours entre deux pleines lunes, car la Terre avance aussi.
+S2|Pourquoi voit-on toujours la même face de la Lune ?|Elle tourne sur elle-même au même rythme|Elle ne tourne pas du tout|L’autre face est transparente|Le Soleil la cache|Elle fait un tour sur elle-même pendant qu’elle fait un tour de la Terre.
+S1|Sur la Lune, pèserait-on plus ou moins lourd ?|Six fois moins|Deux fois plus|Pareil|Cent fois moins|Un sac de dix kilos paraîtrait en peser moins de deux.
+S2|Quelle distance nous sépare de la Lune ?|Environ 384 000 km|Environ 3 800 km|Environ 38 000 km|Environ 38 millions de km|Trente Terres pourraient presque se ranger entre les deux.
+S1|Combien de litres de sang un adulte a-t-il ?|Environ cinq|Environ un|Environ quinze|Environ trente|Le cœur en brasse autant à chaque minute, au repos.
+S2|Où le corps fabrique-t-il les globules rouges ?|Dans la moelle des os|Dans le cœur|Dans l’estomac|Dans les poumons|Environ deux millions par seconde.
+S1|À quoi servent les globules blancs ?|À nous défendre|À digérer|À respirer|À voir la nuit|Ils repèrent et éliminent les microbes.
+S1|Quelle vitamine la peau fabrique-t-elle au soleil ?|La vitamine D|La vitamine C|La vitamine A|La vitamine K|Elle aide à fixer le calcium dans les os.
+S2|Combien de goûts de base la langue reconnaît-elle ?|Cinq|Deux|Trois|Vingt|Sucré, salé, acide, amer et umami, le goût du bouillon.
+S1|Quel est l’os le plus long du corps ?|Le fémur|Le tibia|L’humérus|La clavicule|Il va de la hanche au genou.
+S2|Combien de chromosomes nos cellules contiennent-elles d’habitude ?|46|12|23|100|Rangés en vingt-trois paires : une moitié vient du père, l’autre de la mère.
+S2|Où se trouvent les os du carpe ?|Dans le poignet|Dans le pied|Dans le dos|Dans l’oreille|Huit petits os, rangés sur deux lignes.
+S1|Quelle est la température normale du corps ?|Environ 37 °C|Environ 30 °C|Environ 34 °C|Environ 42 °C|Celle de beaucoup d’oiseaux dépasse 40 °C.
+S1|De quoi une molécule d’eau est-elle faite ?|D’hydrogène et d’oxygène|De carbone et d’azote|De sel et de fer|D’hélium|Deux atomes du premier pour un du second.
+S2|Quel est l’élément le plus abondant de l’Univers ?|L’hydrogène|Le fer|L’oxygène|L’or|C’est aussi le plus simple et le plus léger.
+S1|Lequel de ces métaux est attiré par un aimant ?|Le fer|L’or|L’aluminium|Le cuivre|Le nickel et le cobalt aussi.
+S1|Quel gaz fait monter les ballons de fête ?|L’hélium|L’oxygène|L’azote|Le gaz carbonique|Son nom vient du Soleil, « hélios », où il a été découvert avant de l’être sur Terre.
+S1|Avec quoi fabrique-t-on le verre ?|Du sable fondu|De la glace|Du plastique|De la craie|Il faut chauffer à plus de mille degrés.
+S2|Comment appelle-t-on le passage direct de la glace à la vapeur ?|La sublimation|La fusion|La condensation|L’infusion|C’est pourquoi le linge gelé finit quand même par sécher.
+S1|Qu’est-ce qui voyage le plus vite ?|La lumière|Le son|Un avion de chasse|Une fusée|En une seconde, elle ferait plus de sept fois le tour de la Terre.
+S2|À quelle vitesse le son se déplace-t-il dans l’air ?|Environ 340 m/s|Environ 34 m/s|Environ 3 400 m/s|300 000 km/s|Dans l’eau, il va plus de quatre fois plus vite.
+S1|Pourquoi n’entend-on rien dans l’espace ?|Il n’y a pas d’air|Il fait trop froid|Il fait trop noir|C’est trop grand|Le son a besoin de matière pour se propager.
+S1|Combien de couleurs compte-t-on d’habitude dans l’arc-en-ciel ?|Sept|Cinq|Dix|Trois|C’est Newton qui a choisi sept. En réalité, elles se fondent les unes dans les autres.
+S2|Où est le Soleil quand on regarde un arc-en-ciel ?|Dans notre dos|En face|Juste au-dessus|Couché|Et il doit être assez bas, d’où les beaux arcs du matin et du soir.
+S2|Que mesure un anémomètre ?|La vitesse du vent|L’humidité|La taille des fleurs|Le bruit|Le plus courant a de petites coupelles qui tournent.
+S1|Que mesure un sismographe ?|Les tremblements de terre|La chaleur|La profondeur|Le temps|Il enregistre des secousses que personne ne ressent.
+S1|Qu’explore un spéléologue ?|Les grottes|Les volcans|Les fonds marins|Les glaciers|Certaines descendent à plus de deux kilomètres sous terre.
+S1|Qu’étudie un entomologiste ?|Les insectes|Les étoiles|Les mots|Les pierres|On connaît environ un million d’espèces d’insectes.
+S2|Qui a proposé en 1543 que la Terre tourne autour du Soleil ?|Nicolas Copernic|Isaac Newton|Christophe Colomb|Ptolémée|Son livre a été imprimé l’année même de sa mort.
+S1|Qui a expliqué l’évolution par la sélection naturelle ?|Charles Darwin|Louis Pasteur|Isaac Newton|Carl von Linné|En 1859, plus de vingt ans après son voyage autour du monde.
+S2|Qu’est-ce qui distingue surtout les pinsons des Galápagos étudiés par Darwin ?|La forme de leur bec|La couleur de leurs yeux|Le nombre de leurs doigts|La longueur de leur queue|Du plus gros au plus fin : chacun est adapté à ce qu’il mange.
+S2|Qui a inventé la pile électrique ?|Alessandro Volta|Thomas Edison|Benjamin Franklin|Nikola Tesla|Vers 1800, en empilant des disques de métal et de carton mouillé. D’où le nom de pile.
+S1|À qui doit-on la formule E = mc² ?|Albert Einstein|Marie Curie|Isaac Newton|Galilée|Une toute petite masse contient une énergie énorme.
+S2|Qui a découvert les lois de l’hérédité en cultivant des petits pois ?|Gregor Mendel|Charles Darwin|Louis Pasteur|Parmentier|Dans le jardin de son monastère. On ne l’a compris que trente-cinq ans plus tard.
+S1|Quel artiste dessinait des machines volantes en observant les oiseaux ?|Léonard de Vinci|Raphaël|Rembrandt|Claude Monet|Il a rempli tout un carnet sur le vol des oiseaux, vers 1505.
+S2|Quel oiseau a inspiré le nez d’un train à grande vitesse japonais ?|Le martin-pêcheur|Le héron|L’aigle|Le pingouin|Il entre dans l’eau presque sans éclaboussure. Le train, lui, sort des tunnels avec moins de bruit.
+S2|Quelle plante a donné l’idée des bandes qui s’accrochent, le Velcro ?|La bardane|L’ortie|Le chardon-Marie|Le lierre|Ses boules s’agrippaient au pelage du chien de l’inventeur.
+S1|Combien de degrés un angle droit mesure-t-il ?|90|45|100|180|C’est le quart d’un tour complet.
+S1|Combien font les trois angles d’un triangle, une fois additionnés ?|180 degrés|90 degrés|270 degrés|360 degrés|Que le triangle soit pointu ou aplati, sur une feuille, c’est toujours pareil.
+S1|Combien vaut à peu près le nombre pi ?|3,14|2,72|1,61|3,41|Il relie le tour d’un cercle à son diamètre, et ses décimales ne s’arrêtent jamais.
+S2|Que vaut la lettre L en chiffres romains ?|50|10|100|500|I, V, X, L, C, D, M : 1, 5, 10, 50, 100, 500, 1 000.
+S2|Comment écrit-on 2026 en chiffres romains ?|MMXXVI|MMXVI|MCMXXVI|MMXXIV|Mille, mille, dix, dix, cinq et un.
+S2|Combien de minutes y a-t-il dans une journée ?|1 440|1 000|2 400|3 600|Vingt-quatre fois soixante.
+S1|Combien de jours une année bissextile compte-t-elle ?|366|365|364|367|Le jour en plus est le 29 février.
+S1|Combien de zéros dans un milliard ?|Neuf|Six|Sept|Douze|Un milliard de secondes, c’est presque trente-deux ans.
+S2|Lequel est un nombre premier ?|29|21|27|33|Les trois autres se divisent par trois.
+S1|Quelle unité lit-on sur une ampoule pour connaître sa puissance ?|Le watt|Le volt|Le litre|Le mètre|Du nom de James Watt, qui a beaucoup amélioré la machine à vapeur.
+S1|Quelle pierre peut flotter sur l’eau ?|La pierre ponce|Le granit|Le marbre|L’ardoise|C’est une lave pleine de bulles d’air.
+S2|De quoi la craie est-elle faite ?|De minuscules coquilles marines|De farine|De sel|De cendres|Les falaises d’Étretat sont d’anciens fonds de mer.
+S1|D’où vient le sel de Guérande ?|De l’eau de mer évaporée|D’une montagne|D’un arbre|D’une rivière|Le soleil et le vent font le plus gros du travail.
+S2|Quel est l’âge de la Terre ?|Environ 4,5 milliards d’années|Environ 6 000 ans|Environ 65 millions d’années|Environ 14 milliards d’années|Si toute son histoire tenait en un an, nous serions arrivés le 31 décembre au soir.
+S2|Quand les grands dinosaures ont-ils disparu ?|Il y a 66 millions d’années|Il y a 10 000 ans|Il y a un million d’années|Il y a un milliard d’années|Une seule branche a survécu : les oiseaux.
+S1|Quelle couche de l’atmosphère nous protège des ultraviolets ?|La couche d’ozone|Les nuages|Le brouillard|La couche de neige|Elle s’était amincie. Depuis qu’on a interdit certains gaz, elle se répare.
+S2|Qui a publié le premier programme pour une machine à calculer, en 1843 ?|Ada Lovelace|Marie Curie|Alan Turing|Blaise Pascal|Un siècle avant les premiers ordinateurs.
+S1|Quelle part de la surface de la Terre est couverte d’eau ?|Environ 70 %|Environ 20 %|Environ 50 %|Environ 95 %|Mais seulement trois pour cent de toute cette eau est douce, et surtout prise dans les glaces.
+S2|Pourquoi la mer est-elle salée ?|Les rivières y apportent des sels|Les poissons pleurent|Le fond est en sucre|La Lune y verse du sel|L’eau use les roches depuis des milliards d’années. Elle s’évapore, le sel reste.
+S2|Quel nuage annonce l’orage ?|Le cumulonimbus|Le cirrus|La brume|Le stratus|Il peut monter à plus de dix kilomètres et s’étale en forme d’enclume.
+S1|De quoi un nuage est-il fait ?|De gouttelettes d’eau ou de glace|De fumée|De coton|De poussière d’étoiles|Un beau nuage blanc peut peser plusieurs centaines de tonnes.
+S2|Quelle est la température la plus basse possible ?|Environ −273 °C|0 °C|−100 °C|−1 000 °C|On l’appelle le zéro absolu.
+S1|Pourquoi une route semble-t-elle mouillée au loin, l’été ?|C’est un mirage|Il vient de pleuvoir|Le goudron fond|C’est de la rosée|L’air très chaud, près du sol, courbe la lumière et reflète le ciel.
+S1|Qu’est-ce qui soulève un cerf-volant ?|Le vent|Un gaz|Sa ficelle|Sa queue|Il s’appuie sur l’air, un peu comme l’aile d’un oiseau qui plane.
+S2|Quel est le nombre suivant : 1, 4, 9, 16… ?|25|20|24|32|Ce sont les carrés : 1 × 1, 2 × 2, 3 × 3, 4 × 4, 5 × 5.
+S1|En combien de triangles les deux diagonales partagent-elles un carré ?|Quatre|Deux|Six|Huit|Essaie en pliant une serviette en papier.
+S2|À quoi sert la rétine ?|À capter la lumière dans l’œil|À fermer les paupières|À produire les larmes|À colorer les yeux|L’image s’y forme à l’envers. Le cerveau s’en arrange : il sait où est le haut.
+L1|Que fait-on quand on fait l’école buissonnière ?|On se promène au lieu d’aller en classe|On étudie les buissons|On fait l’école à la maison|On plante des haies|L’expression a donné son nom à ce jeu.
+L1|Que veut dire « prendre la mouche » ?|Se vexer d’un rien|Attraper froid|Partir très vite|Faire la chasse|Comme un animal piqué qui s’agite tout à coup.
+L1|Que veut dire « avoir des fourmis dans les jambes » ?|Sentir des picotements|Courir très vite|Porter des bas troués|Être affamé|Un nerf ou un vaisseau a été comprimé. Il suffit de bouger un peu.
+L1|Que veut dire « donner sa langue au chat » ?|Renoncer à deviner|Se taire toute la journée|Nourrir un animal|Dire un secret|On disait autrefois « jeter sa langue aux chiens ».
+L1|Qui est une « poule mouillée » ?|Une personne qui a peur de tout|Une personne trempée|Une bonne nageuse|Une personne pressée|Sous la pluie, une vraie poule reste à l’abri, sans bouger.
+L1|Que veut dire « avoir un chat dans la gorge » ?|Être enroué|Miauler|Avoir trop mangé|Mentir|En anglais, c’est une grenouille que l’on a dans la gorge.
+L2|D’où vient « revenons à nos moutons » ?|D’une farce du Moyen Âge|D’une fable|D’une chanson|D’un roman de Zola|Dans La Farce de maître Pathelin, un juge essaie de ramener tout le monde au sujet.
+L1|Complète le proverbe : petit à petit…|L’oiseau fait son nid|Le chat s’endort|La pluie s’arrête|Le vent tombe|Le nid de la mésange à longue queue compte plusieurs milliers de brins et de plumes.
+L1|Complète le proverbe : quand le chat n’est pas là…|Les souris dansent|Le chien dort|Les oiseaux chantent|La maison est vide|Il existe dans presque toutes les langues d’Europe.
+L2|Que veut dire « un tiens vaut mieux que deux tu l’auras » ?|Mieux vaut le sûr que le possible|Il faut tout partager|Il faut savoir attendre|Deux valent mieux qu’un|C’est la morale du Petit Poisson et le Pêcheur, de La Fontaine.
+L1|Qu’est-ce qu’un « oiseau de mauvais augure » ?|Quelqu’un qui annonce un malheur|Un oiseau malade|Un mauvais chanteur|Un oiseau de nuit|À Rome, des prêtres, les augures, cherchaient des présages dans le vol des oiseaux.
+L1|Qu’est-ce qu’un « oiseau rare » ?|Une personne exceptionnelle|Une personne en retard|Un inconnu|Un animal disparu|On le dit parfois avec un brin de malice.
+L2|Que veut dire « monter sur ses ergots » ?|Se dresser, en colère|Grimper à un arbre|Danser|Se cacher|Comme un coq qui se hausse pour impressionner l’autre.
+L1|Que veut dire « battre de l’aile » ?|Aller mal|Aller très vite|Applaudir|Avoir chaud|On dit qu’une entreprise ou une amitié bat de l’aile.
+L1|Que veut dire « voler de ses propres ailes » ?|Se débrouiller sans aide|Prendre l’avion|Rêver souvent|Prendre ce qui n’est pas à soi|Comme un jeune oiseau qui quitte le nid.
+L1|Que veut dire « avoir un appétit d’oiseau » ?|Manger très peu|Manger des graines|Manger la nuit|Avoir tout le temps faim|C’est injuste : en hiver, une mésange mange chaque jour près d’un tiers de son poids.
+L2|Qu’est-ce qu’un « miroir aux alouettes » ?|Un piège séduisant|Un lac tranquille|Une boule de cristal|Un joli bijou|Un vrai piège tournant, garni de petits miroirs, attirait autrefois ces oiseaux.
+L1|Que veut dire « être le pigeon » ?|Se faire avoir|Porter le courrier|Chanter faux|Marcher en hochant la tête|Le mot désigne une personne facile à tromper depuis plus de cinq cents ans.
+L1|Que veut dire « passer du coq à l’âne » ?|Changer brusquement de sujet|Parler aux animaux|Reculer|Faire du bruit|On en a fait un nom : un coq-à-l’âne.
+L1|Qu’est-ce qu’une « prise de bec » ?|Une dispute|Un baiser|Un repas|Une coiffure|On peut aussi se voler dans les plumes.
+L1|Que veut dire « clouer le bec » à quelqu’un ?|Le faire taire|Le nourrir|Le soigner|Le faire rire|En général, avec une réponse à laquelle il n’y a rien à ajouter.
+L1|Que veut dire « se coucher avec les poules » ?|Se coucher très tôt|Dormir dehors|Dormir mal|Faire la fête|Les poules rentrent d’elles-mêmes au poulailler dès que le jour baisse.
+L1|Qu’est-ce qu’un « cordon-bleu » ?|Une personne qui cuisine très bien|Un marin|Un policier|Une personne élégante|C’était le ruban bleu d’un ordre de chevalerie, celui du Saint-Esprit.
+L1|Que veut dire « mettre la puce à l’oreille » ?|Éveiller les soupçons|Faire des boucles d’oreilles|Chuchoter|Déranger|Aujourd’hui, on a le droit de penser aussi à une puce électronique.
+L1|Que veut dire « avoir le cafard » ?|Être triste sans trop savoir pourquoi|Avoir peur du noir|Avoir faim|Être sale|Baudelaire est l’un des premiers à avoir employé le mot dans ce sens.
+L2|Que veut dire « peigner la girafe » ?|Faire un travail inutile|Être très coquet|Voyager loin|Avoir le vertige|À la bonne hauteur, cela doit prendre du temps.
+L2|Que veut dire « tirer le diable par la queue » ?|Avoir du mal à finir le mois|Faire une bêtise|Porter chance|Jouer aux cartes|On imagine quelqu’un qui insiste, faute d’autre solution.
+L1|Que veut dire « être au four et au moulin » ?|Faire deux choses à la fois|Être boulanger|Avoir trop chaud|Se lever tôt|D’habitude, on dit justement qu’on ne peut pas.
+L1|Qu’est-ce qu’une « réponse de Normand » ?|Ni oui ni non|Une réponse très polie|Un mensonge|Une réponse en chantant|« P’têt ben qu’oui, p’têt ben qu’non. »
+L1|Que veut dire « filer à l’anglaise » ?|Partir sans dire au revoir|Boire du thé|Rouler à gauche|Tricoter|Les Anglais disent la même chose… en parlant des Français.
+L2|Quel mot prend un « s » au pluriel ?|Chacal|Cheval|Journal|Bocal|Comme bal, carnaval, festival et récital.
+L2|Quel est le pluriel d’un œil-de-bœuf, la petite fenêtre ronde ?|Des œils-de-bœuf|Des yeux-de-bœuf|Des yeux-de-bœufs|Des œil-de-bœufs|Ce ne sont pas de vrais yeux : le pluriel change aussi.
+L2|Lequel de ces mots est féminin ?|Oasis|Pétale|Tentacule|Haltère|On dit une oasis, mais un pétale, un tentacule et un haltère.
+L2|Que veut dire le début du mot « hémisphère » ?|La moitié|Le tour|Le haut|La mer|Comme dans hémicycle, un demi-cercle.
+L2|Que collectionne un numismate ?|Des monnaies|Des timbres|Des coquillages|Des clés|Du latin numisma, pièce de monnaie.
+L2|De quelle couleur est quelque chose de « céruléen » ?|Bleu ciel|Jaune pâle|Vert sombre|Rouge vif|Le mot vient de caelum, le ciel, en latin.
+L2|D’où vient le mot « chandail » ?|Des marchands d’ail|D’une ville d’Inde|D’un mot anglais|D’un tailleur célèbre|Aux Halles de Paris, ils portaient ce gros tricot. « Marchand d’ail » a perdu sa première syllabe.
+L2|D’où vient le mot « vasistas » ?|D’une question en allemand|D’un architecte|D’un vent du nord|Du russe|« Was ist das ? » : « Qu’est-ce que c’est ? »
+L2|D’où vient le mot « silhouette » ?|D’un ministre de Louis XV|D’une danseuse|D’un village|D’un oiseau|Étienne de Silhouette n’est resté ministre que quelques mois, juste une ombre.
+L2|D’où vient le mot « mansarde » ?|D’un architecte|D’un marquis|D’une rivière|D’un fromage|François Mansart n’a pas inventé ces toits, mais il les a rendus célèbres.
+L2|De quelle langue vient le mot « robot » ?|Du tchèque|De l’anglais|Du japonais|De l’allemand|Il vient de robota, la corvée, et d’une pièce de théâtre de 1920.
+L2|De quelle langue viennent « kayak » et « anorak » ?|De l’inuit|Du norvégien|Du russe|De l’anglais|Le premier est un bateau de chasse, le second un vêtement contre le vent.
+L2|De quelle langue vient le mot « yaourt » ?|Du turc|Du grec|De l’arabe|De l’italien|Voilà pourquoi on dit aussi yogourt.
+L2|De quelle langue vient le mot « chocolat » ?|De celle des Aztèques|Du suisse allemand|Du latin|Du swahili|Le nahuatl nous a aussi donné tomate et avocat.
+L1|De quelle langue viennent « opéra », « piano » et « solo » ?|De l’italien|De l’espagnol|Du latin|Du grec|La musique parle italien depuis plus de trois siècles.
+L2|À l’origine, que désignait le mot « bureau » ?|Un tissu de laine|Une cage|Un encrier|Un notaire|La bure recouvrait la table. Le mot a gagné la table, puis la pièce entière.
+L2|Quel ingrédient se cache dans le mot « salaire » ?|Le sel|Le safran|Le miel|L’huile|En latin, salarium vient de sal, le sel. Rien ne prouve pourtant qu’on payait les soldats avec.
+L2|D’où vient le mot « candidat » ?|D’une toge blanche|D’un bonbon|D’une chandelle|D’un cheval|À Rome, ceux qui voulaient être élus s’habillaient en blanc : candidus.
+L1|D’où vient le mot « calcul » ?|De petits cailloux|D’un mathématicien|D’une étoile|D’un serpent|En latin, calculus. On comptait avec.
+L2|Que voulait dire « école », en grec ancien ?|Le loisir|La punition|Le livre|Le silence|Skholê : le temps libre, celui qu’on prend pour apprendre.
+L1|Comment appelle-t-on un mot comme « coucou » ou « miaou » ?|Une onomatopée|Un proverbe|Une rime|Une abréviation|Il imite un bruit. Le coucou et la huppe doivent leur nom à leur chant.
+L2|Quelle phrase contient toutes les lettres de l’alphabet ?|« Portez ce vieux whisky au juge blond qui fume »|« Un chasseur sachant chasser »|« Les sanglots longs des violons »|« Il était une fois un roi »|On appelle cela un pangramme. Elle servait à essayer les machines à écrire.
+L2|Comment s’appelle le signe « ~ » ?|Le tilde|Le tréma|La cédille|L’astérisque|En espagnol, il se pose sur le n : España.
+L1|Comment s’appellent les deux points de « Noël » ?|Le tréma|La cédille|Le tilde|L’accent double|Ils disent de prononcer les deux voyelles séparément.
+L1|Comment s’appelle le petit signe sous le « ç » ?|La cédille|Le tréma|La virgule|L’accent grave|Son nom espagnol veut dire « petit z ».
+L2|Quel est le contraire de « concave » ?|Convexe|Plat|Creux|Pointu|Moyen de s’en souvenir : « concave » contient le mot cave, et une cave, c’est creux.
+L1|Quel est le contraire de « nocturne » ?|Diurne|Lunaire|Matinal|Sombre|Les aigles sont des rapaces diurnes, les hiboux des rapaces nocturnes.
+L1|Qu’est-ce qu’un « quiproquo » ?|Une méprise|Un échange de cadeaux|Une dispute|Une devinette|On prend une personne ou une chose pour une autre. Molière en raffolait.
+L2|Que veut dire « sans coup férir » ?|Sans la moindre difficulté|Sans rien dire|Sans argent|Sans bouger|« Férir » voulait dire frapper : on gagnait sans se battre.
+L2|Qu’est-ce qu’un « florilège » ?|Un choix de beaux textes|Un marchand de fleurs|Un refrain|Un parfum|Le mot veut dire « cueillette de fleurs ».
+L1|Laquelle de ces expressions est un pléonasme ?|Monter en haut|Monter à cheval|Monter un meuble|Monter le son|On ne risque pas de monter en bas.
+L1|Que veut dire « dormir comme un loir » ?|Dormir très profondément|Dormir le jour|Dormir en boule|Ronfler|Le vrai loir peut dormir sept mois d’affilée.
+L2|Quel mot désigne la peur des araignées ?|L’arachnophobie|L’agoraphobie|La claustrophobie|L’hydrophobie|Arakhnê, en grec : c’est aussi le nom d’une tisseuse changée en araignée.
+L1|Quel est le féminin de « canard » ?|Cane|Canarde|Canette|Canne|La canne, avec deux n, sert à marcher. La canette est une jeune cane.
+L1|Quel est le féminin de « jars » ?|Oie|Jarsette|Cane|Dinde|Et leur petit est un oison.
+L1|Quel début de mot protège du vent, de la pluie et du soleil ?|Para-|Hémi-|Sous-|Mini-|Paravent, parapluie, parasol : « parer », c’est se protéger.
+S1|Pourquoi ajoute-t-on un jour en février tous les quatre ans ?|L’année dure 365 jours et un quart|Pour rattraper la Lune|Pour allonger l’hiver|Pour avoir douze mois égaux|La Terre met un peu plus de 365 jours à faire le tour du Soleil.
+S1|Quelle planète surnomme-t-on l’étoile du Berger ?|Vénus|Mars|Jupiter|Saturne|Elle brille le soir ou juste avant l’aube, bien plus que toutes les étoiles.
+S2|Quelle est la plus grande lune du Système solaire ?|Ganymède|La Lune|Titan|Phobos|Elle tourne autour de Jupiter, et elle est plus grosse que la planète Mercure.
+S1|Quel astre n’est plus compté parmi les planètes depuis 2006 ?|Pluton|Neptune|Uranus|Mercure|On l’appelle maintenant une planète naine.
+S1|Que se passe-t-il pendant une éclipse de Soleil ?|La Lune passe devant lui|Il s’éteint un instant|La Terre s’arrête|Un nuage le cache|Quand elle est totale, il fait presque nuit et les oiseaux se taisent.
+S2|De quoi la queue d’une comète est-elle faite ?|De gaz et de poussière|De feu|D’étincelles|De nuages|Elle apparaît quand la glace de la comète se réchauffe près du Soleil.
+S2|Combien de personnes ont marché sur la Lune entre 1969 et 1972 ?|Douze|Deux|Trois|Vingt-quatre|Leurs traces de pas y sont toujours : là-haut, il n’y a pas de vent.
+S2|Quel télescope spatial est parti le jour de Noël 2021 ?|James-Webb|Hubble|Kepler|Galilée|Depuis la Guyane, avec un grand miroir plié comme un origami.
+S1|Pourquoi met-on du sel sur les routes, en hiver ?|Pour faire fondre la glace|Pour nourrir les cerfs|Pour les rendre blanches|Pour durcir la neige|L’eau salée gèle à une température plus basse.
+S1|Pourquoi la pâte à pain gonfle-t-elle ?|La levure produit du gaz|Le sel la soulève|L’eau durcit|La farine fond|Les bulles restent prises dans la pâte, et cela donne la mie.
+S1|Pourquoi un oignon fait-il pleurer ?|Il lâche un gaz piquant|Il est trop salé|Il est trop froid|Il attire la poussière|Au contact de l’œil, ce gaz devient un peu acide. Mouiller la lame aide un peu.
+S2|Pourquoi une bulle de savon a-t-elle des reflets de toutes les couleurs ?|Sa paroi est très fine|On y met du colorant|Elle est très chaude|Elle tourne vite|La lumière s’y reflète deux fois, devant et derrière, et les reflets se mêlent.
+S2|Quel est le métal le plus répandu dans l’écorce terrestre ?|L’aluminium|L’or|Le fer|Le cuivre|On le tire de la bauxite, une roche qui doit son nom aux Baux-de-Provence.
+S1|Quelle pierre naturelle est la plus dure ?|Le diamant|Le granit|Le marbre|Le rubis|Il raye tout, mais un coup de marteau peut le briser.
+S2|De quoi le bronze est-il fait ?|De cuivre et d’étain|De fer et d’or|D’argent et de plomb|De zinc et de fer|Il a donné son nom à un âge entier de la préhistoire.
+S2|De quoi l’acier est-il fait ?|De fer et d’un peu de carbone|De cuivre et d’étain|D’aluminium pur|De plomb et d’argent|Moins de deux pour cent de carbone suffisent à durcir le fer.
+S1|Quel gaz fait pétiller la limonade ?|Le dioxyde de carbone|L’oxygène|L’hélium|L’azote|Le même que nous rejetons en respirant.
+S2|Quelle est la formule du sel de cuisine ?|NaCl|H2O|CO2|Fe|Du sodium et du chlore, bien sages une fois ensemble.
+S2|Que mesure un hygromètre ?|L’humidité de l’air|La hauteur des arbres|La force du vent|La lumière|Certains utilisent un cheveu, qui s’allonge quand l’air est humide.
+S1|Que cherche-t-on quand on fait de la paléontologie ?|Des fossiles|Des étoiles|De l’or|Des champignons|Des os, des coquilles, et même des plumes prises dans l’ambre.
+S2|Qu’étudie la dendrochronologie ?|Les cernes des arbres|Les dents|Les horloges|Les vagues|Elle permet de dater une vieille poutre, parfois à l’année près.
+S1|Qu’étudie la météorologie ?|Le temps qu’il fait|Les météorites|Les mesures|Les volcans|Les météorites, elles, intéressent plutôt l’astronomie.
+S2|Comment s’appelle l’étude des poissons ?|L’ichtyologie|L’ornithologie|L’entomologie|La botanique|L’ornithologie s’occupe des oiseaux, l’entomologie des insectes.
+S2|Combien d’os a-t-on à la naissance ?|Près de 300|206|Une centaine|Plus de 1 000|En grandissant, beaucoup se soudent entre eux. Il en restera 206.
+S2|Quel est le muscle le plus volumineux du corps ?|Le grand fessier|Le biceps|Le cœur|La langue|Il nous aide à nous tenir debout et à grimper les escaliers.
+S1|Où se trouve le tympan ?|Dans l’oreille|Dans le genou|Dans l’œil|Dans la gorge|Cette peau tendue vibre comme celle d’un tambour.
+S1|À quoi servent les sourcils ?|À détourner la sueur des yeux|À mieux entendre|À garder l’équilibre|À sentir le vent|Et à faire comprendre beaucoup de choses sans parler.
+S2|Pourquoi bâille-t-on ?|On ne le sait pas vraiment|Par manque d’air|Pour mieux digérer|Pour muscler la mâchoire|Le manque d’oxygène a été testé et écarté. Lire ce mot suffit parfois à bâiller.
+S2|Pourquoi les doigts se plissent-ils dans le bain ?|Les nerfs resserrent les vaisseaux|La peau rétrécit|Le savon les ronge|Ils perdent leur eau|Une peau plissée tient mieux les objets mouillés.
+S2|Quelle longueur l’intestin grêle mesure-t-il ?|Environ six mètres|Cinquante centimètres|Un mètre|Vingt mètres|Il est replié bien serré dans le ventre.
+S2|Combien de temps un cycle de sommeil dure-t-il ?|Environ une heure et demie|Dix minutes|Quatre heures|Toute la nuit|On en enchaîne quatre à six par nuit.
+S2|Quelle hormone prépare le corps à dormir ?|La mélatonine|L’adrénaline|L’insuline|La testostérone|Une lumière vive le soir retarde son arrivée.
+S1|Que donne toujours la somme de deux faces opposées d’un dé ?|7|6|5|9|Le 1 fait face au 6, le 2 au 5 et le 3 au 4.
+S1|Comment s’appelle une figure à cinq côtés ?|Un pentagone|Un hexagone|Un losange|Un trapèze|On en trouve douze sur un ballon de football classique.
+S2|Comment s’appelle le plus grand côté d’un triangle rectangle ?|L’hypoténuse|La médiane|La tangente|La bissectrice|Toujours en face de l’angle droit.
+S2|D’où viennent les chiffres que nous utilisons ?|D’Inde|De Rome|De Grèce|D’Égypte|On les dit « arabes », car ce sont des savants arabes qui les ont transmis à l’Europe.
+S1|Combien font 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 ?|55|45|50|100|Regroupe 1 et 10, 2 et 9, 3 et 8… : cinq fois onze.
+S2|Quel nombre est à la fois un carré et un cube ?|64|49|27|36|8 × 8, ou bien 4 × 4 × 4.
+S1|Quelle est la moitié de trois douzaines ?|18|12|15|24|Trois douzaines font trente-six.
+S2|Cinq personnes se serrent toutes la main une fois. Combien de poignées de main ?|Dix|Cinq|Vingt|Vingt-cinq|Quatre, puis trois, puis deux, puis une.
+S2|Quel est le nombre suivant : 1, 3, 6, 10, 15… ?|21|18|20|25|On ajoute 2, puis 3, puis 4, puis 5, et maintenant 6.
+S2|Combien de fois les aiguilles d’une horloge se croisent-elles en douze heures ?|Onze|Douze|Vingt-quatre|Une seule|Après midi, elles se retrouvent un peu après une heure cinq.
+S2|Quelle invention doit-on à Nicéphore Niépce ?|La photographie|Le téléphone|Le parapluie|La machine à coudre|Vers 1827, il a fixé la vue des toits depuis sa fenêtre.
+S2|Qui a imaginé le Web, en 1989 ?|Tim Berners-Lee|Bill Gates|Steve Jobs|Alan Turing|Il travaillait au CERN, près de Genève. L’invention a été offerte à tout le monde.
+S1|Quelle forme l’ADN a-t-il ?|Une double hélice|Une sphère|Un cube|Une étoile|Comme une échelle torsadée. Un cliché de Rosalind Franklin a aidé à le comprendre.
+S2|Grâce à quel animal le mot « vaccin » existe-t-il ?|La vache|Le lapin|La souris|Le cheval|Edward Jenner s’est servi d’une maladie des vaches, la vaccine.
+S1|Que donne la lumière blanche en traversant un prisme ?|Toutes les couleurs|Rien du tout|Du noir|Un rayon encore plus blanc|Isaac Newton a ainsi compris de quoi la lumière est faite.
+S1|Pourquoi un bateau en acier flotte-t-il ?|Il est plein d’air|L’acier est léger|La mer est salée|Il avance vite|Avec tout l’air de sa coque, il est moins dense que l’eau.
+S1|Comment s’appelle la plus petite unité du vivant ?|La cellule|L’atome|Le grain|La goutte|Le jaune d’un œuf d’autruche est l’une des plus grosses du monde.
+S2|Qu’est-ce qui attire l’aiguille d’une boussole ?|Le magnétisme de la Terre|L’étoile Polaire|Le vent|La Lune|Certains oiseaux migrateurs le sentent aussi.
+L1|Comment le coq chante-t-il en anglais ?|Cock-a-doodle-doo|Kikeriki|Kokekokko|Chicchirichi|« Kikeriki » est allemand, « kokekokko » japonais et « chicchirichi » italien.
+L1|Complète le proverbe : quand on parle du loup…|On en voit la queue|Il prend la fuite|Il montre les dents|Il pleut le lendemain|On le dit quand arrive la personne dont on parlait.
+L1|Complète le proverbe : chat échaudé…|Craint l’eau froide|Dort au soleil|N’a plus faim|Attrape la souris|Une mauvaise expérience rend méfiant, même sans raison.
+L1|Complète le proverbe : qui vole un œuf…|Vole un bœuf|Mange une poule|Casse la coquille|Court après le coq|Autrement dit, les petits écarts en annoncent de grands.
+L1|Complète le proverbe : les chiens aboient…|La caravane passe|Les chats s’en vont|La nuit tombe|Le loup répond|Les critiques n’empêchent pas d’avancer.
+L1|Complète le proverbe : pierre qui roule…|N’amasse pas mousse|Finit dans l’eau|Casse la vaisselle|Ne dort jamais|À force de bouger, on ne s’installe nulle part. Certaines personnes préfèrent.
+L1|Complète le dicton : en avril…|Ne te découvre pas d’un fil|Range ton parapluie|Cueille le persil|Sème tes radis|Mais en mai, fais ce qu’il te plaît.
+L1|Complète le dicton : Noël au balcon…|Pâques au tison|Janvier au salon|L’année au galop|Le merle en chanson|Un hiver doux annoncerait un printemps froid. Les relevés ne le confirment pas.
+L1|Complète le proverbe : à cheval donné…|On ne regarde pas les dents|On répond merci|On offre une selle|On ne dit pas non|Les dents d’un cheval révèlent son âge.
+L1|Que veut dire « avoir un poil dans la main » ?|Ne pas aimer travailler|Avoir beaucoup de force|Avoir de la chance|Avoir les mains froides|La main travaille si peu qu’un poil aurait le temps d’y pousser.
+L1|Que veut dire « tomber dans les pommes » ?|S’évanouir|Se tromper|Avoir de la chance|Avoir très faim|Rien à voir avec un verger : son origine reste discutée.
+L1|Que veut dire « raconter des salades » ?|Dire des mensonges|Parler jardinage|Lire une recette|Parler trop vite|Un bon mensonge s’assaisonne, lui aussi.
+L1|Que veut dire « avoir du pain sur la planche » ?|Avoir beaucoup de travail|Avoir bien mangé|Avoir de l’argent|Savoir cuisiner|Autrefois, c’était l’inverse : on avait de quoi manger sans travailler.
+L1|Que veut dire « couper la poire en deux » ?|Trouver un compromis|Se disputer|Préparer le dessert|Partir chacun de son côté|Chacun renonce à une moitié.
+L1|Que veut dire « mettre de l’eau dans son vin » ?|Modérer ses exigences|Faire des économies|Gâcher un repas|Avoir soif|Les Romains le faisaient pour de vrai : ils buvaient leur vin coupé d’eau.
+L2|Que veut dire « ménager la chèvre et le chou » ?|Ne fâcher personne|Bien tenir sa ferme|Manger équilibré|Avancer lentement|Il existe aussi une énigme célèbre, avec un loup et une barque.
+L2|Quel animal se cache dans « à la queue leu leu » ?|Le loup|L’oie|Le mouton|La fourmi|« Leu » est l’ancien nom du loup. Les loups marchent l’un derrière l’autre.
+L1|Que veut dire « entre chien et loup » ?|À la tombée du jour|En pleine forêt|Au milieu d’une dispute|À la ferme|Il fait trop sombre pour distinguer l’un de l’autre.
+L2|Que veut dire « mi-figue, mi-raisin » ?|Ni content ni fâché|Très sucré|À moitié mûr|En plein automne|Un sourire mi-figue, mi-raisin ne dit pas tout.
+L1|Que veut dire « avoir le cœur sur la main » ?|Donner sans compter|Tomber amoureux|Avoir peur|Courir vite|Une main ouverte, toujours prête à aider.
+L1|Que veut dire « avoir des yeux de lynx » ?|Voir très bien|Avoir les yeux verts|Dormir les yeux ouverts|Voir dans le passé|L’expression viendrait de Lyncée, un Grec qui voyait à travers les murs.
+L1|Que veut dire « s’enfuir à tire-d’aile » ?|Partir très vite|Partir sans bruit|Partir à reculons|Partir la nuit|En battant des ailes, sans jamais planer.
+L1|Que veut dire « mettre la charrue avant les bœufs » ?|Commencer par la fin|Bien s’organiser|Travailler dur|Aller aux champs|Dans le bon ordre, ce sont les bœufs qui tirent.
+L1|Que veut dire « être comme un coq en pâte » ?|Avoir tout le confort|Être en colère|Se lever tôt|Avoir trop chaud|Au chaud, bien au calme, et bien nourri.
+L1|Que veut dire « avoir mangé du lion » ?|Déborder d’énergie|Avoir très faim|Se mettre en colère|Avoir mal au ventre|À ne pas confondre avec « avoir une faim de loup ».
+L1|Que veut dire « avoir une araignée au plafond » ?|Avoir des idées bizarres|Oublier le ménage|Mal dormir|Avoir peur du noir|Le plafond, ici, c’est la tête.
+L2|En France, il pleut des cordes. Et en Angleterre ?|Des chats et des chiens|Des parapluies|Des boutons|Des grenouilles|« It’s raining cats and dogs. » Personne ne sait vraiment pourquoi.
+L2|Quelle est la différence entre un oiseleur et un oiselier ?|L’un attrape, l’autre vend|L’un vole, l’autre nage|L’un chante, l’autre écoute|Il n’y en a aucune|L’oiseleur prend les oiseaux, l’oiselier les élève et les vend.
+L1|Quelle est la bonne orthographe ?|Dilemme|Dilemne|Dylemme|Dilème|Le « mn » est une erreur très répandue.
+L1|Comment écrit-on le nom de cette fleur de mai très parfumée ?|Lilas|Lila|Lylas|Lillas|Même au singulier, elle garde son « s » muet.
+L2|Comment s’écrit le nom de l’arbre en forme de flamme ?|Cyprès|Ciprès|Cyprés|Siprès|Van Gogh l’a souvent peint, dressé dans le ciel de Provence.
+L1|Pourquoi « courir » n’a-t-il qu’un « r » au milieu, dit-on à l’école ?|On manque d’air en courant|On court tout seul|C’est plus rapide|Il en a perdu un|Et « nourrir » en a deux, parce qu’on se nourrit plusieurs fois.
+L2|De quelle langue vient le mot « pamplemousse » ?|Du néerlandais|Du japonais|Du grec|De l’arabe|« Pompelmoes », le gros citron.
+L2|De quelle langue vient le mot « algèbre » ?|De l’arabe|Du latin|Du chinois|De l’allemand|« Al-jabr » : l’art de remettre en place.
+L2|D’où vient le mot « clémentine » ?|D’un certain frère Clément|D’une île|D’une reine|D’un mois de l’année|Ce religieux a repéré l’arbre dans un verger d’Algérie, vers 1900.
+L2|D’où vient le nom du magnolia ?|D’un botaniste, Pierre Magnol|D’une ville|D’un mot chinois|D’une déesse|Le dahlia, le bégonia et le camélia portent eux aussi un nom de personne.
+L1|D’où vient le nom du pissenlit ?|Il fait aller aux toilettes|Il pousse sous les lits|Il est jaune|Il aime la pluie|Ses feuilles se mangent en salade, de préférence à midi.
+L1|Que veut dire « dinosaure », en grec ?|Terrible lézard|Vieux géant|Oiseau sans ailes|Pied lourd|Un savant anglais, Richard Owen, a créé le mot en 1842.
+L1|Que veut dire « hippopotame », en grec ?|Cheval du fleuve|Gros ventre|Cochon d’eau|Grande bouche|« Hippos », le cheval, se retrouve dans « hippodrome ».
+L1|Qu’aime une personne bibliophile ?|Les livres|Les bals|Les vélos|Les biscuits|Surtout les beaux, les rares et les anciens.
+L1|Que mange un animal omnivore ?|De tout|Seulement de l’herbe|Seulement de la viande|Presque rien|Comme la corneille, le sanglier et nous.
+L1|Que fait un animal ovipare ?|Il pond des œufs|Il vole la nuit|Il mange des œufs|Il vit dans l’eau|Comme les oiseaux, les tortues et l’ornithorynque.
+L2|Qu’élève-t-on quand on fait de l’aviculture ?|Des oiseaux|Des abeilles|Des poissons|Des vers à soie|Pour les abeilles, on dit « apiculture ».
+L2|Que veut dire « sylvestre » ?|Qui vient de la forêt|Qui brille|Qui siffle|Qui a lieu en décembre|Comme le pin sylvestre. « Silva », en latin, c’est la forêt.
+L2|Que veut dire « aptère » ?|Sans ailes|Très bavard|Sans pattes|Qui vole haut|Le nom savant du kiwi, Apteryx, vient de là.
+L2|Qu’est-ce qu’un acrostiche ?|Un poème à mot caché|Un insecte|Un outil de menuisier|Un accord de piano|Les premières lettres des vers forment un mot, de haut en bas.
+L1|Qu’est-ce qu’une anagramme ?|Un mot aux lettres mélangées|Un poids très léger|Un mot très long|Un dessin caché|« Chien » est l’anagramme de « niche », et de « Chine ».
+L1|Quel oiseau se cache dans les lettres du mot « givre » ?|La grive|Le geai|Le verdier|La sarcelle|Les grives litornes arrivent justement avec le froid.
+L1|Quel oiseau se cache dans les lettres du mot « loupe » ?|La poule|Le loriot|Le pluvier|La huppe|Échange deux lettres, et la loupe se met à pondre.
+L1|Quel rapace se cache dans les lettres du mot « malin » ?|Le milan|L’aigle|La buse|Le faucon|Trop facile ? C’est que tu l’es aussi.
+L1|Quel oiseau se cache dans les lettres du mot « agile » ?|L’aigle|Le geai|La caille|La pie|Et il l’est, malgré ses deux mètres d’envergure.
+L2|Quel oiseau se cache dans les lettres du mot « arnica » ?|Le canari|Le canard|Le corbeau|Le macareux|L’arnica est une fleur de montagne, jaune comme lui.
+L2|Quel oiseau se cache dans les lettres du mot « Rhône » ?|Le héron|La huppe|Le hibou|Le rollier|On en voit d’ailleurs beaucoup sur ses berges.
+L1|Quel mot se lit aussi bien de droite à gauche ?|Ressasser|Repasser|Rassurer|Retrousser|Neuf lettres : c’est le plus long palindrome du français courant.
+L1|Combien de voyelles l’alphabet compte-t-il ?|Six|Quatre|Dix|Douze|A, e, i, o, u, et le y qu’on oublie souvent.
+L1|Quelle est la lettre la plus utilisée en français ?|Le e|Le a|Le s|Le t|Elle compte à elle seule pour plus d’une lettre sur sept.
+L1|Comment appelle-t-on des mots comme « ver », « vert » et « verre » ?|Des homophones|Des synonymes|Des anagrammes|Des contraires|Même son, sens différents. Il y a aussi « vers » et « vair ».
+L2|Dans quelle langue un oiseau se dit-il « Vogel » ?|L’allemand|L’italien|L’espagnol|Le grec|En néerlandais aussi, mais sans la majuscule.
+L2|Dans quelle langue un oiseau se dit-il « uccello » ?|L’italien|L’espagnol|Le finnois|Le turc|Le peintre Paolo Uccello doit son surnom aux oiseaux qu’il aimait tant.
+L2|Dans quelle langue un oiseau se dit-il « pájaro » ?|L’espagnol|L’allemand|Le breton|Le polonais|Le « j » s’y prononce du fond de la gorge.
+L2|Dans quelle langue un oiseau se dit-il « txori » ?|Le basque|Le japonais|Le portugais|Le suédois|Une chanson très aimée parle d’un oiseau à qui l’on n’a pas coupé les ailes.

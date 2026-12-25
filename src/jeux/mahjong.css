@@ -1,0 +1,13 @@
+.cadre-mj{display:flex;align-items:center;justify-content:center;margin:0 -8px}.pile-mj{position:relative;flex:none}.rappel-mj{white-space:pre-line;text-align:left}
+.tuile-mj{position:absolute;padding:0 1.5px 1.5px 0;transition:filter .2s}
+.face-mj{display:block;width:100%;height:100%;border-radius:7px;background:var(--v,#fff);box-shadow:inset 0 0 0 2px #FFFEFA,0 0 0 1px rgba(40,50,40,.34),calc(var(--ep)*-.28) calc(var(--ep)*.55) 0 0 #D8CFB4,calc(var(--ep)*-.5) var(--ep) 0 0 #3E8A5E,calc(var(--ep)*-.5) calc(var(--ep) + 1px) 0 1px #1F4A34,calc(var(--ep)*-1.2) calc(var(--ep)*2.2) 7px rgba(15,35,25,.36);transition:transform .16s var(--sortie),box-shadow .2s}
+.face-mj img{width:100%;height:100%;object-fit:contain;padding:3px}
+/* Bloquée : toute grise, dessin compris. On voit d'un coup d'œil celles qui se touchent */
+.prise-mj .face-mj{background:#C3CAC4;box-shadow:inset 0 0 0 2px #D8DDD8,0 0 0 1px rgba(40,50,40,.34),calc(var(--ep)*-.28) calc(var(--ep)*.55) 0 0 #BDB69F,calc(var(--ep)*-.5) var(--ep) 0 0 #3E8A5E,calc(var(--ep)*-.5) calc(var(--ep) + 1px) 0 1px #1F4A34,calc(var(--ep)*-1.2) calc(var(--ep)*2.2) 7px rgba(15,35,25,.36)}.prise-mj .face-mj img{opacity:.82;filter:grayscale(1) contrast(1.1)}[data-theme=nuit] .prise-mj .face-mj{background:#7F8784}
+.choisie-mj .face-mj{transform:translateY(-6px);box-shadow:inset 0 0 0 4px #1F6B4A,0 0 0 1px rgba(40,50,40,.34),calc(var(--ep)*-.28) calc(var(--ep)*.55) 0 0 #D8CFB4,calc(var(--ep)*-.5) var(--ep) 0 0 #3E8A5E,calc(var(--ep)*-.5) calc(var(--ep) + 1px) 0 1px #1F4A34,-3px 16px 12px rgba(15,35,25,.4)}
+.conseil-mj .face-mj{animation:hoche .7s ease-in-out 3;box-shadow:inset 0 0 0 3px #E2A31C,0 0 0 1px rgba(40,50,40,.34),calc(var(--ep)*-.5) var(--ep) 0 0 #3E8A5E,-3px 12px 10px rgba(15,35,25,.4)}@keyframes hoche{50%{transform:translateY(-5px)}}
+.part-mj{pointer-events:none}.outil.appelle{color:var(--surton);background:var(--ton)}[data-theme=nuit] .face-mj{filter:brightness(.93)}
+
+.tuile-dm{position:static;display:block;width:100%;height:100%}
+
+.coince-mj{width:46px;height:22px}@media(min-height:761px){.cadre-mj{align-items:flex-start;padding-top:14px}}

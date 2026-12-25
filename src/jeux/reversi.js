@@ -1,0 +1,35 @@
+import './reversi.css';
+import {h,svg,anime,vider,maj,pluriel,calme} from '../noyau/dom.js'; import {son} from '../noyau/son.js'; import {vibrer} from '../noyau/natif.js'; import {outil,annonce,consigne} from '../noyau/ui.js'; import {lire,ecrire} from '../noyau/memoire.js'; import {neuf,prises,coups,jouer,compte,reflechir} from './othello.js';
+const RAYONS=Array.from({length:12},(_,i)=>`<path d="M20 3.2 21.8 8.6H18.2Z" transform="rotate(${i*30} 20 20)"/>`).join('');
+const FACE={1:`<circle cx="20" cy="20" r="19" fill="#F2B33D"/><g fill="#FFF3CC">${RAYONS}</g><circle cx="20" cy="20" r="9.6" fill="#FFF3CC"/>`, 2:'<circle cx="20" cy="20" r="18.200" fill="#24344A" stroke="#DCE6F2" stroke-width="1.600"/><path d="M25.5 8.2A12.6 12.6 0 1 0 31.8 26 10.4 10.4 0 0 1 25.5 8.2Z" fill="#DCE6F2"/><circle cx="29.5" cy="14.5" r="1.4" fill="#DCE6F2"/><circle cx="33" cy="20.500" r="1" fill="#DCE6F2"/>'};
+const face=j=>svg(FACE[j],'0 0 40 40','astre a'+j);
+export default {
+  enjeu:(court,r)=>court?'Je retourne aussi tes soleils !\nLe plus de pions gagne.':`${r?r.court||r.nom:'L’autre'} fait pareil avec ses lunes !\nPlateau plein : la majorité gagne.`,
+  resume:'Coince des lunes entre deux soleils, même en biais : elles deviennent des soleils.',
+  // Un seul soleil, deux prises : en ligne, puis en diagonale.
+  async demo(d){ const L=['.S...','..LL.','SLL..'].map(x=>[...x]), O={S:1,L:2}, C=[0,1,2].map(y=>[0,1,2,3,4].map(x=>d.met(h('span.case-r'),52+x*54,41+y*54,51,51))), pose=(x,y,j)=>{const e=h('span.jeton-r',face(j));vider(C[y][x]).append(e);return e}; d.scene.classList.add('sc-r'); L.forEach((R,y)=>R.forEach((v,x)=>O[v]&&pose(x,y,O[v]))); const T=C[2][3]; T.classList.add('permis'); T.append(face(1));
+    await d.attend(1000); await d.tape(T); T.classList.remove('permis'); await d.anime(pose(3,2,1),[{transform:'scale(.4)'},{transform:'none'}],240); await d.cache();
+    for(const P of [[[2,2],[1,2]],[[2,1]]]){ P.forEach(([x,y])=>C[y][x].classList.add('prise-r')); await d.attend(260); for(const [x,y] of P){ await d.anime(C[y][x].firstChild,[{transform:'rotateY(0deg)'},{transform:'rotateY(90deg)'}],150); await d.anime(pose(x,y,1),[{transform:'rotateY(-90deg)'},{transform:'rotateY(0deg)'}],190) } await d.attend(300) } },
+  regle:['Tu joues le jour. Pose un soleil de façon à prendre une ou plusieurs lunes en tenaille, en ligne, en colonne ou en diagonale : elles se retournent toutes.','Il faut retourner au moins un astre à chaque coup. Si c’est impossible, on passe son tour. Les cases permises sont cerclées d’or.','Quand le plateau est plein, on compte. Un conseil : un astre posé dans un coin ne peut plus jamais être retourné.'],
+  nomNiveau:'Quel plateau ?', niveaux:[{id:'petit',nom:'Petit plateau',mot:'petit plateau',dit:'6 cases sur 6 : une partie courte.'},{id:'grand',nom:'Grand plateau',mot:'grand plateau',dit:'8 cases sur 8 : une partie plus longue.'}],
+  jouer(ctx){
+    const {zone,robot,rng}=ctx, n=ctx.niveau!=='grand'||ctx.court?6:8; let s=ctx.etat; if(!s){const d=lire('reversi.debut',0);ecrire('reversi.debut',1-d);s={p:neuf(n),j:1+d,n,der:-1}}
+    const N=s.n, M=ctx.duel({chiffres:true}), C=consigne(), G=h('div.voute',{style:{'--n':N}}), E=s.p.map((_,k)=>{const e=h('button.case-r',{type:'button',onclick:()=>poser(k)});G.append(e);return e}); let libre=false,occupe=false; const INVITE='*Touche une case dorée :* tu coinces des lunes.';
+    M.signe(0,face(1)); M.signe(1,face(2));
+    zone.append(M.el,C,h('div.grandit.cadre-jn',G),h('div.pied',h('div.outils',outil('indice','Indice',conseil))));
+    const nommer=k=>E[k].setAttribute('aria-label',`Ligne ${(k/N|0)+1}, colonne ${k%N+1}, ${['vide','soleil','lune'][s.p[k]]}`);
+    function peindre(){ s.p.forEach((v,k)=>{const a=E[k].firstChild;if(+(a?a.dataset.j:0)!==v){vider(E[k]);if(v){const x=h('span.jeton-r',{data:{j:v}},face(v));E[k].append(x)}}nommer(k)}); scores(false) }
+    function scores(anim){ const [x,y]=compte(s.p); M.points(0,x,anim); M.points(1,y,anim) }
+    const montrer=()=>{const L=libre?coups(s.p,N,1):[];E.forEach((e,k)=>{const p=L.includes(k);e.classList.toggle('permis',p);if(!s.p[k]){vider(e);if(p)e.append(face(1))}e.classList.toggle('dernier',k===s.der);e.classList.remove('conseil')})};
+    function tour(){ ctx.sauver(s); const A=coups(s.p,N,s.j); if(!A.length){ if(!coups(s.p,N,3-s.j).length)return conclure(); s.j===1?C.dire('sablier','Aucune lune à coincer : tu *passes* ton tour.'):C.dire(robot,`${robot.nom} ne peut pas jouer et *passe*.`,'autre'); s.j=3-s.j; libre=false; montrer(); ctx.apres(1700,tour); return }
+      M.tour(s.j-1); if(s.j===1){libre=true;const n_=s.p.filter(Boolean).length;C.dire('doigt',n_===6||n_===7?'*À toi !* Le plus de soleils à la fin gagne.':INVITE);montrer();ctx.guider(()=>[[...G.querySelectorAll('.permis')].pop()])} else {libre=false;montrer();C.dire(robot,`${robot.nom} pose une lune…`,'autre');ctx.apres(rng.entier(700,1300),()=>{const k=reflechir(s.p,N,2,robot.force,rng);if(rng.chance(.1))M.dire('joue');coup(k)})} }
+    function poser(k){ if(!libre||occupe)return; if(!prises(s.p,N,k,1).length){if(!s.p[k]){C.dire('fermer','*Rien à coincer ici.* Touche une case dorée.','non');vibrer('non')}return} vibrer(); coup(k) }
+    async function coup(k){ occupe=true; libre=false; const j=s.j, T=prises(s.p,N,k,j); s.p=jouer(s.p,N,k,j); s.der=k; s.j=3-j; montrer(); vider(E[k]).append(h('span.jeton-r',{data:{j}},face(j))); anime(E[k].firstChild,[{transform:'scale(.4)',opacity:.2},{transform:'none',opacity:1}],220); son.pose(); nommer(k); const d=x=>Math.max(Math.abs((x/N|0)-(k/N|0)),Math.abs(x%N-k%N)); T.sort((a,b)=>d(a)-d(b)); await ctx.attendre(calme()?20:160);
+      for(const t of T){ const a=E[t].firstChild; anime(a,[{transform:'rotateY(0deg)'},{transform:'rotateY(90deg)'}],110).then(()=>{ if(!a.isConnected)return; a.dataset.j=j; vider(a).append(face(j)); anime(a,[{transform:'rotateY(-90deg)'},{transform:'rotateY(0deg)'}],130) }); son.graine(d(t)); nommer(t); await ctx.attendre(calme()?10:70) }
+      await ctx.attendre(calme()?20:260); scores(true); if(T.length>=6&&rng.chance(.7))M.dire(j===1?'bravo':'gagne'); occupe=false; tour() }
+    function conseil(){ if(!libre||occupe)return; montrer(); const k=reflechir(s.p,N,1,1,()=>.5); E[k].classList.add('conseil'); const n=prises(s.p,N,k,1).length; C.dire('indice',`*Ici*, tu retournerais ${pluriel(n,'lune')}.`); son.crayon(); annonce(`Ligne ${(k/N|0)+1}, colonne ${k%N+1}`) }
+    async function conclure(){ libre=false; montrer(); M.tour(null); const [x,y]=compte(s.p); C.dire('compte',s.p.includes(0)?'Plus personne ne peut jouer.':'Le plateau est plein !'); await ctx.attendre(1500); ctx.fin({gagnant:x>y?0:x<y?1:null,remarque:x>y?'Il fait grand jour !':x<y?'La nuit l’emporte':'Crépuscule parfait !',titre:`${x} soleils, ${y} lunes`,oiseau:x>=y?'alouette':'chevechette'}) }
+    peindre(); if(!ctx.etat){C.dire('doigt',INVITE);ctx.apres(400,()=>M.dire('debut'))} ctx.apres(ctx.etat?150:420,tour);
+    return {s,jouerBien(){ if(!libre||occupe)return false; coup(reflechir(s.p,N,1,2,rng)); return true }};
+  }
+};

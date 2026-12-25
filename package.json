@@ -1,0 +1,13 @@
+{
+  "name": "buissonniere",
+  "private": true,
+  "type": "module",
+  "version": "2.3.2",
+  "description": "Buissonnière : petits jeux d'esprit au grand air (jeu Android)",
+  "scripts": {
+    "construire": "node outils/construire.mjs",
+    "jouer": "node outils/construire.mjs && node outils/serveur.mjs 8123",
+    "tester": "node outils/tester.mjs"
+  },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}

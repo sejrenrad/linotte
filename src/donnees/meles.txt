@@ -1,0 +1,46 @@
+Au jardin|arrosoir râteau brouette semis terreau tulipe potager haie limace compost bêche sécateur tuteur salade radis fraise rosier pelouse merle hérisson serre
+En forêt|chêne hêtre bouleau sapin fougère mousse clairière sentier champignon écureuil chevreuil sanglier gland souche lisière houx geai pinson châtaigne cerf ronce
+Au bord de la mer|vague marée falaise galet coquillage crabe dune phare écume algue mouette sable plage île digue goéland moule crevette horizon embrun port
+À la montagne|sommet glacier torrent refuge alpage marmotte chamois bouquetin edelweiss sapin cascade névé vallée aigle gentiane crête col neige randonnée pierrier ravin
+La rivière|truite libellule roseau moulin pont berge loutre castor gué barque saule courant source méandre héron galet écluse grenouille nénuphar brochet rive
+Les oiseaux du jardin|merle moineau mésange pinson verdier pie grive troglodyte sittelle étourneau tourterelle chardonneret bouvreuil accenteur geai rossignol pigeon roitelet
+Les oiseaux de l’eau|héron cygne canard grèbe cormoran mouette foulque sarcelle butor râle harle oie spatule ibis aigrette pélican flamant grue
+Les rapaces|aigle buse milan faucon épervier autour vautour busard gypaète hibou chouette effraie hulotte harfang circaète balbuzard serre
+Les arbres|chêne hêtre frêne érable tilleul bouleau platane peuplier saule orme charme noyer cèdre sapin mélèze if aulne olivier pin
+Les fleurs|rose tulipe lilas pivoine jonquille iris violette muguet bleuet coquelicot lavande jasmin dahlia pensée œillet camélia marguerite primevère lys
+Les fruits|pomme poire cerise fraise abricot pêche prune raisin figue melon myrtille groseille framboise mûre coing orange citron kiwi noix
+Les légumes|carotte poireau navet radis tomate courgette aubergine haricot épinard laitue oignon betterave céleri fenouil artichaut concombre panais chou pois
+Le panier à champignons|cèpe girolle morille bolet amanite pleurote lépiote russule coprin chanterelle truffe pied chapeau lamelle spore panier mousse sous-bois
+Les insectes|abeille fourmi libellule papillon coccinelle grillon cigale mouche guêpe bourdon moustique sauterelle scarabée hanneton punaise criquet mante luciole
+À la ferme|vache cochon poule canard mouton chèvre cheval âne étable grange tracteur foin fermier lait œuf coq dindon lapin pré
+Dans le ciel|nuage étoile lune soleil comète éclair orage aurore planète brume galaxie météore horizon zénith crépuscule azur constellation astre
+La météo|pluie neige grêle vent orage brouillard gel averse éclaircie tempête canicule givre nuage foudre bise bruine verglas baromètre
+Le printemps|bourgeon nid fleur avril mai mars giboulée hirondelle sève primevère jonquille agneau abeille semis muguet cerisier verdure éclosion
+L’été|plage soleil cigale moisson vacances glace sieste orage chaleur baignade juillet août tournesol hamac canicule lavande abricot sandale
+L’automne|feuille vendange champignon châtaigne octobre novembre brume raisin citrouille migration gland septembre écharpe noisette marron labour coing pluie
+L’hiver|neige givre glaçon bonnet écharpe luge décembre janvier février cheminée moufle sapin gel flocon soupe tisane congère igloo
+À l’école|cahier crayon gomme règle trousse tableau craie cartable stylo compas dictée encre pupitre récréation équerre lecture classe poésie
+À la cuisine|casserole poêle fouet louche farine beurre sucre four recette saladier passoire cuillère tablier marmite rouleau levure sel poivre
+Chez le boulanger|croissant baguette brioche tarte éclair chausson macaron madeleine farine levain miche pain flan meringue financier sablé galette fournil
+Le plateau de fromages|comté brie roquefort camembert reblochon cantal munster beaufort morbier livarot chèvre tomme maroilles salers bleu époisses vacherin
+En musique|violon piano flûte harpe guitare tambour mélodie rythme orchestre trompette refrain clarinette chorale gamme accord solfège opéra hautbois
+L’atelier du peintre|pinceau palette toile aquarelle chevalet gouache portrait paysage esquisse pigment fresque vernis cadre musée couleur fusain croquis atelier
+En voyage|valise train carte boussole gare billet avion bateau escale auberge route passeport guide horizon itinéraire sentier départ quai
+Les métiers|boulanger facteur menuisier jardinier médecin pompier berger libraire maçon coiffeur fleuriste tailleur forgeron potier vigneron luthier horloger
+La boîte à outils|marteau tournevis pince scie clou vis équerre rabot perceuse lime enclume maillet tenaille niveau burin clé râpe établi
+La maison|porte fenêtre escalier grenier cave toit cheminée salon balcon volet plancher couloir cuisine lampe rideau tapis armoire étagère
+Dans l’armoire|chemise pantalon robe jupe manteau gilet chaussette écharpe bonnet ceinture veste chapeau gant botte cravate pyjama tricot sabot
+Les couleurs|rouge bleu vert jaune orange violet indigo mauve pourpre turquoise beige ocre carmin azur émeraude lilas fuchsia sépia
+Dans la savane|lion girafe zèbre éléphant gazelle hyène guépard autruche rhinocéros buffle antilope léopard vautour gnou phacochère babouin crocodile
+Sous la mer|baleine dauphin requin pieuvre méduse phoque tortue sardine étoile hippocampe crabe homard anchois thon raie corail oursin morse
+Quand la nuit tombe|hibou chouette hérisson renard blaireau luciole fouine loir grillon papillon crapaud lérot martre effraie loup lune étoile silence
+Au fil des rivières de France|loire seine rhône garonne dordogne meuse rhin marne charente adour somme isère durance ardèche vilaine tarn lot allier
+Les villes de France|paris lyon nantes lille rennes dijon toulouse bordeaux strasbourg grenoble marseille nice brest angers rouen tours reims amiens metz limoges
+Les capitales|rome madrid lisbonne berlin vienne athènes dublin oslo stockholm helsinki varsovie budapest prague londres bruxelles tokyo ottawa lima quito
+Il était une fois|sorcière dragon prince château fée ogre lutin baguette potion royaume licorne carrosse citrouille loup géant grimoire sortilège couronne
+À la bibliothèque|page roman poème chapitre auteur lecteur libraire encre couverture reliure papier histoire conte fable préface signet dictionnaire recueil
+Le coffre à jeux|échecs dames domino puzzle marelle bille toupie carte dé osselet yoyo quille corde balle pion belote loto cubes
+De la tête aux pieds|main bras jambe épaule genou coude cheville oreille nez bouche cheveu doigt front menton pied dos cœur poignet
+Le temps qui passe|siècle année saison mois semaine jour heure minute seconde horloge calendrier sablier matin midi soir minuit hier demain
+Les herbes du potager|thym romarin basilic persil menthe sauge ciboulette laurier aneth estragon coriandre origan cerfeuil marjolaine verveine mélisse safran
+De la plume au bec|bec aile plume duvet patte queue serre nid œuf couvée chant envol gésier jabot poussin ramage becquée perchoir gazouillis

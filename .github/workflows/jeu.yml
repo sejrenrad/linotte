@@ -1,0 +1,100 @@
+# Vérifie le jeu, fabrique l'APK, et publie une version quand son numéro (android/AndroidManifest.xml) est nouveau.
+name: Jeu
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: "jeu-${{ github.ref }}", cancel-in-progress: "${{ github.event_name == 'pull_request' }}" }
+
+jobs:
+  verifier:
+    name: Essais (${{ matrix.nom }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { nom: contenus et sons, series: "moteurs;divers;sons" }
+          - { nom: parties, series: "parties 0/1" }
+          - { nom: au doigt 1, series: "doigt 0/2" }
+          - { nom: au doigt 2, series: "doigt 1/2" }
+          - { nom: reprise et mise en page, series: "reprise 0/1;ecrans 0/1" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - run: npm run construire
+      - name: Ouvrir le serveur et le navigateur
+        run: |
+          nohup node outils/serveur.mjs 8123 > /dev/null 2>&1 &
+          nohup google-chrome --headless=new --no-sandbox --remote-debugging-port=9333 --no-first-run --hide-scrollbars --mute-audio \
+            --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --disable-renderer-backgrounding \
+            --disable-backgrounding-occluded-windows --user-data-dir="$RUNNER_TEMP/chrome" about:blank > /dev/null 2>&1 &
+          curl -s --retry 30 --retry-delay 1 --retry-connrefused -o /dev/null http://127.0.0.1:9333/json/version
+          curl -s --retry 30 --retry-delay 1 --retry-connrefused -o /dev/null http://127.0.0.1:8123/
+      - name: Essayer
+        env: { SERIES: "${{ matrix.series }}", PATIENCE: "60000" }
+        run: |
+          rate=0; IFS=';' read -ra L <<< "$SERIES"
+          for s in "${L[@]}"; do node outils/tester.mjs $s || rate=1; done
+          exit $rate
+
+  construire:
+    name: Fabriquer l'APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs: { version: "${{ steps.version.outputs.version }}", signe: "${{ steps.cle.outputs.signe }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 17 }
+      - run: npm ci --no-audit --no-fund
+      - name: SDK Android
+        run: |
+          [ -d "$ANDROID_HOME/build-tools/34.0.0" ] && [ -d "$ANDROID_HOME/platforms/android-34" ] && exit 0
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;34.0.0" "platforms;android-34" > /dev/null
+      - id: version
+        run: echo "version=$(sed -n 's/.*android:versionName="\([^"]*\)".*/\1/p' android/AndroidManifest.xml)" >> "$GITHUB_OUTPUT"
+      # Sans la vraie clé (proposition venue d'ailleurs), build.sh en fabrique une provisoire : l'APK sert à essayer, jamais à publier.
+      - name: Clé de signature
+        id: cle
+        if: github.event_name != 'pull_request'
+        env: { CLE: "${{ secrets.CLE_SIGNATURE }}", MOT: "${{ secrets.CLE_MOT_DE_PASSE }}" }
+        run: |
+          if [ -z "$CLE" ] || [ -z "$MOT" ]; then echo "::warning::Secrets CLE_SIGNATURE et CLE_MOT_DE_PASSE absents : APK d'essai, rien ne sera publié."; exit 0; fi
+          mkdir -p android/cle; chmod 700 android/cle
+          printf '%s' "$CLE" | base64 -d > android/cle/buissonniere.jks; printf '%s' "$MOT" > android/cle/mot-de-passe.txt; chmod 600 android/cle/*
+          echo "signe=oui" >> "$GITHUB_OUTPUT"
+      - run: ./build.sh
+      - name: Oublier la clé
+        if: always()
+        run: rm -rf android/cle
+      # La même signature d'une version à l'autre, sinon Android refuse la mise à jour.
+      - name: Vérifier la signature
+        if: steps.cle.outputs.signe == 'oui'
+        run: |
+          "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --print-certs --min-sdk-version 24 Buissonniere.apk \
+            | grep -q 4af875c747ff7c25c569087ef4f85d03e3e3cbf7b4dce135d143f79149e7269b || { echo "::error::Ce n'est pas la clé habituelle."; exit 1; }
+      - uses: actions/upload-artifact@v7
+        with: { name: Buissonniere, path: Buissonniere.apk, if-no-files-found: error }
+
+  publier:
+    name: Mettre à disposition
+    needs: [verifier, construire]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.construire.outputs.signe == 'oui'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/download-artifact@v8
+        with: { name: Buissonniere }
+      - env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", V: "v${{ needs.construire.outputs.version }}" }
+        run: |
+          if gh release view "$V" > /dev/null 2>&1; then echo "::notice::$V est déjà publiée. Augmente versionCode et versionName pour en publier une autre."; exit 0; fi
+          sha256sum Buissonniere.apk | tee Buissonniere.apk.sha256
+          gh release create "$V" Buissonniere.apk Buissonniere.apk.sha256 --target "$GITHUB_SHA" --title "Buissonnière ${V#v}" --generate-notes \
+            --notes "Télécharge **Buissonniere.apk** sur ton téléphone (Android 7 ou plus récent) et ouvre-le. S'installe par-dessus la version précédente : réglages et parties sont gardés."

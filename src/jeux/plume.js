@@ -1,0 +1,42 @@
+import './plume.css';
+import {h,image,anime,sprite,svg} from '../noyau/dom.js'; import {son} from '../noyau/son.js'; import {piocher,lire,ecrire} from '../noyau/memoire.js'; import {OISEAUX,OISEAU} from '../donnees/oiseaux.js'; import {LOUPES,PROCHES} from '../donnees/loupes.js'; import {PLUMES} from '../donnees/plumes.js'; import {quizOiseaux,demoQuiz} from '../noyau/quizoiseaux.js'; import {voisins} from '../noyau/portraits.js';
+const MANCHE=()=>svg('<path d="M8 8 52 52" stroke="#5A3412" stroke-width="15" stroke-linecap="round"/><path d="M9 7 50 48" stroke="#A5703A" stroke-width="5" stroke-linecap="round"/><path d="M2 2 11 11" stroke="#C9A24B" stroke-width="11" stroke-linecap="round"/>','0 0 60 60','manche-pl');
+// La loupe posée sur une planche : on ne voit qu'un détail du plumage. Reculer agrandit le champ.
+function loupe(q){ const [x,y,r]=LOUPES[q.id][q.v||0], img=h('img',{src:image(q.id),alt:'Détail de plumage vu à la loupe',draggable:'false'}), repere=h('i.repere-pl'), verre=h('div.verre-pl',img,repere), el=h('div.loupe-pl',verre,MANCHE(),h('span.dit-pl',h('i'),'le détail vu à la loupe')); let recul=1,ouvert=false;
+  const cadrer=()=>{ const H=el.clientHeight,W=el.clientWidth; if(!H)return; const D=Math.min(H-18,W/1.46,300); el.style.setProperty('--d',D+'px'); el.style.setProperty('--dx',(ouvert?0:Math.round(-D*.2))+'px'); if(ouvert){const a=(img.naturalWidth/img.naturalHeight)||1,l=Math.min(W-28,(H-56)*a); Object.assign(verre.style,{width:Math.min(W-4,l+24)+'px',height:Math.min(H-30,l/a+20)+'px',borderRadius:'14px'}); Object.assign(img.style,{width:l+'px',transform:'translate(-50%,-50%)'}); const d=2*Math.min(.5,r*recul)*l; Object.assign(repere.style,{width:d+'px',height:d+'px',left:`calc(50% + ${(x-.5)*l-d/2}px)`,top:`calc(50% + ${(y-.5)*l/a-d/2}px)`})} else {Object.assign(verre.style,{width:D+'px',height:D+'px',borderRadius:'50%'}); const rr=Math.min(.5,r*recul); Object.assign(img.style,{width:D/2/rr+'px',transform:`translate(${-x*100}%,${-y*100}%)`})} el.classList.toggle('ouverte',ouvert) };
+  const obs=new ResizeObserver(cadrer);
+  return {el,pose(){cadrer();obs.observe(el);img.addEventListener('load',cadrer);requestAnimationFrame(()=>el.classList.add('vive'))},ranger(){obs.disconnect()},
+    indices:[{icone:'indice',nom:'Indice',f(b,dire){ if(ouvert||recul>=2.4)return; recul*=1.42; cadrer(); son.carte(); dire('La loupe *recule* : tu vois un peu plus de plumage.'); if(recul>=2.4)b.disabled=true }}], reveler(){ouvert=true;cadrer()} } }
+// Une vraie plume, scotchée dans l'herbier : couchée en biais pour être la plus grande possible, les petites un peu réduites.
+const TAILLES=['','Taille : petite','Taille : moyenne','Taille : grande'], LIEU={jardin:'Trouvée dans un jardin',champs:'Trouvée dans un champ',foret:'Trouvée dans un bois',nuit:'Son oiseau sort la nuit',eau:'Trouvée au bord de l’eau',mer:'Trouvée sur une plage',montagne:'Trouvée en montagne'};
+export function feuillePlume(p){ const img=h('img.vraie-pl',{src:`img/plumes/${p.f}.webp`,alt:'',draggable:'false'}), ruban=h('i.ruban'), etq=h('span.etq-pl',TAILLES[p.s]), el=h('div.herbier-pl',{class:p.c?'ardoise-pl':''},img,ruban,h('span.pied-pl',etq)); let part=1;
+  const poser=()=>{ const W=el.clientWidth*part,H=el.clientHeight-40; if(H<20||!img.naturalWidth)return; const b=img.naturalWidth/img.naturalHeight; let L=0,g=0; for(let d=0;d<=78;d+=2){const r=d*Math.PI/180,l=Math.min((W-26)/(Math.sin(r)+b*Math.cos(r)),(H-18)/(Math.cos(r)+b*Math.sin(r)));if(l>L){L=l;g=d}}
+    L*=[0,.84,.94,1][p.s]; const r=g*Math.PI/180,x=W/2,y=H/2+4,d=L*.41; Object.assign(img.style,{left:x+'px',top:y+'px',width:L*b+'px',height:L+'px',transform:`translate(-50%,-50%) rotate(${g}deg)`}); Object.assign(ruban.style,{left:x-Math.sin(r)*d+'px',top:y+Math.cos(r)*d+'px',transform:`translate(-50%,-50%) rotate(${g-4}deg)`}) };
+  const obs=new ResizeObserver(poser); obs.observe(el); img.addEventListener('load',poser);
+  return {el,etq,poser,partager(x){part=x;poser()},ranger(){obs.disconnect()}} }
+function herbier(q){ const p=PLUMES[q.id][q.f||0], F=feuillePlume(p), {el,etq}=F; let ouvert=false,vu=p.t?0:1; el.firstChild.alt='Plume trouvée';
+  return {el,pose(){F.poser();requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('vive-pl')))},ranger:F.ranger,
+    // Premier indice : la place de la plume sur l'oiseau, si on la connaît. Second : l'endroit où l'on croise l'oiseau.
+    indices:[{icone:'indice',nom:'Indice',f(b,dire){ if(ouvert||vu>1)return; son.crayon(); if(!vu++)dire(`C’est une plume *${p.t.slice(5).trim()}*.`); else {dire(`*${LIEU[OISEAU[q.id].milieu]}.*`);b.disabled=true} }}],
+    reveler(){ ouvert=true; const o=sprite(q.id,{petit:false}); el.append(o); F.partager(.5); anime(o,[{opacity:0,transform:'translateX(30px)'},{opacity:1,transform:'none'}],420) }} }
+export default {
+  enjeu:court=>court?'Quatre plumes :\nqui en reconnaît le plus gagne.':'Huit plumes, les mêmes pour vous deux.\nQui en reconnaît le plus gagne.',
+  resume:'Regarde la plume, puis touche l’oiseau qui l’a perdue.',
+  demo:d=>demoQuiz(d,{el:h('div.demo-pl',h('img',{src:'img/plumes/'+PLUMES.huppe[0].f+'.webp',alt:'',draggable:'false'}),h('i.ruban')),x:92,y:95,l:140,t:150,ids:['effraie','huppe','bouvreuil','loriot'],bon:1,fond:'#F6E8CC',async avant(e){ await d.anime(e.firstChild,[{transform:'rotate(16deg)'},{transform:'rotate(24deg)'},{transform:'rotate(16deg)'}],900) }}),
+  regle:['Regarde les couleurs, les rayures, les taches, puis choisis l’oiseau à qui elles appartiennent.','L’indice dit où l’on a trouvé la plume. Aux autres niveaux, il y a aussi des détails de plumage vus à la loupe : là, l’indice la fait reculer.','En solo, une plume mal attribuée revient à la fin, une fois l’explication lue. Dans la nature, on admire les plumes et on les laisse sur place : beaucoup d’espèces sont protégées, leurs plumes aussi.'],
+  niveaux:[{id:'divers',nom:'Facile',mot:'oiseaux variés',dit:'De vraies plumes, et quatre oiseaux très différents.'},{id:'voisins',nom:'Difficile',mot:'des sosies',dit:'Des oiseaux qui se ressemblent, et des plumages vus à la loupe.'},{id:'noms',nom:'Noms seuls',mot:'noms sans image',dit:'Des plumes, des plumages, et des réponses sans image.'}],
+  jouer(ctx){
+    const {rng}=ctx, T=ctx.court?4:8, noms=ctx.niveau==='noms', max=ctx.niveau==='divers'?2:3;
+    return quizOiseaux(ctx,{images:!noms,suivant:'Plume suivante',question:(q,encore)=>q.g==='vraie'?['plume','*À qui est cette plume ?* Touche l’oiseau.']:['oeil',encore?'*À qui est ce plumage ?* Touche l’oiseau.':'*Un détail vu à la loupe :* à quel oiseau est ce plumage ?'],
+      tirer(){ // La toute première plume est la plus belle : la bleue du geai.
+        const debut=ctx.niveau==='divers'&&!lire('plume.debut',0), dAbord=L=>debut?['geai',...L.filter(x=>x!=='geai')].slice(0,L.length):L, vraies=Object.keys(PLUMES).filter(id=>OISEAU[id].niv<=max), nv=Math.min(ctx.niveau==='divers'?T:Math.round(T*.63),vraies.length), A=dAbord(piocher('plume.vraies',vraies,nv,rng)), B=piocher('plume.loupe',OISEAUX.filter(o=>o.niv<=max&&!A.includes(o.id)).map(o=>o.id),T-nv,rng);
+        // Les trois autres oiseaux : ressemblants ou non, mais jamais un oiseau dont une plume pourrait être celle-là.
+        const semblables=id=>PROCHES[id].split(' ').slice(0,8), autres=(id,p)=>{ const non=new Set(p?(p.x||'').split(' '):[]);
+          // Facile : jamais deux oiseaux qui se ressemblent.
+          if(ctx.niveau==='divers')semblables(id).forEach(x=>non.add(x)); const R=ctx.niveau==='voisins'?rng.tirer(PROCHES[id].split(' ').filter(x=>!non.has(x)).slice(0,6),3):[]; for(const x of voisins(rng,id,60,{niv:max}))if(R.length<3&&!non.has(x)&&!R.includes(x)){R.push(x);if(ctx.niveau==='divers')semblables(x).forEach(y=>non.add(y))} return R };
+        const S=rng.melange([...A.map(id=>({id,g:'vraie',f:debut&&id==='geai'?0:rng.entier(0,PLUMES[id].length-1)})),...B.map(id=>({id,g:'loupe',v:rng.entier(0,LOUPES[id].length-1)}))]).map(q=>({...q,ids:rng.melange([q.id,...autres(q.id,q.g==='vraie'&&PLUMES[q.id][q.f])])})), k=S.findIndex(q=>debut?q.id==='geai':q.g==='vraie'); if(k>0)[S[0],S[k]]=[S[k],S[0]]; ecrire('plume.debut',1); return S },
+      scene:q=>q.g==='vraie'?herbier(q):loupe(q),
+      explique:q=>q.g==='vraie'&&PLUMES[q.id][q.f||0].d?PLUMES[q.id][q.f||0].d:OISEAU[q.id].texte,
+      proba:f=>[.5,.72,.9][f]-(noms?.1:0), fin:(p,T)=>({remarque:p>=T*.8?'Quel œil !':p>=T*.5?'Bien observé !':'Tout est reconnu !'}) });
+  }
+};

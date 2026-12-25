@@ -1,0 +1,933 @@
+# 5
+Un cœur
+.r.r.
+rrrrr
+rrrrr
+.rrr.
+..r..
+Une maison
+..r..
+.rrr.
+rrrrr
+.mnm.
+.mnm.
+Un arbre
+.vvv.
+vvvvv
+vvvvv
+..n..
+..n..
+Un champignon
+.rrr.
+rrwrr
+rrrrr
+..w..
+.www.
+Une fleur
+.p.p.
+ppjpp
+.ppp.
+..v..
+.vv..
+Un poisson
+b.bb.
+bbbkb
+bbbbb
+bbbb.
+b.bb.
+Un bateau
+.w...
+.ww..
+.www.
+nnnnn
+.nnn.
+Une étoile
+..j..
+jjjjj
+.jjj.
+jj.jj
+j...j
+Un papillon
+uu.uu
+uuuuu
+.uku.
+uuuuu
+uu.uu
+Une clé
+jjj..
+j.j..
+jjjjj
+...jj
+....j
+Une tasse
+.....
+bbbb.
+bbbbb
+bbbbb
+.bb..
+Un parapluie
+..r..
+.rrr.
+rrrrr
+..n..
+.nn..
+Un chat
+k...k
+kkkkk
+kjkjk
+kkkkk
+.kkkk
+Une note
+..kkk
+..k.k
+..k.k
+kkk.k
+kk.kk
+Une lune
+.jjj.
+jj...
+jj...
+jj...
+.jjj.
+Un sapin
+..v..
+.vvv.
+..v..
+vvvvv
+..n..
+Un canard
+.jj..
+ojj..
+.jj.j
+.jjjj
+.jjj.
+Une pomme
+..nv.
+.rnr.
+rwrrr
+rrrrr
+.rrr.
+Un œuf à la coque
+.www.
+wwjww
+wwwww
+.aaa.
+.aaa.
+Un drapeau
+nrrr.
+nrrrr
+nrrr.
+n....
+n....
+Une cerise
+...v.
+..vvv
+.v.v.
+rr.rr
+rr.rr
+Un nuage
+.....
+.aa..
+aaaaa
+aaaaa
+.b.b.
+Un oiseau
+.bb..
+obb.b
+.bbbb
+.bbb.
+..o..
+Une tulipe
+r.r.r
+rrrrr
+.rrr.
+..v..
+vvv..
+Un escargot
+.nnn.
+nn.nn
+nnnnn
+.nn.m
+mmmmm
+Une abeille
+.a.a.
+.aaa.
+jkjkk
+jkjkk
+.jkj.
+Une lampe
+.jjj.
+.jjj.
+jjjjj
+..n..
+.nnn.
+Un sablier
+nnnnn
+.jjj.
+..j..
+.jjj.
+nnnnn
+Un cadeau
+rr.rr
+.rrr.
+jjrjj
+jjrjj
+jjrjj
+Une feuille
+..vvv
+.vvcv
+vvcvv
+.cvv.
+cc...
+Une fusée
+..r..
+.www.
+.wbw.
+rwwwr
+r.j.r
+Une couronne
+j.j.j
+jjjjj
+jrjbj
+jjjjj
+.....
+Un cactus
+..v..
+v.v.v
+vvvvv
+..v..
+.mmm.
+Un seau
+.ggg.
+g...g
+bbbbb
+.bbb.
+.bbb.
+Un crabe
+r...r
+r...r
+rrrrr
+rkrkr
+r...r
+# 8
+Un rouge-gorge
+..nnn...
+.nnknn..
+nnoonn..
+.oooonn.
+.ooownnn
+..wwwnnn
+...ww..n
+...n.n..
+Un canard
+..vv....
+.vkvv...
+oovvv...
+..ww....
+.mmmm..n
+mmggmmnn
+mmmggmm.
+.mmmmm..
+Un hibou
+nn....nn
+nnnnnnnn
+njjnnjjn
+njknnkjn
+nnnoonnn
+mnmnnmnm
+.mnmmnm.
+..o..o..
+Un papillon
+uu....uu
+upu..upu
+uppkkppu
+.upkkpu.
+..ukku..
+.jjkkjj.
+jjj..jjj
+.jj..jj.
+Un escargot
+..nnnn..
+.nmmmmn.
+nmnnnnmn
+nmnmmnmn
+nmmmnnmn
+.nnnnmn.
+.jjjnn.j
+jjjjjjjj
+Un champignon
+..rrrr..
+.rrwwrr.
+rrrwwrrr
+rwrrrrwr
+rrrrrrrr
+..wwww..
+..wwww..
+.vwwwwv.
+Une tulipe
+rr.rr.rr
+rr.rr.rr
+rrrrrrrr
+rrrrrrrr
+.rrrrrr.
+..rrrr..
+.v.vv.v.
+.vvvvvv.
+Un sapin
+...vv...
+..vvvv..
+.vvvvvv.
+..vrvv..
+.vvvvjv.
+vvjvvvvv
+...nn...
+...nn...
+Une maison
+.....nn.
+..rrrnn.
+.rrrrrr.
+rrrrrrrr
+.mmmmmm.
+.mbmmnm.
+.mbmmnm.
+.mmmmnm.
+Un poisson
+...oo...
+..oooo.o
+.oowwooo
+okowwoo.
+ooowwoo.
+.oowwooo
+..oooo.o
+...oo...
+Un chat
+k.....k.
+kk...kk.
+kkkkkkk.
+kjkkkjk.
+kkkpkkk.
+.kkkkk.k
+.kkkkk.k
+.kkkkkkk
+Une pomme
+....n...
+...nvv..
+.rr.rr..
+rrrrrrrr
+rwrrrrrr
+rrrrrrrr
+.rrrrrr.
+..rr.rr.
+Un gland
+....n...
+..nnnn..
+.nnmnnn.
+nnmnnmnn
+.jjjjjj.
+.jwjjjj.
+..jjjj..
+...jj...
+Une feuille de chêne
+...vv...
+.vvcvv..
+..vcv...
+.vvcvvv.
+vvvcvvv.
+..vcvv..
+...c....
+...cc...
+Une coccinelle
+.k....k.
+..kkkk..
+.rrkkrr.
+rkrkkrkr
+rrrkkrrr
+rrkkkkrr
+.rrkkrr.
+..rrrr..
+Un soleil
+...jj...
+.j.jj.j.
+..oooo..
+jjoooojj
+jjoooojj
+..oooo..
+.j.jj.j.
+...jj...
+Un nuage de pluie
+..aaa...
+.aaaaaa.
+aaaaaaaa
+aaaaaaaa
+.aaaaaa.
+.b..b..b
+b..b..b.
+.b..b..b
+Un voilier
+...n....
+...nw...
+.r.nww..
+rr.nwww.
+rr.nwwww
+...n....
+nnnnnnnn
+.nnnnnn.
+Une cloche
+...jj...
+..jjjj..
+.jjjjjj.
+.jwjjjj.
+.jwjjjj.
+.jjjjjj.
+jjjjjjjj
+...nn...
+Une étoile
+...jj...
+...jj...
+jjjjjjjj
+.jjjjjj.
+..jjjj..
+.jjjjjj.
+.jj..jj.
+jj....jj
+Un cœur
+.rr..rr.
+rrrrrrrr
+rwrrrrrr
+rrrrrrrr
+.rrrrrr.
+..rrrr..
+...rr...
+........
+Deux cerises
+....vvv.
+...vvvv.
+..v.v...
+.v...v..
+rrr.rrrr
+rwr.rwrr
+rrr.rrrr
+.r...rr.
+Une tasse fumante
+..g..g..
+...g..g.
+..g..g..
+bbbbbb..
+bwwbbbbb
+bbbbbb.b
+bbbbbbbb
+.bbbb...
+Une baleine
+.a.a....
+..a.....
+.bbbb..b
+bbbbbbbb
+bkbbbbbb
+bbbbbbb.
+wwwwwb..
+.www....
+Un renard
+o......o
+oo....oo
+oooooooo
+okoooko.
+ooooooo.
+wwookoww
+.wwkkww.
+...ww...
+Un hérisson
+..n.n.n.
+.nnnnnn.
+nnnnnnnn
+nnnnnnnn
+mmnnnnnn
+mkmmnnnn
+kmmmmmn.
+..m..m..
+Une grenouille
+.cc..cc.
+cwkcckwc
+cccccccc
+ccccccc.
+crrrrrrc
+.cccccc.
+cc.cc.cc
+cc.cc.cc
+Un poussin
+..jjjj..
+.jjjjjj.
+.jkjjkj.
+.jjoojj.
+jjjjjjjj
+jjjjjjjj
+.jjjjjj.
+..o..o..
+Une montgolfière
+..rrrr..
+.rwrrwr.
+rrwrrwrr
+rrwrrwrr
+.rwrrwr.
+..n..n..
+..nnnn..
+..nnnn..
+Un arrosoir
+..bbb...
+.b...b..
+.b...b.b
+bbbbbbbb
+bbbbbbb.
+bbbbb...
+bbbbb...
+bbbbb...
+Une fraise
+..v.vv..
+.vvvvvv.
+rrvvvvrr
+rrrvvrrr
+rjrrrjrr
+.rrjrrr.
+.rjrrjr.
+...rr...
+Une clé
+.jjj....
+jj.jj...
+j...j...
+jj.jjjjj
+.jjj.j.j
+.....j.j
+........
+........
+Une plume
+.....bbb
+...bbbb.
+..bbwbb.
+.bbwbb..
+bbwbbb..
+.wbbb...
+w.......
+w.......
+Un parapluie
+...n....
+..uuuu..
+.uuuuuu.
+uuuuuuuu
+u.un.u.u
+...n....
+.n.n....
+.nnn....
+Un cactus
+...vv...
+...vv.v.
+v..vv.v.
+v..vvvv.
+vvvvv...
+...vv...
+.mmmmmm.
+..mmmm..
+Un nid
+........
+.a.aa.a.
+aaaaaaaa
+aaaaaaaa
+nmnmnmnm
+.nmnmnm.
+..nmnm..
+........
+# 10
+Un rouge-gorge
+...nnnn...
+..nnnnnn..
+knnknnnnn.
+noooonnnn.
+.oooonnnnn
+.oooonnnnn
+.wooownnnn
+..wwwwnnnn
+....nn..nn
+....n.n..n
+Un cygne
+..www.....
+.wwkww....
+oo..ww....
+....ww....
+...ww..www
+..ww.wwwww
+.wwwwwwwww
+.wwwwwwwww
+..wwwwwww.
+aaaaaaaaaa
+Un hibou
+n........n
+nnn....nnn
+nnnnnnnnnn
+nwwwnnwwwn
+nwkwnnwkwn
+nwwwoowwwn
+nnnnoonnnn
+mnmnmmnmnm
+.mnmnnmnm.
+mmoommoomm
+Un coq
+...rr.....
+..rrr...v.
+..wkw..vvv
+.oww..vvbv
+..rwwwwvb.
+..wwwwwwb.
+..wwwwww..
+...wwww...
+....oo....
+...oo.oo..
+Un canard
+..vvv.....
+.vvkvv....
+oovvvv....
+oo.vvv....
+...www....
+..mmmmm..n
+.mmgggmmnn
+.mgggggmm.
+.mmgggmmm.
+..mmmmmm..
+Un pic vert
+..rrr...nn
+.rrkr...nn
+gg.rcc..nn
+...cccc.nn
+...ccvccnn
+...cvvvcnn
+....vvvcnn
+.....vvvnn
+......vvnn
+.......vnn
+Un héron
+...ggkk...
+jjgkgg....
+....gg....
+....gg....
+...gg.....
+..gggggg..
+..ggaaaagg
+...ggaaagg
+.....j....
+.....jj...
+Un écureuil
+.nn.......
+nnnn..o.o.
+nnnnn.ooo.
+.nnnn.okoo
+..nnn.oooo
+.nnnnooow.
+nnnnooomm.
+nnnooowwm.
+.nnooooww.
+..nnoooo..
+Un papillon
+bb......bb
+bbbb..bbbb
+baabkkbaab
+baabkkbaab
+bbbbkkbbbb
+.bbbkkbbb.
+..aakkaa..
+.aaakkaaa.
+.aja..aja.
+..a....a..
+Un hérisson
+...n.n.n..
+..nnnnnnn.
+..nnnnnnnn
+nnnnnnnnnn
+nnnnnnnnnn
+mmnnnnnnnn
+mkmmnnnnnn
+kmmmmmmnn.
+.mmmmmmm..
+..mm..mm..
+Une tortue
+...vvvv...
+..vcvvcv..
+.vvvccvvv.
+.vcvvvvcv.
+vvvvccvvvv
+ccccccccc.
+ckcc..cc..
+ccc...cc..
+.cc...cc..
+..........
+Un escargot
+...nnnn...
+..nmmmmn..
+.nmnnnnmn.
+.nmnmmnmn.
+.nmnnmnmnj
+.nmmmmnmnj
+..nnnnmn.j
+.jjjnnn.jj
+jjjjjjjjjj
+.jjjjjjjj.
+Un renard
+oo.......o
+oo......oo
+owoooooowo
+oooooooooo
+ooookkoooo
+okkoooookk
+wwwoooowww
+.wwwoowww.
+..wwkkww..
+....kk....
+Une libellule
+aaa.kk.aaa
+.aaakkaaa.
+...akka...
+.aaakkaaa.
+aaa.kk.aaa
+....bb....
+....bb....
+....bb....
+....bb....
+....bb....
+Un tournesol
+...j..j...
+..jjjjjj..
+.jjnnnnjj.
+..jnnnnj..
+.jjnnnnjj.
+..jjjjjj..
+...j.vj...
+.vv..v.vv.
+..vvvvvv..
+....vv....
+Un parapluie
+....n.....
+...rrrr...
+.rrrrrrrr.
+rrrrrrrrrr
+rrrrrrrrrr
+rr.rn.r..r
+....n.....
+....n.....
+..n.n.....
+..nnn.....
+Un phare
+...rrrr...
+...rjjr...
+..kkkkkk..
+...wwww...
+...rrrr...
+...wwww...
+..rrrrrr..
+..wwwwww..
+..rrrrrr..
+nnnnnnnnnn
+Une montgolfière
+...rrrr...
+..rrjjrr..
+.rrrjjrrr.
+.rrrjjrrr.
+.rrrjjrrr.
+..rrjjrr..
+...rjjr...
+...n..n...
+...nnnn...
+...nnnn...
+Une théière
+....u.....
+...uuuu...
+..uuuuuu..
+u.uuuuuuuu
+uuuuwwuu.u
+.uuuwwuu.u
+..uuuuuuuu
+..uuuuuu..
+...uuuu...
+..uuuuuu..
+Un pommier
+...vvvv...
+.vvvvvvvv.
+vvrvvvvrvv
+vvvvvrvvvv
+vrvvvvvvrv
+.vvvrvvvv.
+...vnnv...
+....nn....
+....nn....
+.vvvnnvvv.
+Un moulin
+w...ww...w
+.ww.ww.ww.
+..wwwwww..
+...wkkw...
+..wwwwww..
+.wwrrrrww.
+w..rrrr.ww
+..rrrrrr..
+..rrnnrr..
+..rrnnrr..
+Un sapin de Noël
+....jj....
+....vv....
+...vvvv...
+..vvrvvv..
+...vvvv...
+..vvvvjv..
+.vrvvvvvv.
+vvvvbvvrvv
+....nn....
+...nnnn...
+Une fraise
+....vv....
+..vvvvvv..
+.rvvvvvvr.
+rrrvrrvrrr
+rrjrrrrjrr
+rrrrjrrrrr
+.rjrrrrjr.
+..rrrjrr..
+...rrrr...
+....rr....
+Une poire
+......nn..
+.....n....
+...cccc...
+...ccwc...
+..ccccwc..
+.ccccccwc.
+.cccccccc.
+.cccccccc.
+.cccccccc.
+..cccccc..
+Un sac à dos
+...nnnn...
+...n..n...
+.oooooooo.
+oooooooooo
+oomoooomoo
+nnnnnnnnnn
+ooojjjjooo
+ooojjjjooo
+oooooooooo
+.oooooooo.
+Un voilier
+.....n....
+....wnr...
+...wwnrr..
+..wwwnrrr.
+.wwwwnrrrr
+wwwwwnrrrr
+.....n....
+nnnnnnnnnn
+.nnnnnnnn.
+aaaaaaaaaa
+Une grappe de raisin
+.....n....
+...nnnvv..
+.uu.uuvvv.
+uuuuuuuvv.
+uwuuwuuu..
+.uuuuuuu..
+.uuwuuu...
+..uuuu....
+..uwuu....
+...u......
+Un chat assis
+k...k.....
+kkkkk.....
+kjkjk.....
+kkpkk.....
+.kkkk...k.
+.kkkkkk..k
+.kkkkkkk.k
+.kkkkkkk.k
+.kk.kkkkkk
+.kk.kkkkk.
+Un coquelicot
+..rrr.rr..
+.rrrrrrrr.
+rrrrkkrrrr
+rrrkkkkrrr
+.rrrkkrrr.
+..rrrrrr..
+....v.....
+.vv.v.....
+..vvv.vv..
+....vvv...
+Une abeille
+...aa.aa..
+..aaaaaa..
+..aaaaaa..
+...aaaa...
+.jkjjkkjj.
+jjkkjjkkjj
+jkkkjjkkjj
+jjkkjjkkjj
+.jkjjkkjj.
+..........
+Un nid
+..........
+...aa.aa..
+.aaaaaaaa.
+.abaabaaa.
+naaaaaaaan
+nmnmmnmnmn
+.nmnnmnmn.
+.mnmnnmnm.
+..nmnmnm..
+..........
+Une baleine
+..a.a.....
+...a......
+...a.....b
+.bbbbb.bbb
+bbbbbbb.b.
+bbbbbbbbb.
+bkbbbbbbb.
+wwwbbbbbb.
+wwwwwbbb..
+.wwwww....
+Une bougie
+.....j....
+....jj....
+....joj...
+....oj....
+.....k....
+...wwww...
+...wwww...
+...wwww.n.
+..nwwwwn.n
+.nnnnnnnn.
+Un arc-en-ciel
+...rrrr...
+.rroooorr.
+.rojjjjor.
+rojccccjor
+rojcaacjor
+rojca.cjor
+rojca.cjor
+wwww..wwww
+wwww..wwww
+.ww....ww.
+Une horloge
+....nn....
+...nnnn...
+..nnnnnn..
+.nnwwwwnn.
+.nwwkwwwn.
+.nwwkkwwn.
+.nnwwwwnn.
+..nnnnnn..
+...nj.n...
+...jjj....
+Un violon
+....kk....
+....kk....
+....nn....
+...onno...
+..oonnoo..
+...onno...
+..oonnoo..
+.oookkooo.
+.oooonooo.
+..oooooo..

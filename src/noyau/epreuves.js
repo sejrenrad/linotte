@@ -1,0 +1,31 @@
+// Petites épreuves à quatre réponses, communes à la Leçon de choses et au Jeu de l'oie.
+import '../jeux/epreuves.css';
+import {h,sprite,sansAccent,borner} from './dom.js'; import {ico} from './icones.js'; import {tete} from './ui.js'; import {empreinte} from './alea.js'; import {piocher} from './memoire.js'; import {OISEAUX,OISEAU,le} from '../donnees/oiseaux.js';
+import QN from '../donnees/questions-nature.txt'; import QC from '../donnees/questions-culture.txt'; import QS from '../donnees/questions-science.txt'; import IN from '../donnees/intrus.txt';
+const lignes=t=>t.trim().split('\n').map(l=>l.split('|'));
+export const QUESTIONS=[QN,QC,QS].flatMap(lignes).map(([c,q,...r])=>({id:empreinte(q).toString(36),cat:c[0],niv:+c[1],q,r:r.slice(0,4),e:r[4]}));
+export const QUESTION=Object.fromEntries(QUESTIONS.map(x=>[x.id,x])); export const INTRUS=lignes(IN).map(([a,b,c,x,e])=>({id:empreinte(a+x).toString(36),r:[x,a,b,c],e}));
+export const SUJETS={O:'Oiseaux',N:'Nature',G:'Géographie',H:'Histoire',A:'Arts et lettres',S:'Sciences',L:'Langue'};
+const MOTS='hirondelle coquelicot libellule champignon grenouille écureuil papillon tournesol châtaigne noisetier marguerite hérisson coccinelle sauterelle fougère clairière framboise myrtille chrysalide nénuphar pâquerette rossignol moustique alouette cigogne tourterelle chevreuil sanglier salamandre escargot araignée églantine jonquille primevère lavande bruyère ruisseau cascade tempête brouillard horizon boussole lanterne sentier plumage migration bouvreuil troglodyte chardonneret coquillage arrosoir printemps tonnerre bourgeon'.split(' ');
+const melanger=(rng,r)=>{const o=rng.melange([0,1,2,3]);return {options:o.map(i=>r[i]),ok:o.indexOf(0)}};
+export const deQuestion=(rng,id)=>{const x=QUESTION[id];return {type:'quiz',id,niv:x.niv,cat:x.cat,titre:SUJETS[x.cat],q:x.q,e:x.e,...melanger(rng,x.r)}};
+export function portrait(rng,id){ const o=OISEAU[id||piocher('portrait',OISEAUX.filter(o=>o.niv<=2).map(o=>o.id),1,rng)[0]]; const pres=OISEAUX.filter(x=>x.id!==o.id&&x.niv<=2&&(x.milieu===o.milieu||Math.abs(x.cm-o.cm)<o.cm*.35)); return {type:'portrait',id:o.id,niv:o.niv,cat:'O',titre:'Portrait',q:'Quel est cet oiseau ?',img:o.id,e:o.texte,...melanger(rng,[o.nom,...rng.tirer(pres,3).map(x=>x.nom)])} }
+export function intrus(rng){ const id=piocher('intrus',INTRUS.map(x=>x.id),1,rng)[0], x=INTRUS.find(x=>x.id===id); return {type:'intrus',id:x.id,niv:1,titre:'L’intrus',q:'Lequel n’a rien à faire là ?',e:x.e,...melanger(rng,x.r)} }
+const leurres=(rng,n,pas)=>{const S=new Set();let t=0;while(S.size<3&&t++<200){const d=rng.un(pas);const v=n+(rng.chance(.5)?d:-d);if(v>0&&v!==n)S.add(v)}let k=1;while(S.size<3){if(n+k!==n)S.add(n+k);k++}return [...S]};
+const P=(n,s)=>`${['zéro','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix'][n]} ${s}`, Maj=s=>s.charAt(0).toUpperCase()+s.slice(1);
+export function calcul(rng){ let q,n,pas=[1,2,3,10],e; switch(rng.entier(0,7)){
+  case 0:case 1:{const a=rng.entier(6,9),b=rng.entier(4,9);n=a*b;q=`${a} × ${b} = ?`;pas=[a,b,1,2,10];e=`${a} × ${b} = ${n}`;break}
+  case 2:{const a=rng.entier(18,69),b=rng.entier(13,29);n=a+b;q=`${a} + ${b} = ?`;pas=[1,2,10,9];e=`${a} + ${b} = ${n}`;break}
+  case 3:{const a=rng.entier(52,98),b=rng.entier(14,39);n=a-b;q=`${a} − ${b} = ?`;pas=[1,2,10,9];e=`${a} − ${b} = ${n}`;break}
+  case 4:{n=rng.entier(16,49);q=`La moitié de ${n*2}`;pas=[1,2,5,10];e=`${n} et ${n} font ${n*2}`;break}
+  case 5:{const a=rng.entier(2,5),b=rng.entier(2,4);n=a*2+b*4;const [x,y]=[rng.un(['merles','mésanges','pinsons','canards']),rng.un(['hérissons','écureuils','renards','lapins'])];q=`${Maj(P(a,x))} et ${P(b,y)}. Combien de pattes ?`;pas=[2,4,1,6];e=`${a} × 2 et ${b} × 4 : ${n} pattes`;break}
+  case 6:{const a=rng.entier(3,6),b=rng.entier(4,9);n=a*b;q=`${Maj(P(a,'nids'))} de ${b} œufs chacun. Combien d’œufs ?`;pas=[a,b,1,2];e=`${a} × ${b} = ${n}`;break}
+  default:{const a=rng.entier(2,7),d=rng.entier(3,8);n=a+4*d;q=`${a}, ${a+d}, ${a+2*d}, ${a+3*d}… et après ?`;pas=[1,2,d,3];e=`On ajoute ${d} à chaque fois : ${n}`} }
+  return {type:'calcul',id:q,niv:1,titre:'Calcul de tête',q,e:e+'.',...melanger(rng,[n,...leurres(rng,n,pas)].map(String))} }
+// existe : fonction du dictionnaire, pour écarter les lettres qui donneraient un autre mot
+export function lettre(rng,existe){ for(let t=0;t<80;t++){ const m=rng.un(MOTS),s=sansAccent(m).toLowerCase(),i=rng.entier(1,s.length-2),v='aeiouy'.includes(s[i]); const A=rng.melange([...(v?'aeiou':'bcdfglmnprstv')].filter(l=>l!==s[i]&&!(existe&&existe(s.slice(0,i)+l+s.slice(i+1))))).slice(0,3); if(A.length<3)continue; return {type:'lettre',id:m+i,niv:1,titre:'La lettre envolée',q:(s.slice(0,i)+'·'+s.slice(i+1)).toUpperCase(),grand:true,e:`${Maj(m)}.`,...melanger(rng,[s[i],...A].map(l=>l.toUpperCase()))} } }
+// Bonne réponse du robot ? Les oiseaux sont imbattables sur… les oiseaux.
+export function robotRepond(rng,robot,q){ const p=[[.5,.32],[.72,.52],[.9,.76]][robot.force][q.niv>1?1:0]+(q.cat==='O'?.08:0); if(rng.chance(p))return q.ok; return rng.un([0,1,2,3].filter(i=>i!==q.ok)) }
+// Affichage : question, quatre réponses, puis explication. surChoix(index) est appelé une seule fois.
+export function carteQuestion(q,surChoix){ let fait=false; const court=!!q.img||q.options.every(o=>o.length<12), G=h('div.reponses',{class:court?'deux':''},q.options.map((o,i)=>h('button.reponse',{type:'button',onclick:()=>{if(fait)return;fait=true;surChoix(i)}},h('i.lettre-q',{'aria-hidden':'true'},'ABCD'[i]),h('span',o)))); const E=h('p.explique',{'aria-live':'polite'}), el=h('div.question',{class:'q-'+q.type},q.img&&h('div.portrait',sprite(q.img,{petit:false})),h('p.enonce',{class:q.grand?'grand':q.q.length<24?'bref':''},q.grand?q.q.split('·').flatMap((m,i)=>i?[h('i.trou-q','?'),m]:[m]):q.q),G,E);
+  return {el,fige(){fait=true},reveler(moi,robot,r){ [...G.children].forEach((b,i)=>{b.disabled=true;const ok=i===q.ok, vote=i===moi||!!robot&&i===r;b.classList.toggle('ok',ok);b.classList.toggle('non',vote&&!ok);b.classList.toggle(q.type==='intrus'?'lu-e':'dehors',!ok&&i!==moi&&i!==r);if(ok||vote){const l=b.firstChild;l.textContent='';l.append(ico(ok?'valider':'fermer'))}if(robot&&i===r)b.append(tete(robot));if(robot&&i===moi)b.append(tete(null))}); el.classList.add('revelee'); E.textContent=q.e } } }

@@ -1,0 +1,171 @@
+/* Buissonnière — socle visuel. Encre violette sur papier blanc ; la nuit, craie sur tableau noir. */
+@font-face{font-family:Jost;src:url(fonts/jost.woff2) format("woff2");font-weight:300 800;font-display:block}
+@font-face{font-family:Ecole;src:url(fonts/ecole.woff2) format("woff2");font-weight:100 400;font-display:block}
+:root{
+  --sol:#F3F4FA;--encre:#2B2160;--encre2:#524B7C;--filet:#C5C6E4;--seyes:#D3D4EE;--seyes2:#B9B4E0;--marge:#E0607A;--correction:#C2264A;
+  --plat0:#FFFFFF;--buvard:#F5CDD0;--buvard-encre:#431A35;--ombre:43,33,96;--haut:env(safe-area-inset-top,0px);--bas:env(safe-area-inset-bottom,0px);
+  --cursive:Ecole,"Playwrite FR Moderne",cursive;--sortie:cubic-bezier(.2,.75,.2,1);color-scheme:light;
+  --juste:#1F6B4A;--faux:#B3213F;--voile-d:rgba(255,255,255,.62);
+}
+[data-theme=nuit]{--sol:#1E2B27;--encre:#F4F1E8;--encre2:#B9C2BA;--filet:#41544D;--seyes:#2B3B36;--seyes2:#36494380;--marge:#C96A7B;--correction:#FF9DAA;--plat0:#2A3A35;--buvard:#4A2A33;--buvard-encre:#FBE7E4;--ombre:0,0,0;color-scheme:dark;--juste:#A8DDBE;--faux:#FFA9B4;--voile-d:rgba(255,255,255,.05)}
+*,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{font:400 17px/1.45 Jost,system-ui,sans-serif;color:var(--encre);background:var(--sol);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-text-size-adjust:100%;text-size-adjust:100%;overscroll-behavior:none}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}
+button,input{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+img{display:block;-webkit-user-drag:none}::selection{background:#F1D37A;color:#2B2160}
+:focus{outline:none}:focus-visible{outline:3px solid var(--ton,#4B3391);outline-offset:3px;border-radius:8px}
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.cursive{font-family:var(--cursive);font-weight:400;line-height:1.9}
+.cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.defile{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none}.defile::-webkit-scrollbar{display:none}.voir-bas{position:sticky;bottom:5px;z-index:3;flex:none;align-self:flex-end;display:flex;align-items:center;justify-content:center;width:36px;height:36px;margin:-36px 4px 0 auto;border-radius:50%;background:var(--ton);color:var(--surton);box-shadow:0 0 0 3px var(--fond),0 5px 10px -2px rgba(var(--ombre),.5)}.voir-bas svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* Boutons */
+.btn{--h:52px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:var(--h);padding:6px 22px;border-radius:14px;background:var(--ton,#4B3391);color:var(--surton,#fff);font-weight:600;font-size:18px;line-height:1.15;text-align:center;box-shadow:inset 0 -3px 0 rgba(0,0,0,.2),0 3px 8px -3px rgba(var(--ombre),.45);transition:transform .16s var(--sortie),opacity .2s,background-color .2s}
+.btn:active{transform:translateY(2px) scale(.985);box-shadow:inset 0 -1px 0 rgba(0,0,0,.2)}.btn[disabled]{background:var(--fond,var(--sol));color:var(--encre2);box-shadow:inset 0 0 0 1.5px var(--trait,var(--filet));pointer-events:none}
+.btn.clair:not([disabled]){background:var(--plat,var(--plat0));color:var(--encre);box-shadow:inset 0 0 0 1.5px var(--trait,var(--filet)),inset 0 -4px 0 var(--trait,var(--filet))}
+.btn.nu{background:none;box-shadow:none;color:inherit;text-decoration:underline;text-decoration-thickness:1.500px;text-underline-offset:5px;font-weight:500}
+.btn.large{width:100%}.rang{display:flex;gap:10px;align-items:center;justify-content:center}.rang>.btn{flex:1;padding-inline:8px;white-space:nowrap}@media(max-width:380px){.rang>.btn{font-size:16.5px;gap:7px}}
+.rond{width:48px;height:48px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:none;transition:transform .16s var(--sortie),background-color .2s}.rond:active{transform:scale(.9);background:rgba(var(--ombre),.1)}
+.outil{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:70px;min-height:58px;padding:7px 10px 9px;border-radius:15px;font-size:14px;font-weight:600;line-height:1.1;background:var(--plat,var(--plat0));box-shadow:inset 0 0 0 1.5px var(--trait,var(--filet)),inset 0 -4px 0 var(--trait,var(--filet));transition:transform .16s var(--sortie),opacity .2s}.outil .ico{color:var(--ton)}
+@media(max-height:620px){.outil{min-height:50px;padding:5px 10px 7px;gap:1px}}.outil:active{transform:translateY(2px) scale(.97)}.outil[disabled]{opacity:.45;pointer-events:none}
+
+/* Choix segmenté */
+.choix{display:flex;gap:4px;padding:4px;border-radius:16px;background:var(--creux,rgba(43,33,96,.08))}
+.choix button{flex:1;min-height:44px;padding:4px 3px;border-radius:12px;font-weight:500;font-size:16px;line-height:1.15;transition:background-color .2s,color .2s}
+.choix button[aria-checked=true]{background:var(--plat,var(--plat0));font-weight:700;box-shadow:inset 0 0 0 2.5px var(--ton,#4B3391)}
+[data-theme=nuit] .choix{--creux:rgba(0,0,0,.28)}
+
+/* Interrupteur */
+.inter{display:flex;align-items:center;gap:14px;width:100%;min-height:60px;text-align:left;padding:8px 0}.inter>span:first-child{flex:1}.inter small{display:block;font-size:15px;color:var(--encre2);line-height:1.3}
+.inter i{width:52px;height:32px;border-radius:16px;background:rgba(var(--ombre),.18);flex:none;position:relative;transition:background-color .25s}.inter i::after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:#fff;top:3px;left:3px;transition:transform .25s var(--sortie);box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.inter[aria-checked=true] i{background:#2F7D5F}.inter[aria-checked=true] i::after{transform:translateX(20px)}[data-theme=nuit] .inter:not([aria-checked=true]) i{background:rgba(255,255,255,.2)}[data-theme=nuit] .inter[aria-checked=true] i{background:#3E9B78}
+
+/* Étiquette d'écolier */
+.etiquette{--e:#4B3391;background:#FFFFFF;color:#2B2160;border-radius:4px;box-shadow:0 1px 3px rgba(30,20,60,.28),inset 0 0 0 3px #fff,inset 0 0 0 4.500px var(--e),inset 0 0 0 6px #fff,inset 0 0 0 7px var(--e);padding:10px 12px}
+
+/* Cahiers */
+.cahier{position:relative;display:block;width:100%;aspect-ratio:3/3.900;border-radius:4px 11px 11px 4px;background-size:112px;box-shadow:0 10px 18px -10px rgba(var(--ombre),.55),0 1px 3px rgba(var(--ombre),.3);transition:transform .22s var(--sortie);text-align:center;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.cahier:active{transform:scale(.975)}
+.cahier::before{content:"";position:absolute;inset:0 auto 0 0;width:15px;border-radius:4px 0 0 4px;background:linear-gradient(90deg,rgba(20,10,50,.34),rgba(20,10,50,.14) 55%,rgba(255,255,255,.2) 78%,rgba(20,10,50,.16) 92%,transparent)}
+.cahier .vignette{position:absolute;left:15%;right:7%;top:5.500%;height:56%;border-radius:999px 999px 6px 6px;background:var(--v);box-shadow:inset 0 0 0 3px #fff,0 0 0 1px rgba(30,20,60,.12)}
+.cahier .oiseau{position:absolute;left:11%;width:90%;height:54%;bottom:38.500%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 2px 2px rgba(30,20,60,.2))}
+.cahier .etiquette{position:absolute;left:15%;right:7%;bottom:4.500%;height:32%;min-height:66px;display:flex;align-items:center;justify-content:center;font:400 15.500px/1.640 var(--cursive);padding:3px 9px 9px;text-wrap:balance}
+.cahier.large{aspect-ratio:2.050;grid-column:span 2}
+.cahier.large .vignette{left:44%;right:4%;top:9%;height:82%;border-radius:999px 999px 6px 6px}.cahier.large .oiseau{left:44%;width:54%;height:78%;bottom:10%}
+.cahier.large .etiquette{left:7.500%;right:auto;width:42%;bottom:auto;top:50%;transform:translateY(-50%);height:auto;min-height:88px;font-size:17.500px;line-height:1.740;flex-direction:column;padding-bottom:14px}
+.duo{position:absolute;right:-6px;bottom:-7px;width:38px;height:38px;border-radius:50%;background:#F1D37A;color:#2B2160;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(30,20,60,.35);transform:rotate(-6deg);z-index:2}.duo .ico{width:30px;height:30px;stroke:none;fill:currentColor}
+
+/* Accueil */
+.accueil{position:absolute;inset:0;padding-bottom:calc(28px + var(--bas))}
+.colonne{width:100%;max-width:620px;margin:0 auto;padding-left:18px;padding-right:18px}
+.entete{position:relative;padding:calc(var(--haut) + 10px) 0 4px;background:linear-gradient(var(--sol),var(--sol)) 0 0/100% calc(var(--haut) + 58px) no-repeat,repeating-linear-gradient(180deg,var(--seyes2) 0 1.500px,transparent 1.500px 9px,var(--seyes) 9px 10px,transparent 10px 18px,var(--seyes) 18px 19px,transparent 19px 27px,var(--seyes) 27px 28px,transparent 28px 36px) 0 calc(var(--haut) + 60px)/100% 74px no-repeat}
+.entete .haut{display:flex;align-items:center;min-height:48px}.entete .haut h1{flex:1;font-size:19px;font-weight:600;letter-spacing:.005em}
+.entete .date{position:relative;font:400 27px/72px var(--cursive);margin-top:-6px;white-space:nowrap;height:84px}
+.entete .date u{position:absolute;left:0;right:0;top:51px;height:9px;text-decoration:none}.entete .date u svg{display:block;width:100%;height:9px;fill:none;stroke:var(--marge);stroke-width:2.200;stroke-linecap:round}
+.entete .mot{font-size:18px;line-height:27px;max-width:36ch;text-wrap:pretty}
+.matiere{margin-top:34px}.matiere h2{font-size:22px;font-weight:600;line-height:1.2;margin-bottom:16px}
+.etagere{display:grid;grid-template-columns:1fr 1fr;gap:22px 18px}
+@media(min-width:600px){.etagere{grid-template-columns:repeat(4,1fr)}.colonne{max-width:760px;padding-left:28px;padding-right:28px}}
+
+/* Page de jeu : une feuille posée sur sa couverture */
+.ouvert{outline:none;position:fixed;inset:0;background:var(--bord,var(--sol));z-index:5;display:flex;justify-content:center;padding:calc(var(--haut) + 7px) 7px calc(var(--bas) + 7px)}
+.feuillet{position:relative;flex:1;max-width:600px;min-width:0;background:linear-gradient(var(--fond) calc(100% - 34px),transparent) 0 0/100% var(--voile,0px) no-repeat,linear-gradient(transparent,var(--sol-d,transparent)) 0 calc(100% - var(--leve,0px))/100% 48px no-repeat,var(--decor,none) 50% calc(100% - var(--leve,0px))/max(100%,390px) auto no-repeat,linear-gradient(var(--sol-d,transparent),var(--sol-d,transparent)) 0 100%/100% var(--dessous,0px) no-repeat var(--fond);transition:background-position .45s var(--sortie),background-size .45s var(--sortie);color:var(--encre);border-radius:12px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 2px 14px rgba(20,10,50,.35)}
+.barre{display:flex;align-items:center;gap:2px;min-height:54px;padding:3px 4px;flex:none}.barre h1{flex:1;font:400 min(22px,5.6vw)/2.1 var(--cursive);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.plateau{position:relative;flex:1;min-height:0;display:flex;flex-direction:column}
+.jeu{flex:1;min-height:0;display:flex;flex-direction:column;padding:4px 14px 14px;position:relative}
+.sombre .choix{--creux:rgba(10,16,22,.34)}.sombre{--voile-d:rgba(255,255,255,.05);--encre:#F4F1E8;--encre2:#C3CBCF;--correction:#FF9DAA;--juste:#A8DDBE;--faux:#FFA9B4}
+/* La consigne : un pictogramme de cahier d'exercices, un verbe en gras, l'avancée dessous */
+.consigne{display:flex;align-items:center;gap:11px;flex:none;min-height:56px;padding:7px 14px 7px 8px;margin-bottom:10px;border-radius:16px;background:var(--plat);box-shadow:0 4px 12px -6px rgba(var(--ombre),.45);transition:background-color .25s}
+/* Deux lignes de place, toujours : le plateau ne bouge pas quand la phrase change */
+.consigne.suivie{min-height:75px}.consigne>div{flex:1;min-width:0}.consigne p{font-size:17.5px;line-height:1.2;font-weight:500;text-wrap:balance;white-space:pre-line}.consigne b{font-weight:700}
+.picto{width:42px;height:42px;border-radius:50%;background:var(--fond);color:var(--ton);display:flex;align-items:center;justify-content:center;flex:none;transition:background-color .25s}.picto .ico{width:29px;height:29px}.picto.bec{background:none;border-radius:50%}.picto.objet{background:#fff;border-radius:50%;box-shadow:0 0 0 1.5px var(--trait),0 3px 7px -2px rgba(var(--ombre),.4)}.picto.objet>*{width:100%;height:100%;object-fit:contain;padding:4px}.picto .tete{width:42px;height:42px}
+.consigne[data-ton=bien] .picto:not(.bec){background:#1F6B4A;color:#fff}.consigne[data-ton=non] .picto:not(.bec){background:#B3213F;color:#fff}.consigne[data-ton=autre]{background:transparent;box-shadow:inset 0 0 0 1.5px var(--trait)}
+@media(max-height:620px),(max-width:345px){.consigne{min-height:50px;padding:5px 11px 5px 6px;margin-bottom:8px;gap:9px}.consigne.suivie{min-height:67px}.consigne p{font-size:16px}.picto,.picto .tete{width:36px;height:36px}.picto .ico{width:25px;height:25px}}
+/* Les cases de la partie, et ce qu'elles valent : « Manche 1 sur 3 », « 2 mots sur 4 » */
+.suivi{display:flex;align-items:center;gap:4px;margin-top:4px}.ou-suivi{flex:none;margin-left:6px;font-size:14px;font-weight:600;line-height:16px;color:var(--encre2);white-space:nowrap}@media(max-height:700px){.ou-suivi{display:none}.suivi{margin-top:6px}.consigne.suivie{min-height:68px}}@media(max-height:620px){.consigne.suivie{min-height:61px}}
+.suivi i{flex:1;height:6px;border-radius:3px;background:var(--trait);opacity:.9;transition:background-color .3s,opacity .3s}.suivi .la{background:var(--encre2);opacity:1}.suivi .fait,.suivi .ok{background:#3E9B78;opacity:1}.suivi .non{background:#D9596F;opacity:1}
+.grandit{flex:1;min-height:0}.masque{opacity:0!important;pointer-events:none}.pied{flex:none;display:flex;flex-direction:column;gap:10px;padding-top:10px}
+.outils{display:flex;justify-content:space-around;align-items:center}
+/* Un outil à bascule : l'interrupteur dit s'il est en marche */
+.inter-m{width:38px;height:24px;border-radius:12px;background:rgba(var(--ombre),.22);position:relative;transition:background-color .2s}.inter-m::after{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#fff;top:3px;left:3px;transition:transform .2s var(--sortie)}[data-theme=nuit] .inter-m{background:rgba(255,255,255,.24)}[aria-checked=true] .inter-m{background:#2F7D5F}[data-theme=nuit] [aria-checked=true] .inter-m,.sombre [aria-checked=true] .inter-m{background:#46A67F}[aria-checked=true] .inter-m::after{transform:translateX(14px)}
+
+/* Page d'accueil d'un jeu : une planche et sa légende, un tour de jeu montré, puis la partie prête à jouer, posée sur le paysage */
+.garde{flex:1;min-height:0;display:flex;flex-direction:column;padding:0 18px;margin-top:-54px}
+/* La planche remonte sous l'en-tête : la flèche reste devant elle, et seule la flèche y capte le doigt */
+.en-garde .barre{position:relative;z-index:4;pointer-events:none}.en-garde .barre .rond{pointer-events:auto}
+.titre-g{flex:none;display:flex;flex-direction:column-reverse;align-items:center;position:relative;z-index:2;pointer-events:none}
+.titre-g .oiseau{width:auto;max-width:min(76%,340px);height:clamp(96px,24.8vh,264px);object-fit:contain;object-position:50% 100%;margin:clamp(10px,1.7vh,21px) 0 clamp(3px,.9vh,9px);filter:drop-shadow(0 0 .7px rgba(43,33,96,.55)) drop-shadow(0 6px 7px rgba(30,20,60,.2))}
+.titre-g h2{font:400 min(37px,9.6vw)/1.32 var(--cursive);text-align:center;text-wrap:balance;padding:0 2px .46em}.titre-g .long-g{font-size:min(33px,8.35vw);line-height:1.48}
+.garde .regle{font-size:18px;line-height:1.32;font-weight:500;text-align:center;text-wrap:balance;white-space:pre-line;margin:0 auto 13px;max-width:34ch}
+.demo{position:relative;z-index:1;flex:0 1 min(222px,25.6vh);min-height:140px;border-radius:18px;background:linear-gradient(var(--voile-d),var(--voile-d)),var(--fond);box-shadow:inset 0 0 0 1.5px var(--trait),0 8px 18px -10px rgba(var(--ombre),.5);overflow:hidden}
+/* Seuls les fils tendus gardent leur paysage : ailleurs, rien derrière les pièces */
+.feuillet[data-jeu=fil] .demo{background:linear-gradient(var(--voile-d),var(--voile-d)),var(--decor,none) 50% 100%/100% auto no-repeat,var(--fond)}
+.sc .pose-d>.oiseau{width:100%;height:100%;object-fit:contain}.sc .pose-d>.tuile,.sc .pose-d>.case{width:100%;height:100%}
+.demo-r{height:clamp(150px,27vh,212px);min-height:0;margin:2px 0 14px;--encre:#2B2160;--encre2:#524B7C;--juste:#1F6B4A;--faux:#B3213F;color:var(--encre)}[data-theme=nuit] .demo-r,.demo-r.sombre{--encre:#F4F1E8;--encre2:#C3CBCF;--juste:#A8DDBE;--faux:#FFA9B4}
+/* Comment on gagne : la légende de la démonstration, sur la même carte */
+.demo.avec-but{border-radius:18px 18px 0 0;box-shadow:inset 0 0 0 1.5px var(--trait)}.enjeu-g{position:relative;z-index:1;flex:none;align-self:stretch;margin:-1.5px 0 0;padding:8px 14px 10px;border-radius:0 0 18px 18px;background:var(--plat);box-shadow:inset 0 0 0 1.5px var(--trait),0 8px 18px -10px rgba(var(--ombre),.5);font-size:17px;font-weight:650;line-height:1.26;text-align:center;text-wrap:balance;white-space:pre-line}.enjeu-g[hidden]{display:none}
+.garde .suite{display:flex;flex-direction:column;gap:9px;position:sticky;bottom:0;z-index:3;padding:12px 0 16px;margin-top:auto}
+/* La partie : contre qui, à quel niveau. Un seul geste pour la changer. */
+.partie-g{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:6px 16px 6px 9px;border-radius:18px;background:var(--fond);box-shadow:inset 0 0 0 1.5px var(--trait),0 3px 0 -1px rgba(var(--ombre),.14);text-align:left;transition:transform .12s}.partie-g:active{transform:translateY(1px)}
+.partie-g .tete,.jauge-g{width:48px;height:48px}.mots-g{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}.mots-g b{font-size:17.5px;font-weight:650;line-height:1.18}.mots-g small{font-size:15px;font-weight:500;line-height:1.2;color:var(--encre2)}.change-p{flex:none;font-size:15.5px;font-weight:600;color:var(--ton);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}.sombre .change-p{color:var(--ton)}
+.jauge-g{flex:none;border-radius:50%;background:var(--plat);box-shadow:inset 0 0 0 1.5px var(--trait);display:flex;align-items:center;justify-content:center;gap:3px;padding:0 5px}.jauge-g i{width:9px;height:14px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;box-shadow:inset 0 0 0 1.5px var(--ton);opacity:.55}.jauge-g i.la{background:var(--ton);opacity:1}.jauge-g.quatre{gap:2px;padding:0 4px}.jauge-g.quatre i{width:8px;height:12.5px}
+/* « À table ! » a sa nappe à la place du paysage */
+.feuillet.en-garde.en-garde[data-jeu=table]{--vichy:rgba(195,50,60,.11);background:linear-gradient(var(--fond) calc(100% - 176px),rgba(90,20,25,.2) calc(100% - 175.5px),transparent calc(100% - 168px)),linear-gradient(var(--vichy) 50%,transparent 50%) 50% 100%/26px 26px,linear-gradient(90deg,var(--vichy) 50%,transparent 50%) 50% 100%/26px 26px,var(--plat)}[data-theme=nuit] .feuillet.en-garde.en-garde[data-jeu=table]{--vichy:rgba(245,195,187,.08)}
+/* La feuille où l'on règle sa partie */
+.regler{border:0;margin:0 0 16px;padding:0;min-width:0}.regler legend{font-weight:600;font-size:17px;padding:0;margin-bottom:7px}
+.adversaires{display:flex;justify-content:center;gap:6px}
+.adversaires small{font-size:14px;font-weight:500;line-height:1;color:var(--encre2)}.adversaires button{flex:0 1 25%;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 2px 9px;border-radius:16px;font-size:15px;font-weight:500;line-height:1.08;min-height:84px;transition:background-color .2s,box-shadow .2s}.adversaires .tete{width:48px;height:48px}
+.adversaires button[aria-checked=true]{background:var(--plat);box-shadow:inset 0 0 0 2.5px var(--ton);font-weight:600}
+.niveaux{display:flex;flex-direction:column;gap:6px}.niveaux button{display:flex;align-items:center;gap:12px;min-height:54px;padding:7px 14px;border-radius:15px;text-align:left;box-shadow:inset 0 0 0 1.5px var(--trait);transition:background-color .2s,box-shadow .2s}.niveaux b{display:block;font-size:17px;font-weight:600;line-height:1.2}.niveaux small{display:block;font-size:15px;line-height:1.25;color:var(--encre2)}.niveaux button[aria-checked=true]{background:var(--plat);box-shadow:inset 0 0 0 2.5px var(--ton)}
+.puce{flex:none;width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--encre2)}[aria-checked=true]>.puce{box-shadow:inset 0 0 0 2px var(--ton),inset 0 0 0 5.5px var(--plat);background:var(--ton)}
+@media(max-height:799px){.titre-g .oiseau{height:clamp(96px,23.5vh,190px)}.garde .regle{font-size:17px;line-height:1.26;margin:0 auto 10px}.enjeu-g{font-size:16px;line-height:1.22;padding:6px 12px 8px}.demo{flex-basis:min(204px,26.5vh)}}
+@media(max-height:700px){.titre-g .oiseau{height:20.5vh;margin-top:10px}.demo{flex-basis:28vh}.titre-g h2{font-size:min(32px,8.6vw);line-height:1.28;padding-bottom:.36em}.titre-g .long-g{font-size:min(30px,8.2vw);line-height:1.36}.garde .suite{gap:7px;padding:8px 0 12px}.partie-g{min-height:56px;padding-block:4px}.partie-g .tete,.jauge-g{width:44px;height:44px}.mots-g b{font-size:16.5px}.niveaux button{min-height:50px;padding-block:5px}.regler{margin-bottom:12px}}
+@media(max-height:760px) and (max-width:345px){.garde{padding:0 13px}.titre-g .oiseau{height:19vh}.titre-g h2{font-size:27px}.titre-g .long-g{font-size:25.5px}.garde .regle{font-size:16px;line-height:1.22;margin-bottom:8px}.enjeu-g{font-size:15.5px;padding:5px 8px 7px}.demo{min-height:132px}.garde .suite{padding:6px 0 9px}}
+/* Sur une tablette, la page d'accueil grandit avec l'écran */
+@media(min-width:600px) and (min-height:900px){.garde{padding:0 26px}.titre-g .oiseau{height:23vh}.titre-g h2{font-size:52px}.titre-g .long-g{font-size:46px}.garde .regle{font-size:22px;margin-bottom:18px}.garde .demo{flex-basis:340px}.enjeu-g{font-size:20px;padding:12px 20px 15px}.partie-g{min-height:72px}.mots-g b{font-size:19px}.mots-g small{font-size:16.5px}}
+/* Texte agrandi ou partie à reprendre : l'oiseau et la démonstration se serrent, le titre monte à côté de la flèche en dernier recours */
+.garde.serre .titre-g .oiseau{height:15.5vh}.garde.serre .demo{min-height:112px}.garde.serre-2 .titre-g .oiseau{height:11vh}.garde.serre-2 .regle{margin-block:0 6px}.garde.serre-2 .enjeu-g{padding:4px 10px 5px}.garde.serre-2 .demo{min-height:92px}.garde.serre-3 .titre-g{flex-direction:row;min-height:58px}.garde.serre-3 .titre-g h2{flex:1;text-align:left;padding:9px 0 7px 44px}.garde.serre-3 .titre-g .oiseau{height:74px;margin-top:4px}
+/* Un plateau qui couvre toute la page se passe du paysage : une lisière d'herbe borde les boutons, sur un sol uni */
+.feuillet.sans-decor{background-image:var(--lisiere,none),linear-gradient(var(--butte-b),var(--butte-b));background-repeat:repeat-x,no-repeat;background-size:390px 30px,100% calc(var(--butte,0px) - 29px);background-position:50% calc(100% - var(--butte,0px) + 30px),0 100%;transition:none}/* Le point de croix se brode sur une toile : ses trous sont sur toute la page */
+.feuillet[data-jeu=canevas]{--trou:rgba(110,80,40,.2);--toile:radial-gradient(circle,var(--trou) 0 1px,transparent 1.6px) 50% 0/11px 11px}[data-theme=nuit] .feuillet[data-jeu=canevas]{--trou:rgba(255,240,220,.1)}.feuillet[data-jeu=canevas]:not(.en-garde){background:var(--toile),linear-gradient(var(--fond) calc(100% - 34px),transparent) 0 0/100% var(--voile,0px) no-repeat,var(--decor,none) 50% calc(100% - var(--leve,0px))/max(100%,390px) auto no-repeat,linear-gradient(var(--sol-d,transparent),var(--sol-d,transparent)) 0 100%/100% var(--dessous,0px) no-repeat var(--fond)}.feuillet.sans-decor.sans-decor[data-jeu=canevas]{background:var(--toile),var(--fond)}
+/* Légende : ce que veulent dire les signes du plateau. À plat, sans ombre ni relief : ce n'est pas un bouton. */
+.legende{flex:none;border-radius:16px;background:var(--plat);box-shadow:inset 0 0 0 1.5px var(--trait);font-size:16px;font-weight:500;line-height:1.28;padding:9px 13px 11px}.legende b{font-weight:700}
+.tete{width:52px;height:52px;border-radius:50%;overflow:hidden;background:var(--medaillon,#CFE1F4);position:relative;flex:none;display:block;box-shadow:inset 0 0 0 1.500px rgba(30,20,60,.14)}.tete img{position:absolute;max-width:none}
+
+/* Marque des points : toi à gauche, l'oiseau à droite, les points face à face */
+.duel{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:6px;flex:none;margin-bottom:8px}
+.joueur{min-width:0;min-height:50px;display:flex;align-items:center;gap:9px;padding:4px 14px 4px 4px;border-radius:25px 12px 12px 25px;box-shadow:inset 0 0 0 1.5px var(--trait);background:var(--fond);transition:background-color .12s,box-shadow .12s;position:relative}
+.joueur+.joueur{flex-direction:row-reverse;padding:4px 4px 4px 14px;border-radius:12px 25px 25px 12px;text-align:right}
+.joueur.actif{background:var(--plat);box-shadow:inset 0 0 0 2.5px var(--ton)}.qui-j{position:relative;flex:none}.joueur .tete{width:42px;height:42px}
+.joueur>div{min-width:0}.joueur b{display:block;font-weight:600;font-size:16px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.joueur .n{flex:none;white-space:nowrap;font-size:26px;line-height:1;font-weight:700;margin-left:auto;font-variant-numeric:tabular-nums}.joueur+.joueur .n{margin:0 auto 0 0}.gains-j{display:flex;gap:5px;margin-top:4px}.joueur+.joueur .gains-j{justify-content:flex-end;flex-direction:row-reverse;justify-content:flex-start}.gains-j i{width:13px;height:13px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--encre2);opacity:.5;transition:background-color .25s,opacity .25s}.gains-j .la{background:var(--ton);box-shadow:none;opacity:1}.joueur .n>span{display:inline-block}.joueur .n small{font-size:.6em;font-weight:600;color:var(--encre2)}
+.joueur .marque{display:flex;flex-wrap:wrap;gap:3px;min-height:14px;margin-top:3px}.joueur+.joueur .marque{justify-content:flex-end}.joueur .marque:empty{display:none}
+.signe-j{position:absolute;right:-6px;bottom:-4px;width:24px;height:24px;border-radius:50%;box-shadow:0 0 0 2px var(--plat);display:flex;overflow:hidden}.joueur+.joueur .signe-j{right:auto;left:-2px;bottom:-8px}.signe-j>*{width:100%;height:100%}
+@media(max-width:380px){.joueur{min-height:44px;gap:7px;padding-right:11px}.joueur+.joueur{padding-left:11px}.joueur .tete{width:36px;height:36px}.joueur b{font-size:15px}.joueur .n{font-size:23px}}@media(max-width:345px){.barre h1{font-size:17px}.joueur{gap:5px;padding-right:9px}.joueur+.joueur{padding-left:9px}.joueur .tete{width:32px;height:32px}.joueur b{font-size:14px}.joueur .n{font-size:21px}.joueur .n small{display:none}}
+.parle .barre h1{visibility:hidden}
+.bulle{position:absolute;z-index:9;right:34px;bottom:calc(100% + 1px);width:max-content;min-width:92px;max-width:min(300px,100vw - 126px);min-height:40px;display:flex;align-items:center;justify-content:center;background:#fff;color:#2B2160;border-radius:15px 15px 4px 15px;padding:6px 12px;font-size:15.5px;line-height:1.18;font-weight:500;box-shadow:0 4px 14px rgba(20,10,50,.28);pointer-events:none;text-align:center;text-wrap:balance}.bulle::after{content:"";position:absolute;right:-9px;bottom:-9px;width:26px;height:17px;background:inherit;clip-path:polygon(0 0,66% 0,100% 100%)}@media(max-width:345px){.bulle{font-size:14px;padding:5px 9px}}
+
+/* Remarque en marge, à l'encre rouge */
+.remarque{font:400 21px/1.700 var(--cursive);color:var(--correction);display:inline-block;transform:rotate(-2.500deg);white-space:nowrap}
+.remarque.ecrit{animation:ecrit .75s cubic-bezier(.4,.1,.5,1) both}@keyframes ecrit{from{clip-path:inset(-30% 100% -30% -5%)}to{clip-path:inset(-30% -5% -30% -5%)}}
+
+/* La main qui montre le geste, et la petite scène des pages de garde (320 × 190) */
+.trace-g{position:absolute;left:0;top:0;width:100%;height:100%;z-index:899;overflow:visible;pointer-events:none;opacity:0;transition:opacity .25s}.trace-g path{fill:none;stroke:var(--ton);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.trace-g .route-g{opacity:.28}.trace-g{filter:drop-shadow(0 0 1.5px var(--plat))}.trace-g.dessous{z-index:auto;filter:none}.trace-g.dessous path{stroke-width:13}.trace-g.dessous path+path+path{display:none}.trace-g.brun{filter:drop-shadow(0 0 1px #FFF6E2) drop-shadow(0 0 1px #FFF6E2)}.trace-g.brun path{stroke:#6E3F12;stroke-width:7}
+.main-g{position:absolute;left:0;top:0;width:0;height:0;z-index:900;pointer-events:none}.bras-g{position:absolute;left:0;top:0;width:0;height:0;transition:transform .35s var(--sortie)}.main-g i{position:absolute;width:54px;height:54px;margin:0;border-radius:50%;background:var(--ton);opacity:0;transform:translate(-50%,-50%)}
+.dessin-g{position:absolute;left:-18px;top:-4px;width:44px;height:62px;transform-origin:18px 5px;transition:transform .13s;filter:drop-shadow(0 3px 4px rgba(20,10,50,.32))}.dessin-g.bas{transform:scale(.86)}
+.sc{position:absolute;left:50%;top:50%;width:320px;height:190px;margin:-95px 0 0 -160px;transform:scale(var(--z,1))}.pose-d{position:absolute;display:flex;align-items:center;justify-content:center;transform:translate(-50%,-50%)}
+
+
+/* Buvard : feuille du bas */
+.voile{position:fixed;inset:0;background:rgba(20,12,45,.42);z-index:20;opacity:0;transition:opacity .28s}.voile.la{opacity:1}
+.buvard{position:fixed;left:0;right:0;bottom:0;z-index:21;max-width:600px;margin:0 auto;background:var(--buvard);color:var(--buvard-encre);--encre:var(--buvard-encre);--encre2:#74455F;--ton:#7C2242;--surton:#fff;--plat:#FFF6F5;--trait:#D79BA6;border-radius:18px 18px 0 0;padding:22px 22px calc(20px + var(--bas));max-height:calc(100% - var(--haut) - 24px);transform:translateY(103%);transition:transform .42s var(--sortie);box-shadow:0 -6px 28px rgba(20,10,50,.3)}
+[data-theme=nuit] .buvard{--encre2:#DDB4B8;--ton:#F2BFC0;--surton:#45202A;--plat:#5E3742;--trait:#8C5C68}
+.buvard.la{transform:none}.buvard h2{font-size:25px;font-weight:600;line-height:1.2;margin-bottom:8px;text-wrap:balance}.buvard p+p{margin-top:8px}.buvard .suite{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.buvard .remarque{font-size:29px;margin:0 0 11px}.buvard .remarque.longue{font-size:23px}.buvard .fermer{position:absolute;right:8px;top:8px}
+.savoir{position:relative;display:flex;gap:14px;align-items:center;margin-top:24px;padding-top:18px;border-top:1.500px dashed var(--trait);font-size:16px;line-height:1.4}.savoir small{position:absolute;left:0;top:-15px;padding-right:12px;background:var(--buvard,var(--fond));color:var(--ton);font:400 19px/28px var(--cursive)}.savoir .oiseau{width:92px;height:92px;object-fit:contain;flex:none}.savoir b{font-weight:600}
+/* « none » et non une durée infime : sinon la moindre mesure faite aussitôt après un changement serait fausse */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition:none!important}}
+.calme *,.calme *::before,.calme *::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+.toile-fin{position:relative;display:block;width:fit-content;max-width:100%;margin:14px auto 2px;border:4px solid #fff;border-radius:8px;box-shadow:0 5px 14px -4px rgba(var(--ombre),.5)}.toile-fin img,.toile-fin canvas{display:block;max-width:100%;max-height:clamp(110px,46vh - 168px,300px);width:auto;border-radius:4px}.loupe-fin{position:absolute;right:6px;top:6px;display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#FFFDF5;color:#2B2160;box-shadow:0 2px 6px rgba(20,10,50,.45)}.loupe-fin .ico{width:21px;height:21px}.en-grand{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:calc(64px + var(--haut)) 8px calc(16px + var(--bas));background:rgba(14,12,24,.95)}.en-grand img,.en-grand canvas{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px}.en-grand .rond{position:absolute;right:10px;top:calc(8px + var(--haut));background:#FFFDF5;color:#2B2160}.choix.quatre button{font-size:15px}.choix.quatre{gap:3px}
+.rappel{flex:none;display:flex;align-items:center;justify-content:center;gap:9px;margin:11px 0 -3px;text-align:center;font-size:16px;font-weight:500;line-height:1.25;color:var(--encre2)}.rappel p{text-wrap:balance}.rappel svg{flex:none}@media(max-height:760px){.rappel{display:none}}
+.joueur.etroit-j{gap:5px;padding-right:9px}.joueur+.joueur.etroit-j{padding-right:4px;padding-left:9px}.joueur.etroit-j .tete{width:32px;height:32px}.joueur.etroit-j .n{font-size:22px}.joueur.etroit-2 .n small{display:none}.joueur.etroit-2 b{font-size:14px}

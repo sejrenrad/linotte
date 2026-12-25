@@ -1,0 +1,395 @@
+O1|Quel oiseau sait voler à reculons ?|Le colibri|Le martinet|L’hirondelle|Le faucon|Ses ailes dessinent des huit dans l’air : il avance, recule et fait du surplace.
+O2|Quel est le plus petit oiseau d’Europe ?|Le roitelet|Le troglodyte|La mésange bleue|Le rouge-gorge|Cinq ou six grammes, à peine plus qu’une feuille de papier.
+O1|Quel oiseau est le plus rapide en piqué ?|Le faucon pèlerin|L’aigle royal|Le martinet noir|Le goéland argenté|Il dépasse les 300 km/h. Aucun animal ne va plus vite.
+O1|Où le coucou gris pond-il ses œufs ?|Dans le nid des autres|Au creux d’un arbre|Sur le sable|Sous les tuiles|Un tout petit oiseau, comme la rousserolle, élève souvent un jeune coucou bien plus gros que lui.
+O2|Que pêche le balbuzard ?|Des poissons|Des crevettes|Des grenouilles|Des algues|Il plonge les serres en avant, et disparaît parfois un instant sous l’eau.
+O1|Quel oiseau cache des glands par milliers en automne ?|Le geai|Le merle|Le pigeon|Le coucou|Ceux qu’il oublie germent : il plante des chênes sans le savoir.
+O2|Comment s’appelle le petit de l’oie ?|L’oison|Le jars|L’oyat|L’ouette|Le jars, c’est le père. L’oyat est une plante des dunes, et l’ouette un autre oiseau.
+O1|Que fait la chouette quand elle chante ?|Elle hulule|Elle jacasse|Elle trompette|Elle glousse|On peut écrire hululer ou ululer. La pie jacasse et la grue trompette.
+O2|Qui cacarde ?|L’oie|Le canard|La dinde|La caille|Le canard cancane, la dinde glougloute et la caille carcaille.
+O2|Quel oiseau peut passer des mois entiers en vol, sans se poser ?|Le martinet noir|Le moineau|L’hirondelle rustique|Le goéland|Il mange, boit et dort en l’air, parfois pendant dix mois de suite.
+O1|Pourquoi les flamants sont-ils roses ?|À cause de leur nourriture|À cause du soleil|Ils naissent ainsi|À cause du sel|Leurs petites crevettes et leurs algues contiennent un pigment orangé. Les jeunes, eux, sont gris.
+O1|De combien la chouette peut-elle tourner la tête ?|Environ trois quarts de tour|Un quart de tour|Un demi-tour|Un tour complet|Son cou compte quatorze vertèbres, deux fois plus que le nôtre.
+O2|Quel oiseau figure sur le logo de la Ligue pour la protection des oiseaux ?|Le macareux|Le rouge-gorge|La cigogne|Le martin-pêcheur|La LPO est née en 1912 pour protéger les macareux des Sept-Îles, en Bretagne.
+O1|Quel est le plus grand oiseau du monde ?|L’autruche|Le condor|L’émeu|L’albatros|Elle peut dépasser deux mètres cinquante, et court à 70 km/h.
+O2|Quel oiseau a la plus grande envergure ?|L’albatros hurleur|Le condor des Andes|L’aigle royal|La grue cendrée|Jusqu’à trois mètres cinquante d’un bout d’aile à l’autre.
+O1|Quel oiseau niche volontiers sur les toits d’Alsace ?|La cigogne|Le héron|La grue|Le flamant|On installe même des plateformes pour l’accueillir.
+O2|Quel oiseau fait chaque année la plus longue migration ?|La sterne arctique|L’hirondelle rustique|La cigogne blanche|La grue cendrée|Elle va d’un pôle à l’autre et revient. C’est l’animal qui voit le plus de lumière du jour.
+O2|Pourquoi le pic épeiche tambourine-t-il ?|Pour se faire entendre|Pour s’aiguiser le bec|Pour se réchauffer|Pour faire tomber les glands|C’est sa façon de chanter : une dizaine de coups en moins d’une seconde.
+O2|Quel oiseau marche au fond des torrents pour se nourrir ?|Le cincle plongeur|Le martin-pêcheur|La bergeronnette|Le héron cendré|Il avance sous l’eau, à contre-courant, à la recherche de larves.
+O2|D’où vient le bleu du martin-pêcheur ?|De la structure de ses plumes|D’un pigment bleu|Des poissons qu’il mange|De l’eau froide|Ses plumes ne contiennent pas de pigment bleu : c’est leur structure, trop fine pour l’œil nu, qui renvoie cette lumière.
+O1|Quel talent l’étourneau possède-t-il ?|Il imite les bruits|Il nage sous l’eau|Il voit dans le noir|Il change de couleur|Il copie les autres oiseaux, et parfois une sonnerie ou une porte qui grince.
+O2|Comment appelle-t-on la danse des étourneaux dans le ciel du soir ?|Une murmuration|Une pavane|Une farandole|Une gerbe|Chaque oiseau règle son vol sur ses six ou sept voisins les plus proches.
+O2|Quel oiseau garde ses proies en les piquant sur des épines ?|La pie-grièche|Le bouvreuil|Le geai|La mésange|C’est son garde-manger. On l’appelle parfois l’oiseau boucher.
+O1|Combien de jours faut-il à un œuf de poule pour éclore ?|21 jours|7 jours|45 jours|90 jours|Et la poule le retourne plusieurs fois par jour.
+O2|À quoi sert le bec tordu du bec-croisé ?|À ouvrir les pommes de pin|À casser les escargots|À creuser la vase|À attraper les mouches|Les deux pointes écartent les écailles, et la langue attrape la graine.
+O1|Que fait sans cesse la bergeronnette ?|Elle hoche la queue|Elle cligne des yeux|Elle claque du bec|Elle tourne en rond|D’où son autre nom : hochequeue.
+O2|À quoi ressemble un jeune rouge-gorge ?|Il est brun et moucheté|Il est tout rouge|Il est blanc|Il est noir et jaune|Sa gorge orangée n’arrive qu’avec la première mue, à la fin de l’été.
+O2|Quel oiseau accusait-on autrefois de téter les chèvres, la nuit ?|L’engoulevent|La hulotte|Le butor|Le coucou|À tort, bien sûr. Son nom latin, Caprimulgus, veut dire « qui trait les chèvres ».
+O1|Quel oiseau a donné son nom à un engin de chantier ?|La grue|Le pélican|La cigogne|Le héron|À cause de son long cou.
+O2|À quoi ressemble le chant du butor étoilé ?|À une corne de brume|À un rire|À une clochette|À un miaulement|On l’entend à plusieurs kilomètres. On le surnomme le bœuf des marais.
+O2|Pourquoi le vol des chouettes est-il silencieux ?|Leurs plumes ont des bords en peigne|Elles volent très haut|Elles ne battent pas des ailes|Elles volent contre le vent|Ces petites franges brisent l’air et étouffent le bruit.
+O1|Qu’a le hibou, que la chouette n’a pas ?|Des aigrettes sur la tête|Des yeux jaunes|Des serres|Un bec crochu|Ces deux touffes de plumes ressemblent à des oreilles, mais n’en sont pas.
+O2|Combien d’espèces d’oiseaux connaît-on dans le monde ?|Environ 11 000|Environ 1 100|Environ 110 000|Environ 300|Et plus de cinq cents ont déjà été vues en France métropolitaine.
+O1|De quels animaux les oiseaux descendent-ils ?|De dinosaures|De chauves-souris|De poissons volants|De papillons géants|De petits dinosaures à plumes. Un merle est donc un cousin du tyrannosaure.
+O1|Que fait un oiseau qui mue ?|Il change de plumes|Il change de nid|Il apprend à voler|Il fait des réserves|Les plumes s’usent. La plupart des oiseaux les renouvellent au moins une fois par an.
+O2|Quel oiseau descend le long des troncs la tête la première ?|La sittelle|Le pic vert|Le grimpereau|Le geai|Le grimpereau, lui, ne sait que monter.
+O2|La pie est-elle vraiment attirée par ce qui brille ?|Non, elle s’en méfie plutôt|Oui, toujours|Seulement par l’or|Seulement au printemps|Une étude anglaise l’a testé en 2014 : les objets brillants l’inquiètent. Margot n’est pas d’accord.
+O1|Qui couve l’œuf du manchot empereur en plein hiver ?|Le père|La mère|Les grands-parents|Personne|Il le garde deux mois sur ses pattes, sans manger, pendant que la femelle est en mer.
+O2|Quelle est la grande différence entre un pingouin et un manchot ?|Le pingouin sait voler|Le manchot sait nager|Le pingouin est plus gros|Le manchot vit au nord|Le pingouin vit dans l’hémisphère Nord et vole. Le manchot vit au sud et ne vole pas.
+O2|D’où vient le nom du fou de Bassan ?|D’un rocher d’Écosse|D’un marin italien|De son cri|De la couleur de sa tête|Bass Rock, une petite île qui abrite l’une de ses plus grandes colonies.
+O1|À quel moment de la journée les oiseaux chantent-ils le plus ?|Autour du lever du jour|À midi|En plein après-midi|À minuit|Au printemps, ce concert s’appelle le chœur de l’aube.
+O1|Comment s’appelle l’étude des oiseaux ?|L’ornithologie|L’entomologie|L’étymologie|L’herpétologie|L’entomologie, ce sont les insectes. L’herpétologie, les reptiles et les amphibiens.
+O1|Quelle mésange porte une longue cravate noire ?|La charbonnière|La bleue|La huppée|La mésange à longue queue|C’est la plus grande de nos mésanges, et l’une des plus faciles à voir.
+O2|De quoi le nid de l’hirondelle rustique est-il fait ?|De boue et de paille|De brindilles|De mousse|De galets|Elle apporte la boue par petites boulettes, en plusieurs centaines de voyages.
+O2|Que rejette la chouette effraie après son repas ?|Une pelote de poils et d’os|Des plumes bleues|Des graines|Une coquille|En ouvrant ces pelotes, on sait exactement ce qu’elle a mangé.
+O1|Quel oiseau nocturne a le visage en forme de cœur ?|L’effraie|Le grand-duc|La hulotte|La chevêche|Ce disque de plumes guide les sons vers ses oreilles : elle chasse à l’ouïe.
+O2|Pourquoi l’œuf du coucou passe-t-il souvent inaperçu ?|Il ressemble à ceux du nid|Il est transparent|Il est caché sous les autres|Il est pondu en pleine nuit|Chaque lignée de femelles imite les œufs d’une espèce précise.
+O1|Quel oiseau est célèbre pour faire la roue ?|Le paon|Le cygne|Le faisan|Le coq|Il ne déploie pas sa vraie queue, mais les longues plumes qui la recouvrent.
+O2|Quelle est la couleur des œufs du merle ?|Bleu-vert, tachetés de roux|Blanc pur|Rouge brique|Noir|La merlette en pond trois à cinq, et les couve seule pendant environ deux semaines.
+O2|Quel oiseau creuse un tunnel dans la berge pour y nicher ?|Le martin-pêcheur|Le héron|Le cygne|Le canard colvert|Le tunnel peut mesurer près d’un mètre.
+O1|Combien de pattes le héron pose-t-il souvent au sol pour se reposer ?|Une seule|Deux|Aucune|Trois|Il replie l’autre dans ses plumes, pour perdre moins de chaleur.
+O2|Que fait le guêpier d’Europe avant d’avaler une abeille ?|Il la frotte pour ôter le dard|Il la trempe dans l’eau|Il lui coupe les ailes|Il la garde un jour|Il la tape et la frotte contre une branche. Prudence avant le repas.
+N1|Quel est le plus gros animal ayant jamais vécu ?|La baleine bleue|Le mammouth|Le diplodocus|Le mégalodon|Jusqu’à trente mètres de long, et plus lourde que n’importe quel dinosaure connu.
+N1|Combien de cœurs une pieuvre a-t-elle ?|Trois|Un|Deux|Huit|Et son sang est bleu, parce qu’il contient du cuivre.
+N1|Que fait l’écureuil roux en hiver ?|Il reste actif|Il hiberne jusqu’en mars|Il part vers le sud|Il devient blanc|Il dort beaucoup, mais il sort chaque jour ou presque visiter ses cachettes.
+N1|Lequel de ces animaux hiberne vraiment ?|Le hérisson|Le renard|Le lièvre|Le chevreuil|Son cœur ralentit jusqu’à une vingtaine de battements par minute.
+N2|Quel conifère perd toutes ses aiguilles en automne ?|Le mélèze|Le sapin|L’épicéa|Le pin sylvestre|Elles deviennent jaune d’or avant de tomber.
+N1|Comment lit-on l’âge d’un arbre coupé ?|En comptant ses cernes|En mesurant son écorce|En comptant ses branches|En pesant une bûche|Un cerne par an : une partie claire au printemps, une partie foncée en été.
+N2|Que fait un jeune tournesol au fil de la journée ?|Il suit le soleil|Il tourne toujours à gauche|Il se referme à midi|Il regarde le nord|Une fois en fleur, il ne bouge plus et reste tourné vers l’est.
+N1|Lequel de ces champignons est mortel ?|L’amanite phalloïde|La girolle|Le cèpe de Bordeaux|La trompette de la mort|Malgré son nom, la trompette de la mort est délicieuse. Au moindre doute, on ne mange rien avant l’avis d’un pharmacien ou d’un mycologue.
+N2|Que mangent les chenilles du papillon paon-du-jour ?|Des orties|Des roses|Des feuilles de chêne|De l’écorce|Garder un coin d’orties au jardin, c’est nourrir de futurs papillons.
+N2|Combien d’yeux une abeille a-t-elle ?|Cinq|Deux|Huit|Trois|Deux grands yeux à facettes, et trois tout petits au sommet de la tête.
+N1|Comment une abeille indique-t-elle une bonne adresse aux autres ?|En dansant|En bourdonnant plus fort|En laissant une trace|En rapportant la fleur|L’angle de sa danse donne la direction, et sa durée la distance.
+N2|Combien de temps vit un éphémère adulte ?|De quelques heures à quelques jours|Un mois|Un an|Dix ans|Mais il a souvent passé un an ou plus sous l’eau, à l’état de larve.
+N2|Qu’est-ce qu’un lichen ?|Un champignon et une algue réunis|Une mousse très sèche|Une petite fougère|Une moisissure de l’écorce|Le champignon offre l’abri, l’algue fournit le repas.
+N1|De quelle couleur est la peau de l’ours polaire ?|Noire|Blanche|Rose|Grise|Et ses poils ne sont pas vraiment blancs : ils sont transparents.
+N1|Quelle quantité de bambou un panda mange-t-il par jour ?|Plus de dix kilos|Une poignée|Cent grammes|Deux cents kilos|Le bambou nourrit mal : le panda passe donc une bonne partie de la journée à en mâcher.
+N2|Quel arbre détient le record de hauteur ?|Le séquoia de Californie|Le baobab|Le chêne|Le peuplier|Le plus haut dépasse cent quinze mètres : un immeuble de près de quarante étages.
+N1|Quel est le seul mammifère capable de voler vraiment ?|La chauve-souris|L’écureuil volant|Le lémurien|L’opossum|L’écureuil volant, lui, ne fait que planer : il descend sans pouvoir remonter.
+N1|Comment les chauves-souris chassent-elles dans le noir ?|Grâce à l’écho de leurs cris|Grâce à leur odorat|Grâce à leurs moustaches|En suivant les chouettes|Des cris si aigus que nos oreilles ne les entendent pas.
+N2|Comment chante le grillon ?|En frottant ses ailes|En frottant ses dents|En tapant du pied|En soufflant|Le criquet, lui, frotte ses pattes contre ses ailes.
+N1|Comment s’appelle l’étape entre la chenille et le papillon ?|La chrysalide|Le têtard|La larve|Le bourgeon|À l’intérieur, presque tout le corps se transforme.
+N2|Quelle plante des tourbières attrape des insectes ?|Le droséra|La bruyère|Le jonc|La myrtille|Ses feuilles portent des gouttes collantes qui brillent comme de la rosée.
+N1|Combien de feuilles le trèfle porte-bonheur a-t-il ?|Quatre|Deux|Trois|Sept|On en trouve à peu près un sur cinq mille.
+N2|Quelle fleur nous donne la vanille ?|Une orchidée|Une rose|Un lis|Un jasmin|Presque partout, il faut féconder chaque fleur à la main, une par une.
+N2|De quelle fleur vient le safran ?|D’un crocus|D’un tournesol|D’une tulipe|D’un souci|Il faut environ cent cinquante fleurs pour en obtenir un gramme.
+N2|Quel est le fruit du hêtre ?|La faîne|Le gland|La samare|La châtaigne|Les pinsons du Nord viennent parfois en nuées pour s’en régaler.
+N1|Comment s’appellent les petites hélices de l’érable ?|Des samares|Des chatons|Des bogues|Des faînes|En tournant, elles tombent moins vite et le vent les emporte plus loin.
+N2|Quel animal a des empreintes digitales très proches des nôtres ?|Le koala|Le hérisson|La loutre|L’ours brun|Même au microscope, on peut s’y tromper.
+N2|Comment dort un dauphin ?|Avec une moitié du cerveau à la fois|Au fond de l’eau|Sur la plage|Il ne dort jamais|L’autre moitié pense à respirer, et surveille.
+N1|Quel animal court le plus vite ?|Le guépard|Le lion|Le cheval|Le lièvre|Autour de cent kilomètres à l’heure, mais seulement sur quelques centaines de mètres.
+N1|Que mange surtout la taupe ?|Des vers de terre|Des carottes|Des racines|Des fleurs|Elle passe à travers les racines du potager, mais elle ne les mange pas.
+N1|Comment s’appelle la femelle du cerf ?|La biche|La chevrette|La laie|La hase|La chevrette est la femelle du chevreuil, la laie celle du sanglier, la hase celle du lièvre.
+N1|Comment s’appelle le petit du sanglier ?|Le marcassin|Le faon|Le levraut|Le renardeau|Son pelage rayé disparaît au bout de quelques mois.
+N2|Quel animal a les plus grands yeux ?|Le calmar colossal|L’éléphant|L’autruche|Le cheval|Près de vingt-sept centimètres de diamètre : plus grands qu’un ballon de football.
+N1|Qu’est-ce que le corail ?|Un animal|Une plante|Une roche|Un champignon|Des milliers de petits polypes, qui construisent ensemble un squelette de calcaire.
+N2|Pourquoi le cheval peut-il dormir debout ?|Ses jambes se bloquent toutes seules|Il s’appuie toujours à un mur|Il ne dort que d’un œil|Il est trop lourd pour se coucher|Mais pour rêver, il doit quand même s’allonger un peu.
+N2|Que signifie une pomme de pin bien refermée ?|L’air est humide|Il va faire très chaud|Le pin est malade|C’est la nuit|Ses écailles se ferment à l’humidité et s’ouvrent quand l’air est sec.
+N2|De combien certains bambous peuvent-ils grandir en un jour ?|Presque un mètre|Un millimètre|Un centimètre|Dix mètres|On pourrait presque les voir pousser.
+N1|Que veut dire « à feuilles caduques » ?|Qui perd ses feuilles chaque année|Qui reste vert toute l’année|Aux feuilles piquantes|Aux feuilles comestibles|Le contraire, c’est « à feuilles persistantes », comme le houx.
+N2|Pourquoi certaines feuilles jaunissent-elles en automne ?|Le vert disparaît et laisse voir le jaune|Elles manquent d’eau|Le soleil les brûle|Le froid les colore|Le jaune était là depuis le printemps, caché sous la chlorophylle.
+N1|Qu’est-ce qu’un ver luisant ?|Un coléoptère|Un ver de terre|Une chenille|Une limace|C’est la femelle, sans ailes, qui brille dans l’herbe pour attirer les mâles.
+N1|Que disent les points d’une coccinelle ?|Son espèce|Son âge|Son humeur|Le nombre de ses petits|La plus connue chez nous en porte sept.
+N2|Quel animal devient blanc en hiver, sauf le bout de la queue ?|L’hermine|Le blaireau|Le loir|La loutre|Le bout reste noir. C’est l’emblème de la Bretagne.
+N2|Comment le saumon retrouve-t-il la rivière où il est né ?|À l’odeur|Aux étoiles|À la température|En suivant sa mère|Il garde en mémoire l’odeur de l’eau de son enfance.
+N2|Où l’anguille d’Europe part-elle pondre ?|Dans la mer des Sargasses|Dans la mer Noire|Au large de l’Islande|Dans le lac Léman|Des milliers de kilomètres de voyage, et personne n’a encore vu la ponte.
+N2|Qui sème le gui d’arbre en arbre ?|Des oiseaux|Le vent|Les fourmis|L’écureuil|La grive draine en mange les baies, et les graines collantes restent sur les branches.
+N2|Que faut-il savoir à propos du muguet ?|Il est toxique|Il se mange en salade|Il ne fleurit que la nuit|Il pousse dans la mer|Toute la plante l’est, et même l’eau du vase.
+N1|Combien de pattes une araignée a-t-elle ?|Huit|Six|Dix|Douze|Six, c’est pour les insectes. L’araignée n’en est pas un.
+N2|Quel est le rôle des lombrics dans un jardin ?|Ils aèrent et enrichissent la terre|Ils mangent les limaces|Ils pollinisent les fleurs|Aucun|Darwin leur a consacré son dernier livre.
+N2|Quel oiseau… ou plutôt quel mammifère pond des œufs ?|L’ornithorynque|Le castor|Le pangolin|Le tatou|Il a un bec, des pattes palmées, et allaite pourtant ses petits.
+N1|Que devient un têtard ?|Une grenouille ou un crapaud|Un poisson|Un lézard|Une libellule|Ses pattes arrière poussent d’abord, puis sa queue disparaît.
+N2|Quel insecte marche sur l’eau ?|Le gerris|Le hanneton|Le perce-oreille|La cigale|Ses pattes couvertes de poils ne percent pas la surface. On l’appelle à tort araignée d’eau.
+N2|Combien de temps une cigale passe-t-elle sous terre avant de chanter ?|Plusieurs années|Une semaine|Un mois|Elle n’y va jamais|Puis elle sort à l’air libre. Seuls les mâles chantent, pendant quelques semaines.
+N1|Quel arbre donne les châtaignes ?|Le châtaignier|Le marronnier|Le chêne|Le charme|Les marrons du marronnier d’Inde ressemblent aux châtaignes, mais ils sont toxiques.
+N2|Quel est l’arbre des cimetières et des arcs anglais ?|L’if|Le bouleau|Le saule|Le platane|Il peut vivre plus de mille ans. Presque tout chez lui est toxique.
+N1|Que stocke le chameau dans ses bosses ?|De la graisse|De l’eau|De l’air|Du sable|Il en a deux. Le dromadaire n’en a qu’une.
+O1|Quel oiseau casse les coquilles d’escargot sur une pierre ?|La grive musicienne|La mésange bleue|Le pigeon ramier|L’hirondelle rustique|Elle revient souvent à la même pierre, qu’on appelle son enclume.
+O2|Quel oiseau bâtit plusieurs nids, puis laisse la femelle choisir ?|Le troglodyte|Le coucou|Le cygne|Le pigeon|Le mâle construit de petites boules de mousse. La femelle en garnit une seule de plumes.
+O1|Comment s’appelle le petit de l’aigle ?|L’aiglon|L’aiglefin|L’aiguillon|L’oison|L’aiglefin, lui, est un poisson.
+O1|Comment s’appelle le petit de la cigogne ?|Le cigogneau|Le caneton|Le héronneau|L’aiglon|Il quitte le nid au bout de deux mois environ.
+O2|Comment s’appelle le petit du cygne ?|Le cygneau|Le jars|L’oison|Le caneton|Son duvet est gris. C’est lui, le Vilain Petit Canard du conte.
+O1|Comment la cigogne adulte se fait-elle entendre ?|Elle claque du bec|Elle roucoule|Elle jacasse|Elle hulule|Elle n’a presque pas de voix. On dit qu’elle craquette.
+O1|Quel oiseau roucoule ?|Le pigeon|Le merle|La mouette|Le corbeau|La tourterelle aussi.
+O1|Quel oiseau jacasse ?|La pie|Le cygne|Le hibou|Le héron|D’où l’expression « bavard comme une pie ».
+O2|Quel oiseau grisolle ?|L’alouette|La poule|Le canard|Le corbeau|On dit aussi qu’elle tirelire.
+O2|Qui zinzinule ?|La mésange|Le dindon|L’oie|Le grand-duc|La fauvette aussi. Le mot imite leur petit chant.
+O1|À quoi reconnaît-on un merle mâle ?|Il est noir, à bec jaune|Il est brun moucheté|Il a le ventre rouge|Il a une huppe|La femelle est brune. On l’appelle la merlette.
+O1|Quel pic pousse une sorte de grand rire ?|Le pic vert|Le pic épeiche|Le pic noir|Le pic épeichette|Il cherche souvent à manger au sol, dans l’herbe.
+O2|Que mange surtout le pic vert ?|Des fourmis|Des poissons|Des glands|Des souris|Il les attrape avec une longue langue collante.
+O2|Où le pic range-t-il sa très longue langue ?|Autour de son crâne|Dans son jabot|Sous son aile|Dans sa queue|Les os souples qui la portent contournent la tête, sous la peau.
+O1|Combien de doigts la plupart des oiseaux ont-ils à chaque patte ?|Quatre|Cinq|Deux|Six|Trois vers l’avant et un vers l’arrière, le plus souvent.
+O2|Combien de doigts l’autruche a-t-elle à chaque patte ?|Deux|Quatre|Cinq|Sept|C’est le seul oiseau dans ce cas, et le plus rapide à la course.
+O1|Qu’ont de particulier les os de beaucoup d’oiseaux ?|Ils sont en partie creux|Ils sont en cartilage|Ils sont pleins d’huile|Ils sont pleins de sable|De petites traverses, à l’intérieur, les rendent solides quand même.
+O2|Comment s’appelle l’organe du chant des oiseaux ?|La syrinx|Le larynx|Le gésier|Le jabot|Elle se trouve tout en bas de la trachée. Certains oiseaux chantent ainsi deux notes à la fois.
+O2|Pourquoi certains oiseaux avalent-ils de petits cailloux ?|Pour broyer leur repas|Pour se rafraîchir|Pour polir leur bec|Pour colorer leurs œufs|Les oiseaux n’ont pas de dents : les graviers travaillent dans le gésier.
+O1|Pourquoi un oiseau gonfle-t-il ses plumes en hiver ?|Pour garder sa chaleur|Pour faire peur|Pour voler plus vite|Pour chanter plus fort|L’air pris entre les plumes isole comme un édredon.
+O2|Pourquoi les canards se lissent-ils si souvent les plumes ?|Pour les huiler|Pour les teindre|Pour les arracher|Pour les rafraîchir|Une petite glande, près de la queue, produit la graisse qui les garde étanches.
+O1|Où le macareux niche-t-il ?|Dans un terrier|Dans un sapin|Sur un clocher|Sur un radeau|Il le creuse avec son bec et ses pattes, ou il s’installe dans celui d’un lapin.
+O2|Que devient le bec du macareux en hiver ?|Il perd ses plaques colorées|Il tombe tout entier|Il double de longueur|Il devient vert|Les belles couleurs reviennent pour la saison des nids.
+O2|Quel oiseau construit un nid flottant ?|Le grèbe huppé|Le héron cendré|Le martinet noir|Le faucon pèlerin|Il l’amarre aux roseaux et le répare avec des plantes d’eau.
+O2|Comment les grèbes promènent-ils leurs tout-petits ?|Sur leur dos|Dans leur bec|Dans une poche|Entre leurs pattes|Les poussins rayés se glissent entre les plumes des parents.
+O2|Que s’offrent les grèbes huppés pendant leur danse ?|Des plantes d’eau|Des cailloux|Des coquillages|Des plumes|Ils se dressent face à face, poitrine contre poitrine, en secouant la tête.
+O2|De quelle hauteur le fou de Bassan plonge-t-il ?|Trente mètres, parfois plus|Un mètre à peine|Jusqu’à trois cents mètres|Il ne plonge jamais|De petits sacs d’air, sous sa peau, amortissent le choc.
+O1|Où la plupart de nos hirondelles passent-elles l’hiver ?|En Afrique|En Norvège|En Islande|Dans nos greniers|Elles franchissent la Méditerranée, puis le Sahara.
+O1|Dans quelle formation les grues voyagent-elles ?|En V|En cercle|En carré|En étoile|Chaque oiseau profite de l’air que soulève l’aile de celui qui le précède.
+O2|Qu’est-ce qui guide les oiseaux migrateurs ?|Le Soleil, les étoiles et le magnétisme|Le bruit de la mer|L’odeur des fleurs|Les panneaux routiers|Beaucoup utilisent aussi les fleuves, les côtes et les montagnes.
+O2|Quand la plupart des petits oiseaux migrateurs voyagent-ils ?|La nuit|À midi|Sous l’orage|Seulement le dimanche|L’air est plus frais, plus calme, et les rapaces de jour dorment.
+O1|Comment appelle-t-on un oiseau qui ne migre pas ?|Sédentaire|Nocturne|Palmipède|Échassier|La plupart des pies passent ainsi toute leur vie au même endroit.
+O1|Que mange surtout la chouette hulotte ?|De petits rongeurs|Des graines|Des fruits|De l’herbe|Elle les repère surtout à l’oreille, depuis une branche.
+O1|Quel est le plus grand hibou d’Europe ?|Le grand-duc|Le moyen-duc|Le petit-duc|La hulotte|Ses ailes ouvertes peuvent dépasser un mètre soixante-dix.
+O2|Quelle est la plus petite chouette d’Europe ?|La chevêchette|La hulotte|L’effraie|Le harfang|Dix-huit centimètres à peine : moins qu’un étourneau.
+O1|Quel oiseau est l’emblème de la Nouvelle-Zélande ?|Le kiwi|L’émeu|Le paon|Le toucan|Il ne vole pas, et ses narines sont tout au bout de son bec.
+O2|Quel oiseau figure sur les armoiries des États-Unis ?|Le pygargue à tête blanche|Le condor de Californie|Le faucon pèlerin|Le grand-duc d’Amérique|On le traduit souvent par « aigle », mais c’est un cousin de notre pygargue.
+O2|Quel oiseau se tient au milieu du drapeau de l’Ouganda ?|Une grue|Un paon|Un flamant|Un vautour|C’est la grue royale, coiffée d’une couronne de plumes dorées.
+O1|Quel oiseau disparu vivait sur l’île Maurice ?|Le dodo|L’émeu|Le kiwi|Le pélican|Ce gros cousin du pigeon ne savait pas voler. Il a disparu au XVIIe siècle.
+O1|Quel oiseau est réputé pour savoir répéter des centaines de mots ?|Le gris du Gabon|Le pigeon ramier|Le flamant rose|Le héron cendré|Ce perroquet peut même associer certains mots à des objets ou à des couleurs.
+O1|Quel oiseau d’Amérique porte un énorme bec coloré ?|Le toucan|Le kiwi|L’ibis|Le manchot|Ce bec est très léger, et il l’aide à évacuer la chaleur.
+O1|Quel oiseau a une grande poche sous le bec ?|Le pélican|Le héron|La cigogne|Le cygne|Il s’en sert comme d’une épuisette, pas comme d’un garde-manger.
+O2|Quel oiseau a un bec fin, courbé vers le haut ?|L’avocette|Le courlis|La bécasse|L’huîtrier|Elle le promène de gauche à droite dans l’eau, comme une faux.
+O2|Quel oiseau du bord de mer a un long bec courbé vers le bas ?|Le courlis|L’avocette|Le goéland|Le pingouin|Il va chercher les vers bien au fond de la vase.
+O1|Quel oiseau plonge le plus profond ?|Le manchot empereur|Le canard colvert|Le pélican|Le martin-pêcheur|On l’a suivi à plus de cinq cents mètres sous la surface.
+O1|Où vivent les manchots empereurs ?|En Antarctique|Au pôle Nord|En Islande|En Sibérie|Les ours polaires vivent à l’autre bout du monde : ils ne se rencontrent jamais.
+O2|Comment s’appelle le lieu où les tétras viennent parader ?|Une place de chant|Une volière|Une couvée|Une héronnière|On dit aussi une arène.
+O2|Qu’est-ce qu’une héronnière ?|Une colonie de hérons|Un petit héron|Une mare à grenouilles|Un filet de pêche|Les nids sont souvent en haut des grands arbres, les uns près des autres.
+O2|Quel oiseau tisse et noue vraiment son nid avec des herbes ?|Le tisserin|Le pigeon|La buse|Le cormoran|Il travaille avec son bec et ses pattes, en partant d’un simple anneau.
+O2|Quel oiseau d’Australie décore sa tonnelle avec des objets bleus ?|Le jardinier satiné|L’émeu|Le cygne noir|Le kookaburra|Fleurs, plumes, bouchons : tout ce qui est bleu l’intéresse.
+O2|Quel oiseau peut imiter le bruit d’un appareil photo ?|L’oiseau-lyre|Le condor|Le manchot|La grue cendrée|Il vit en Australie et recopie surtout le chant des autres oiseaux.
+O1|Que peut-on offrir aux oiseaux du jardin en hiver ?|Des graines de tournesol|Du lait|Des chips|Du pain salé|Le pain les nourrit mal, et ils digèrent mal le lait.
+O1|Quand vaut-il mieux arrêter de remplir la mangeoire ?|Au début du printemps|À Noël|Les jours de gel|Jamais|Il y a de nouveau des insectes partout, et c’est ce qu’il faut aux petits.
+O2|Pourquoi laver régulièrement une mangeoire ?|Pour éviter les maladies|Pour qu’elle brille|Pour attirer les chats|Pour chasser les mésanges|Beaucoup d’oiseaux s’y croisent, et les microbes aussi.
+O2|Quel diamètre donner au trou d’un nichoir à mésanges bleues ?|Moins de trois centimètres|Huit centimètres|Douze centimètres|Vingt centimètres|Avec vingt-huit millimètres, la mésange bleue passe, mais pas le moineau domestique.
+O2|Quel grand rapace mange surtout des os ?|Le gypaète barbu|L’aigle royal|Le milan noir|L’autour|Il lâche les plus gros sur les rochers pour les briser.
+O1|Comment l’aigle royal repère-t-il ses proies ?|À la vue|À l’odorat|Au goût|Au hasard|Il distingue les détails bien plus loin que nous.
+O2|Comment appelle-t-on le vol sur place du faucon crécerelle ?|Le Saint-Esprit|La feuille morte|Le looping|La murmuration|Face au vent, il bat des ailes et sa tête ne bouge presque pas.
+O2|Pourquoi la bécasse voit-elle même derrière elle ?|Ses yeux sont haut et en arrière|Sa tête tourne en rond|Elle a quatre yeux|Elle utilise ses plumes|Elle surveille ainsi les alentours pendant que son bec fouille la terre.
+O2|Quel est le plus petit oiseau du monde ?|Un colibri de Cuba|Le roitelet huppé|Le troglodyte mignon|Le moineau friquet|Le colibri d’Elena mesure cinq ou six centimètres, bec et queue compris.
+O1|Où vivent les colibris sauvages ?|En Amérique|En Afrique|En Europe|En Océanie|Il en existe plus de trois cents espèces, de l’Alaska à la Terre de Feu.
+O2|Quel oiseau a un bec plus long que son corps ?|Le colibri porte-épée|Le pélican blanc|La cigogne|Le toucan toco|Il peut ainsi boire au fond des fleurs les plus profondes.
+O1|Pourquoi le canard colvert bascule-t-il, la queue en l’air ?|Pour manger sous l’eau|Pour se sécher|Pour dormir|Pour saluer|Il broute les plantes du fond sans plonger tout entier.
+O2|De quel canard sauvage descendent presque tous les canards de ferme ?|Le colvert|L’eider|Le tadorne|La sarcelle|Sauf le canard de Barbarie, qui vient d’Amérique.
+O2|D’où vient le dindon ?|D’Amérique du Nord|De Turquie|D’Inde|D’Égypte|Son nom vient pourtant de « coq d’Inde » : l’Amérique s’appelait alors les Indes.
+O2|À quel oiseau doit-on le mot « édredon » ?|L’eider|L’épervier|L’étourneau|L’émeu|La femelle garnit son nid d’un duvet d’une douceur exceptionnelle.
+O2|À quoi sert la bague qu’on pose à la patte de certains oiseaux ?|À suivre leurs voyages|À les empêcher de voler|À les décorer|À les réchauffer|Un numéro unique permet de savoir où l’oiseau a été vu, et quand.
+O2|Quel oiseau peut vivre plus de soixante-dix ans ?|L’albatros|Le rouge-gorge|La mésange|Le moineau|Une femelle nommée Wisdom, baguée en 1956, élevait encore un petit à plus de soixante-dix ans.
+O2|Avec quoi les pigeons nourrissent-ils leurs tout-petits ?|Un « lait » venu du jabot|Des vers de terre|Des graines entières|Des insectes|Le père en fabrique aussi bien que la mère.
+O1|De quelle couleur sont les tout jeunes flamants ?|Gris|Roses|Bleus|Rouges|Le rose viendra plus tard, en mangeant.
+O1|Où les flamants roses nichent-ils en France ?|En Camargue|En Alsace|En Bretagne|Dans les Alpes|Des milliers de couples s’y installent au printemps, sur des îlots.
+O1|À quoi sert surtout un nid ?|À élever les petits|À dormir toute l’année|À ranger des provisions|À s’abriter de la pluie|Le reste du temps, la plupart des oiseaux dorment ailleurs.
+O1|Combien d’œufs de poule un œuf d’autruche vaut-il ?|Plus de vingt|Deux|Cinq|Une centaine|Il pèse environ un kilo et demi. Sa coquille fait deux millimètres d’épaisseur.
+O2|Comment appelle-t-on un poussin qui quitte le nid à peine né ?|Nidifuge|Nidicole|Sédentaire|Rapace|Les petits merles, eux, naissent nus et restent au nid : ils sont nidicoles.
+O2|Comment s’appellent les grandes plumes de l’aile ?|Les rémiges|Les moustaches|Les caroncules|Les pelotes|Celles de la queue s’appellent les rectrices.
+O2|Quel oiseau débarrasse les buffles d’Afrique de leurs tiques ?|Le pique-bœuf|Le toucan|Le manchot|La pie bavarde|Il se promène sur leur dos, et même sur leur museau.
+O2|Quel petit héron blanc accompagne les vaches ?|Le garde-bœufs|Le butor|Le bihoreau|Le blongios|Les sabots font sauter les insectes, il n’a plus qu’à se servir.
+O2|Quel rapace est revenu planer au-dessus des Grands Causses depuis 1981 ?|Le vautour fauve|Le harfang|Le balbuzard|Le milan noir|On l’y a réintroduit, et la colonie compte aujourd’hui des centaines de couples.
+O2|À quel groupe appartient plus de la moitié des oiseaux du monde ?|Les passereaux|Les rapaces|Les échassiers|Les palmipèdes|Merles, mésanges, moineaux, hirondelles et même corbeaux en font partie.
+O1|Qu’est-ce qu’un échassier ?|Un oiseau à longues pattes|Un oiseau de nuit|Un oiseau qui imite|Un oiseau de cage|Le héron, la grue et la cigogne marchent dans l’eau sans se mouiller le ventre.
+O2|Qu’appelle-t-on le « miroir » d’un canard ?|Une tache brillante sur l’aile|Son reflet dans l’eau|Son œil|Une plume blanche au menton|Celui du colvert est bleu violacé, bordé de blanc.
+O1|Lequel de ces oiseaux est un cousin du corbeau ?|Le geai|Le merle|L’étourneau|Le martinet|Pies, choucas et geais forment avec lui la famille des corvidés.
+O2|Quel arbre des Alpes le cassenoix moucheté aide-t-il à se répandre ?|Le pin cembro|Le châtaignier|Le hêtre|Le peuplier|Il enterre ses graines par milliers, et n’en retrouve pas toujours la totalité.
+O1|Quelle est l’envergure d’un aigle royal ?|Environ deux mètres|Cinquante centimètres|Environ cinq mètres|Dix mètres|La femelle est plus grande que le mâle.
+O2|Combien de fois par jour un couple de mésanges apporte-t-il à manger au nid ?|Des centaines de fois|Une dizaine de fois|Deux fois|Une seule fois|Surtout des chenilles, et il peut y avoir une dizaine de becs à remplir.
+O2|Quel oiseau gris et rouge grimpe le long des falaises ?|Le tichodrome échelette|Le bouvreuil|Le jaseur|Le macareux|On le surnomme l’oiseau-papillon, à cause de ses ailes arrondies.
+O2|Quel petit oiseau grimpe en spirale autour des troncs ?|Le grimpereau|Le rouge-gorge|La bergeronnette|L’alouette|Arrivé en haut, il s’envole vers le pied de l’arbre suivant.
+O1|Quel oiseau des champs chante en montant tout droit dans le ciel ?|L’alouette|La perdrix|Le faisan|La caille|Elle peut tenir plusieurs minutes, si haut qu’on ne la voit plus.
+O2|Que semble dire le chant de la caille ?|« Paye tes dettes »|« Cocorico »|« Au revoir »|« Où es-tu ? »|Trois notes sèches, au milieu des blés, souvent le soir.
+O2|Combien d’œufs la femelle du coucou pond-elle dans un nid ?|Un seul|Cinq|Une douzaine|Aucun|Mais elle visite beaucoup de nids au cours d’un même printemps.
+O2|Quel oiseau peut relier l’Alaska à l’Océanie sans se poser ?|La barge rousse|Le moineau|Le pigeon|Le faisan|Plus de onze mille kilomètres, en une dizaine de jours.
+O2|Quel oiseau franchit l’Himalaya pendant sa migration ?|L’oie à tête barrée|Le canard mandarin|Le paon bleu|Le martin-pêcheur|On l’a suivie à plus de sept mille mètres d’altitude.
+O1|Quel oiseau vert venu d’ailleurs s’est installé dans des parcs parisiens ?|La perruche à collier|Le pic vert|Le verdier|Le loriot|Elle vit d’habitude en Afrique et en Asie. Des oiseaux échappés ont fait souche.
+O1|Pourquoi des oiseaux se cognent-ils aux vitres ?|Ils y voient le ciel et les arbres|Ils veulent entrer|Ils aiment le bruit|Ils sont myopes|Des motifs rapprochés, collés sur la vitre, les aident beaucoup.
+O1|Que faire d’un jeune merle déjà emplumé, posé par terre ?|Le laisser tranquille|L’emporter chez soi|Lui donner du lait|Le baigner|Ses parents le nourrissent encore. Si un chat rôde, on le pose sur une branche.
+O2|Quel oiseau se frotte parfois les plumes avec des fourmis ?|Le geai|Le cygne|Le macareux|L’autruche|Leur acide chasse peut-être les parasites : les savants en débattent encore.
+O1|Que fait un moineau qui se roule dans la poussière ?|Il entretient ses plumes|Il cherche des vers|Il a perdu son nid|Il se camoufle|La poussière absorbe le gras et gêne les parasites.
+O2|Quel oiseau tient son nom de son cri, « oup-oup-oup » ?|La huppe|La hulotte|Le hibou|Le héron|Même son nom latin, Upupa, l’imite.
+O1|Quel oiseau peut-on entendre dire son propre nom au printemps ?|Le coucou|Le merle|Le canard|Le cygne|Seul le mâle fait « coucou ». La femelle lance une sorte de glouglou.
+O2|Que fait l’huîtrier pie de son long bec orange ?|Il ouvre des coquillages|Il pêche des crevettes au vol|Il creuse des arbres|Il tisse son nid|Moules et coques lui résistent rarement.
+O1|Que porte la femelle du faisan ?|Un plumage brun discret|Une longue queue dorée|Une crête rouge|Un collier blanc|Elle couve au sol : mieux vaut ne pas se faire remarquer.
+N1|Quel animal construit des barrages ?|Le castor|La loutre|La taupe|Le hérisson|L’entrée de sa hutte est sous l’eau, bien cachée.
+N2|Combien de vertèbres la girafe a-t-elle dans le cou ?|Sept|Quinze|Trente|Cent|Autant que nous. Les siennes sont juste très longues.
+N1|Quel est le plus gros animal terrestre ?|L’éléphant d’Afrique|Le rhinocéros|L’hippopotame|La girafe|Un grand mâle pèse plus de cinq tonnes.
+N2|Quel est le plus grand poisson du monde ?|Le requin-baleine|Le thon rouge|Le requin blanc|L’espadon|Il se nourrit surtout de plancton, la gueule grande ouverte.
+N1|Que ne faut-il jamais donner à un hérisson ?|Du lait|De l’eau|Des insectes|Des vers|Il le digère très mal. Un peu d’eau dans une soucoupe lui suffit.
+N1|Où vit le lapin de garenne ?|Dans un terrier|Dans un gîte|Dans une bauge|Dans une hutte|Le lièvre, lui, dort dans un simple creux d’herbe : le gîte.
+N2|Qu’est-ce que la bauge ?|Le lit du sanglier|Le petit du blaireau|Le cri du cerf|La queue du renard|Il la creuse dans la boue ou les feuilles mortes, au plus calme du bois.
+N1|Comment s’appelle la femelle du sanglier ?|La laie|La biche|La hase|La renarde|Et le petit rayé qui la suit est un marcassin.
+N2|Comment s’appelle la femelle du lièvre ?|La hase|La laie|La lapine|La biche|Ses petits naissent les yeux ouverts, déjà couverts de poils.
+N1|Que perd le cerf à la fin de l’hiver ?|Ses bois|Ses dents|Sa queue|Ses sabots|Ils repoussent en quelques mois, souvent plus grands qu’avant.
+N1|Que fait le cerf à l’automne ?|Il brame|Il hulule|Il hiberne|Il mue en blanc|On l’entend de très loin, à la tombée de la nuit.
+N2|Quel animal glapit ?|Le renard|L’âne|Le cheval|Le canard|Il aboie aussi, d’une petite voix éraillée.
+N1|Quel animal barrit ?|L’éléphant|Le lion|Le chameau|Le loup|Il produit aussi des grondements si graves que nous ne les entendons pas.
+N2|Quel animal blatère ?|Le chameau|La vache|La chèvre|Le blaireau|Le dromadaire aussi.
+N2|Quel petit animal du jardin a des milliers de dents ?|L’escargot|Le hérisson|La taupe|Le lézard|Minuscules, elles couvrent sa langue, qui râpe comme une lime.
+N1|Que fait le lézard pour échapper à un danger ?|Il abandonne sa queue|Il change de tête|Il devient bleu|Il s’envole|Elle repousse, un peu plus courte.
+N1|À quoi servent les moustaches du chat ?|À sentir ce qui l’entoure|À goûter|À entendre|À rester au chaud|Elles l’aident à savoir si un passage est assez large.
+N1|Combien de poches l’estomac d’une vache a-t-il ?|Quatre|Une|Deux|Dix|L’herbe avalée remonte pour être mâchée une seconde fois : c’est la rumination.
+N1|D’où vient la soie des foulards ?|D’une chenille|D’un mouton|D’une fleur|D’un lapin|Le ver à soie file un cocon fait d’un seul fil, long de plusieurs centaines de mètres.
+N2|Que mange le ver à soie ?|Des feuilles de mûrier|Du coton|Des roses|De la laine|Et presque rien d’autre.
+N1|Avec quoi l’abeille fabrique-t-elle le miel ?|Le nectar des fleurs|La rosée|La sève des sapins seulement|La pluie|Elle le transporte dans un petit réservoir, puis la ruche le fait sécher.
+N2|Combien de miel une abeille ouvrière produit-elle dans sa vie ?|Moins d’une cuillère à café|Un pot entier|Dix pots|Un seau|Un pot représente donc le travail de centaines d’abeilles.
+N2|Qu’est-ce qu’un orvet ?|Un lézard sans pattes|Un petit serpent|Un gros ver|Une anguille|Contrairement aux serpents, il peut fermer les paupières.
+N1|Quel arbre porte des glands ?|Le chêne|Le hêtre|L’érable|Le tilleul|Il lui faut souvent plusieurs dizaines d’années avant de donner les premiers.
+N1|Quel arbre se reconnaît à son écorce blanche ?|Le bouleau|Le chêne|Le noyer|Le cerisier|Il est l’un des premiers à pousser sur un terrain nu.
+N1|Avec l’écorce de quel arbre fait-on des bouchons ?|Le chêne-liège|Le bouleau|Le platane|Le sapin|On la récolte tous les neuf ans au moins, et elle repousse.
+N2|Quel arbre a mis les chimistes sur la piste de l’aspirine ?|Le saule|Le noisetier|Le cyprès|Le figuier|Son écorce contient de la salicine. On s’en servait déjà contre la fièvre au XVIIIe siècle.
+N2|Quel âge ont les plus vieux arbres du monde ?|Près de 5 000 ans|Près de 500 ans|Près de 1 000 ans|Près de 200 ans|Des pins de Californie, déjà debout à l’époque des pyramides.
+N2|Quelle est la plus grande fleur du monde ?|La rafflésie|Le tournesol|Le nénuphar|La pivoine|Elle atteint près d’un mètre de large et sent la viande avariée.
+N1|Quelle plante replie ses feuilles quand on la touche ?|La sensitive|L’ortie|Le lierre|La menthe|On l’appelle aussi mimosa pudique.
+N1|Quelle fleur jaune devient une boule de plumets que l’on souffle ?|Le pissenlit|La jonquille|Le bouton-d’or|Le tournesol|Chaque plumet emporte une graine, parfois très loin.
+N1|Quelle petite fleur blanche annonce la fin de l’hiver ?|Le perce-neige|Le coquelicot|La lavande|Le bleuet|Cette fleur s’ouvre souvent dès janvier ou février.
+N1|Quel jour offre-t-on du muguet ?|Le 1er mai|Le 14 juillet|Le 25 décembre|Le 21 juin|Joli, parfumé… et toxique, même l’eau du vase.
+N2|Quel champignon se cueille surtout au printemps ?|La morille|Le cèpe|La trompette-de-la-mort|Le pied-de-mouton|Elle ne se mange que bien cuite : crue, elle est toxique.
+N1|Comment appelle-t-on un cercle de champignons dans l’herbe ?|Un rond de sorcière|Une ronde de nuit|Un puits d’amour|Une couronne de roi|Le champignon grandit sous terre et s’élargit chaque année.
+N2|Quel être vivant s’étend sous presque dix kilomètres carrés de forêt, dans l’Oregon ?|Un champignon|Un ver|Une fourmilière|Un séquoia|Un seul armillaire, vieux de plusieurs milliers d’années.
+N2|Où se trouve la plus grande partie d’un champignon des bois ?|Sous la terre|Dans les arbres|Dans son chapeau|Dans l’eau|Le chapeau n’est que le fruit. Le reste est un réseau de filaments, le mycélium.
+N1|Pourquoi les jardiniers aiment-ils les coccinelles ?|Elles mangent les pucerons|Elles sèment des fleurs|Elles chassent les taupes|Elles arrosent|Une seule peut en croquer des dizaines par jour.
+N2|Combien d’ailes une mouche a-t-elle ?|Deux|Quatre|Six|Huit|À la place des deux autres, elle a de petits balanciers qui la stabilisent.
+N1|Combien d’ailes un papillon a-t-il ?|Quatre|Deux|Six|Huit|Elles sont couvertes d’écailles minuscules, comme les tuiles d’un toit.
+N2|Quel insecte peut tirer plus de mille fois son poids ?|Un bousier|Le moustique|Le papillon|La libellule|À notre échelle, il faudrait traîner plusieurs autobus.
+N1|Quel animal dort suspendu, la tête en bas ?|La chauve-souris|Le castor|Le renard|Le mulot|Ses griffes se bloquent toutes seules : elle tient sans effort.
+N2|Combien de petits une chauve-souris a-t-elle d’habitude par an ?|Un seul|Une dizaine|Trente|Aucun|C’est très peu pour un si petit animal, et c’est pourquoi il faut la protéger.
+N2|Quel est le mammifère le plus léger du monde ?|La musaraigne étrusque|Le mulot|Le loir|L’écureuil|Environ deux grammes. Elle vit aussi dans le sud de la France.
+N1|Combien d’heures par jour un koala passe-t-il à dormir ou à se reposer ?|Une vingtaine|Huit|Quatre|Une seule|Les feuilles d’eucalyptus nourrissent peu : il économise ses forces.
+N2|À quoi serviraient les rayures du zèbre, selon des études récentes ?|À gêner les mouches|À compter les zèbres|À courir plus vite|À se réchauffer|Les taons ont du mal à se poser sur un pelage rayé.
+N1|Quel animal de montagne siffle pour donner l’alerte ?|La marmotte|Le loup|L’ours brun|Le mouton|Un sifflement bref suffit, et tout le monde rentre au terrier.
+N2|Combien de temps la marmotte des Alpes passe-t-elle sous terre en hiver ?|Environ six mois|Une semaine|Un mois|Toute l’année|Elle bouche l’entrée du terrier avec de la terre et du foin.
+N1|De quel animal le chien descend-il ?|Du loup|Du renard|Du blaireau|De l’ours|C’est le premier animal que les humains ont apprivoisé.
+N1|Quel félin aux oreilles à pinceaux vit dans le Jura ?|Le lynx|Le puma|Le guépard|Le tigre|Très discret, il se laisse rarement voir.
+N1|Quel animal des rivières adore glisser sur la boue ?|La loutre|Le castor|Le hérisson|Le lièvre|Sa fourrure est si serrée que l’eau n’atteint pas sa peau.
+N1|Chez l’hippocampe, qui porte les petits ?|Le père|La mère|Les grands-parents|Personne|Il les garde dans une poche sur son ventre jusqu’à la naissance.
+N1|Où le poisson-clown se met-il à l’abri ?|Dans une anémone|Dans un nid|Dans une bouteille|Sous la glace|Un mucus le protège des tentacules, qui piquent les autres poissons.
+N1|Combien de bras une étoile de mer a-t-elle le plus souvent ?|Cinq|Deux|Trois|Quatre|Quand elle en perd un, il peut repousser.
+N2|Qu’est-ce qu’une éponge de mer ?|Un animal|Une algue|Un rocher|Un fruit|Fixée au fond, elle filtre l’eau toute la journée pour se nourrir.
+N2|De quelle couleur est le sang de la pieuvre ?|Bleu|Rouge|Vert|Noir|Il transporte l’oxygène avec du cuivre, et non avec du fer comme le nôtre.
+N1|De quoi une méduse est-elle surtout faite ?|D’eau|D’os|De sable|D’air|À plus de quatre-vingt-quinze pour cent.
+N2|Pourquoi le fennec a-t-il de si grandes oreilles ?|Pour évacuer la chaleur|Pour nager|Pour faire de l’ombre à ses petits|Pour planer|Elles l’aident aussi à entendre ses proies bouger sous le sable.
+N1|Où l’ours polaire vit-il ?|Autour du pôle Nord|Au pôle Sud|Dans les Alpes|En Patagonie|Il passe une bonne partie de sa vie sur la banquise.
+N2|Pourquoi le ver luisant brille-t-il ?|Pour attirer un partenaire|Pour y voir clair|Pour se réchauffer|Pour attirer les chats|C’est la femelle, sans ailes, qui allume sa lanterne dans l’herbe.
+N2|Comment chante la cigale ?|En faisant claquer deux membranes|En frottant ses pattes|En soufflant|En tapant sur l’écorce|Seul le mâle chante, et seulement quand il fait assez chaud.
+N2|Pourquoi certaines fourmis prennent-elles soin des pucerons ?|Pour leur jus sucré|Pour leur compagnie|Pour leur soie|Pour s’en faire des lits|Elles les défendent même contre les coccinelles.
+N2|Quel papillon fait chaque année le voyage entre l’Afrique et l’Europe ?|La belle-dame|Le paon-du-jour|La piéride du chou|Le machaon|Aucune ne fait l’aller et le retour : plusieurs générations se relaient.
+N2|Quel papillon jaune réapparaît dès les premiers beaux jours de février ?|Le citron|Le machaon|Le flambé|Le sphinx|Il a passé l’hiver adulte, caché dans le lierre ou sous des feuilles.
+N2|Quel papillon du jardin vole sur place, comme un colibri ?|Le moro-sphinx|Le vulcain|Le citron|La piéride|On l’appelle aussi sphinx colibri.
+N1|Quel animal peut vivre plus de cent cinquante ans ?|La tortue géante|Le hamster|Le chien|La poule|Jonathan, qui vit sur l’île de Sainte-Hélène, serait né vers 1832.
+N2|Quelle température les abeilles maintiennent-elles autour de leurs larves ?|Environ 35 °C|Environ 10 °C|Environ 20 °C|Environ 60 °C|Elles les réchauffent avec leurs muscles et les ventilent avec leurs ailes.
+N2|Quel petit animal, semblable à une marmotte, est un cousin de l’éléphant ?|Le daman|Le tatou|Le raton laveur|Le hamster|Des millions d’années les séparent, mais leurs ancêtres étaient proches.
+N2|Quel fruit rouge pousse sur l’églantier ?|Le cynorrhodon|La framboise|La groseille|La cerise|On l’appelle aussi gratte-cul, à cause des poils qu’il contient. On en fait de la confiture.
+N2|Où sont les vrais fruits de la fraise ?|Dessus : ce sont les petits grains|Au centre|Dans la queue|Sous la terre|La partie rouge et sucrée est le support de la fleur, qui a gonflé.
+N1|Pour un botaniste, qu’est-ce qu’une tomate ?|Un fruit|Une racine|Une feuille|Un champignon|Elle vient de la fleur et contient les graines.
+N2|Quelle plante textile à fleurs bleues la France cultive-t-elle plus que tout autre pays ?|Le lin|Le coton|Le chanvre|Le jute|En juin, des champs entiers bleuissent en Normandie, seulement le matin.
+N1|Quelle plante pique avec de petits poils pleins de liquide ?|L’ortie|Le trèfle|La fougère|Le lierre|On en fait pourtant une très bonne soupe : la cuisson lui ôte son piquant.
+N2|Avec quelle plante toxique confond-on parfois l’ail des ours ?|Le muguet|Le pissenlit|La menthe|Le persil|Froissée, la feuille d’ail des ours sent l’ail. Celle du muguet ne sent rien.
+N1|Comment s’appelle un groupe de loups ?|Une meute|Un banc|Un essaim|Une volée|Un banc pour les poissons, un essaim pour les abeilles, une volée pour les oiseaux.
+N2|Comment appelle-t-on un groupe de sangliers ?|Une compagnie|Un banc|Un essaim|Une meute|On dit aussi une compagnie de perdrix.
+N1|Quel animal figure sur le logo du WWF ?|Le panda géant|Le koala|Le tigre|L’éléphant|En noir et blanc, il coûtait aussi moins cher à imprimer.
+N1|Quand a lieu le jour le plus long de l’année, en France ?|En juin|En août|En mars|En décembre|C’est le solstice d’été. Ensuite, les jours raccourcissent doucement.
+N2|Dans quoi le paresseux passe-t-il presque toute sa vie ?|Dans les arbres|Dans l’eau|Sous terre|Dans une grotte|Des algues poussent dans son pelage et le rendent un peu vert.
+N2|Que font les racines de beaucoup d’arbres avec des champignons ?|Un échange de sucre et d’eau|La guerre|Un nid|Rien du tout|L’arbre donne du sucre, le champignon lui apporte de l’eau et des sels minéraux.
+N1|Quel animal porte ses petits dans une poche ?|Le kangourou|Le lapin|Le castor|Le mouton|À la naissance, le bébé n’est pas plus gros qu’un haricot.
+N1|De quoi le nid des guêpes est-il fait ?|D’une sorte de papier|De cire|De laine|De plumes|Elles mâchent du bois pour en faire une pâte.
+N2|Quel animal a une langue plus longue que son corps ?|Le caméléon|Le chat|La vache|Le lapin|Il la lance et la rattrape en moins d’une seconde.
+N1|Comment le hérisson se défend-il ?|Il se roule en boule|Il crie très fort|Il joue du tambour|Il s’envole|Il porte environ cinq mille piquants.
+N2|Quel poisson change de sexe en vieillissant ?|Le poisson-clown|La carpe|La truite|Le brochet|Il naît mâle. Le plus grand du groupe devient femelle.
+N1|D’où vient l’ambre jaune ?|De la résine d’arbre|D’une huître|De la lave|D’un œuf|Fossilisée, elle garde parfois un insecte vieux de millions d’années.
+O1|Quel oiseau rose mange la tête à l’envers ?|Le flamant|Le rollier|La spatule|Le bouvreuil|Il filtre l’eau et la vase avec son bec, retourné comme une louche.
+O1|Comment s’appelle la femelle du paon ?|La paonne|La paonnelle|La paonesse|La pannelle|On prononce « panne », comme paon se prononce « pan ».
+O1|Comment s’appelle la femelle du merle ?|La merlette|La merluche|La merline|La merlotte|Elle est brune et discrète. La merluche, elle, est un poisson séché.
+O2|Comment s’appelle le petit du pigeon ?|Le pigeonneau|Le pigeonnet|Le pigeot|Le pigeonnais|On le voit rarement : quand il quitte le nid, il est presque aussi grand que ses parents.
+O1|Où la chouette hulotte niche-t-elle volontiers ?|Dans un arbre creux|Sur une cheminée|Dans les roseaux|Sur l’eau|Un nichoir ou un vieux nid de corneille lui convient aussi.
+O2|Quel oiseau marche sur les feuilles de nénuphar grâce à ses très longs doigts ?|Le jacana|Le flamant|Le pélican|Le cormoran|Ses doigts immenses répartissent son poids. Il vit sous les tropiques.
+O2|Quel rapace africain chasse à pied et assomme les serpents à coups de patte ?|Le serpentaire|Le balbuzard|Le vautour|La buse|Il arpente la savane sur de très longues pattes.
+O2|Quel oiseau africain guide les chercheurs de miel vers les ruches sauvages ?|L’indicateur|Le calao|Le tisserin|Le toucan|Une fois la ruche ouverte, il se régale de la cire et des larves.
+O2|Combien un vieux nid de cigogne peut-il peser ?|Plusieurs centaines de kilos|Deux kilos|Cinq kilos|Vingt kilos|Chaque année, le couple ajoute des branches, du foin et de la terre.
+O2|Que fait le petit gravelot quand un renard approche de ses œufs ?|Il fait semblant d’être blessé|Il l’attaque au bec|Il emporte les œufs|Il siffle ses voisins|Il traîne l’aile pour l’attirer au loin, puis s’envole.
+O2|Où le petit gravelot pond-il ses œufs ?|À même les galets|Dans un arbre creux|Dans un terrier|Sous un pont|Ils ressemblent si bien aux cailloux qu’on peut passer à côté sans les voir.
+O2|À quoi sert le cou presque nu du vautour ?|À rester propre et à se rafraîchir|À faire peur|À nager|À mieux chanter|De longues plumes se saliraient vite pendant le repas.
+O1|Que mangent les vautours fauves ?|Des animaux déjà morts|Des marmottes endormies|Des poissons|Des graines|Ils nettoient la montagne et évitent ainsi des maladies.
+O1|Quel oiseau suit volontiers les tracteurs pour attraper des vers ?|La mouette rieuse|Le macareux|Le fou de Bassan|Le martin-pêcheur|Elle vit autant dans les terres qu’au bord de la mer.
+O1|Comment distingue-t-on d’habitude un goéland d’une mouette ?|Le goéland est bien plus gros|Le goéland ne vole pas|La mouette ne nage pas|La mouette est bleue|Son bec aussi est plus fort, et son cri plus sonore.
+O1|Pourquoi le cormoran garde-t-il souvent les ailes grandes ouvertes ?|Pour sécher ses plumes|Pour faire peur|Pour saluer|Pour prendre le vent|Ses plumes se mouillent, ce qui l’aide à plonger.
+O2|Dans quels pays pêche-t-on traditionnellement avec des cormorans ?|La Chine et le Japon|La Suède et la Norvège|L’Égypte et le Soudan|Le Canada et l’Islande|Un lien autour du cou empêche l’oiseau d’avaler les gros poissons.
+O2|Chez quel oiseau a-t-on mesuré de vraies siestes en plein vol ?|La frégate|La poule|Le manchot|Le moineau|Quelques secondes à la fois, moins d’une heure par jour.
+O1|De quoi les plumes sont-elles faites ?|De kératine|De cartilage|De calcaire|De cire|La même matière que tes ongles et tes cheveux.
+O2|Combien de plumes une mésange porte-t-elle, à peu près ?|Deux mille|Cent|Vingt mille|Un million|Un cygne en porte plus de vingt mille.
+O1|Quel oiseau court le plus vite ?|L’autruche|Le faisan|La poule|L’émeu|Soixante-dix kilomètres à l’heure. Aucun autre animal à deux pattes ne fait mieux.
+O2|Quel animal terrestre a les plus gros yeux ?|L’autruche|L’éléphant|Le cheval|Le hibou|Cinq centimètres chacun, plus gros que son cerveau.
+O2|Quel oiseau pousse le cri le plus puissant jamais mesuré ?|L’araponga blanc|Le coq|Le paon|Le goéland|En Amazonie, il atteint 125 décibels, plus qu’une tronçonneuse.
+O1|Quel oiseau est le plus nombreux sur Terre ?|La poule|Le moineau|Le pigeon|Le corbeau|Plus de vingt milliards : au moins deux par être humain.
+O2|De quel oiseau sauvage nos poules descendent-elles ?|Un coq des jungles d’Asie|Un faisan de Russie|Une dinde d’Amérique|Une pintade d’Afrique|Il vit toujours dans les forêts du sud-est de l’Asie.
+O2|De quel continent la pintade vient-elle ?|L’Afrique|L’Asie|L’Amérique|L’Océanie|Les Romains l’appelaient la poule de Numidie.
+O2|D’où vient le faisan de nos campagnes ?|D’Asie|D’Amérique|D’Australie|D’Afrique du Sud|Son nom vient du Phase, un fleuve de l’actuelle Géorgie.
+O2|Pourquoi le petit goéland tape-t-il sur la tache rouge du bec de ses parents ?|Pour réclamer à manger|Pour jouer|Pour les réveiller|Pour la nettoyer|Au signal, l’adulte recrache son poisson.
+O2|Quel savant s’est fait suivre par des oisons qui le prenaient pour leur mère ?|Konrad Lorenz|Charles Darwin|Louis Pasteur|Isaac Newton|À peine nés, ils s’attachent au premier être qu’ils voient bouger.
+O1|Quel oiseau chante volontiers la nuit, au printemps ?|Le rossignol|Le moineau|La pie|Le martinet|Il chante aussi le jour, mais on le remarque moins.
+O1|Quel oiseau est devenu le symbole de la paix ?|La colombe|L’aigle|Le cygne|Le paon|Dans la Bible, elle rapporte à Noé un rameau d’olivier.
+O1|Quel oiseau apporte les bébés, dans la légende ?|La cigogne|Le pélican|Le héron|L’oie|Elle bâtit son nid sur les cheminées, tout près des familles.
+O2|Comment le martin-pêcheur avale-t-il un poisson ?|La tête la première|La queue la première|En petits morceaux|Après l’avoir fait sécher|Ainsi, les écailles et les nageoires ne l’accrochent pas.
+O2|Quel oiseau mange les chenilles poilues que les autres évitent ?|Le coucou|Le moineau|Le pigeon|Le héron|Même les chenilles processionnaires ne l’arrêtent pas.
+O2|Qui chante « coucou » chez le coucou gris ?|Le mâle|La femelle|Le petit au nid|Toute la famille|La femelle lance plutôt une sorte de gloussement.
+O2|Chez le rouge-gorge, qui chante en hiver ?|Le mâle et la femelle|Le mâle seulement|La femelle seulement|Personne|Chacun défend son propre bout de jardin.
+O1|Pourquoi le rouge-gorge suit-il volontiers les gens qui jardinent ?|Pour les vers de la terre remuée|Pour la musique|Pour voler des graines|Pour se réchauffer|En forêt, il suit de la même façon les sangliers.
+O2|Quels petits oiseaux dorment en bande, serrés sur une branche, en hiver ?|Les mésanges à longue queue|Les merles|Les pics|Les martins-pêcheurs|Une rangée de boules de plumes, d’où dépassent les longues queues.
+O2|Combien pèse un troglodyte mignon ?|Une dizaine de grammes|Un gramme|Cent grammes|Un demi-kilo|Autant que deux feuilles de papier. Son chant, lui, remplit tout le jardin.
+O2|Comment les doigts de la plupart des pics sont-ils placés ?|Deux devant, deux derrière|Quatre devant|Trois devant, un derrière|Un devant, trois derrière|Avec leur queue raide en appui, ils tiennent sans glisser contre le tronc.
+O2|De quoi le nid de la mésange à longue queue est-il fait ?|De mousse et de fils d’araignée|De boue et de paille|De galets|De brindilles sèches|Il s’étire à mesure que les petits grandissent.
+O2|Que fait la sittelle de l’entrée de son nid ?|Elle la rétrécit avec de la boue|Elle la peint|Elle la bouche tout à fait|Elle l’agrandit|Le trou est juste à sa taille : les plus gros restent dehors.
+O1|Où la mésange bleue fait-elle son nid ?|Dans un trou|Par terre|Sur l’eau|En haut d’une falaise|Un arbre creux, un mur, un nichoir, et même parfois une boîte aux lettres.
+O2|Combien de boulettes de boue faut-il à un couple d’hirondelles pour un nid ?|Environ mille|Une dizaine|Une centaine|Cent mille|Cela fait beaucoup de voyages. Mieux vaut réparer celui de l’an dernier.
+O1|Que mange l’hirondelle ?|Des insectes attrapés en vol|Des graines|Des vers de terre|Des cerises|Voilà pourquoi elle part quand le froid arrive.
+O2|Quand la plupart des martinets quittent-ils la France ?|Dès la fin de juillet|En octobre|À Noël|En mars|Ils ne restent chez nous que trois mois environ.
+O2|Pourquoi ne voit-on presque jamais un martinet marcher par terre ?|Ses pattes sont très courtes|Il a peur des chats|Il ne voit pas le sol|Ses plumes collent|Elles servent à s’accrocher aux murs, pas à se promener.
+O1|Que fait l’eau sur les plumes d’un canard ?|Elle roule sans les mouiller|Elle les colle|Elle les décolore|Elle les alourdit|Elles sont très serrées, et un peu grasses.
+N1|Combien de pattes un insecte a-t-il ?|Six|Quatre|Huit|Dix|L’araignée, avec ses huit pattes, n’en est donc pas un.
+N2|À quelle famille le cloporte appartient-il ?|Les crustacés|Les insectes|Les araignées|Les vers|C’est un lointain cousin du crabe, venu vivre sous les pierres.
+N2|Combien de pattes a le champion des mille-pattes, décrit en Australie en 2021 ?|1 306|100|365|10 000|Avant lui, aucun n’atteignait vraiment les mille.
+N1|Que mange le castor ?|De l’écorce et des plantes|Des poissons|Des grenouilles|Des œufs|Malgré la légende, il ne mange jamais de poisson.
+N2|De quelle couleur est la langue de la girafe ?|Bleu-noir|Rose vif|Jaune|Blanche|Cette teinte la protège sans doute des coups de soleil.
+N2|Pourquoi le caméléon change-t-il surtout de couleur ?|Pour communiquer|Pour s’amuser|Quand il a mangé|Quand il s’ennuie|Et pour se réchauffer ou se rafraîchir. Au repos, il est déjà bien camouflé.
+N2|Comment s’appelle le petit du lièvre ?|Le levraut|Le lapereau|Le faon|Le louveteau|Le lapereau, lui, est le petit du lapin.
+N1|Comment s’appelle le petit du chevreuil ?|Le faon|Le marcassin|Le chevreau|Le poulain|S’il est seul dans l’herbe, sa mère n’est pas loin : mieux vaut le laisser.
+N2|Comment s’appelle la femelle du chevreuil ?|La chevrette|La biche|La daine|La chèvre|La biche est la femelle du cerf : ce sont deux espèces différentes.
+N2|Comment s’appelle l’abri de la loutre ?|La catiche|La bauge|Le gîte|La ruche|Son entrée est souvent cachée sous l’eau.
+N2|Où le lièvre dort-il ?|Dans un creux de l’herbe|Dans un terrier|Dans un arbre|Dans une grotte|On appelle cet endroit un gîte. Le lapin, lui, préfère creuser.
+N1|Que mange surtout le hérisson ?|Des insectes et des vers|Des salades|Des racines|Des noisettes|Une bonne nouvelle pour le potager.
+N2|Quel arbre porte des chatons jaunes en plein hiver ?|Le noisetier|Le chêne|Le cerisier|Le marronnier|Ils libèrent leur pollen dès janvier, bien avant les feuilles.
+N1|Avec quoi fait-on les marrons glacés ?|Des châtaignes|Des marrons d’Inde|Des glands|Des noix|Les marrons des marronniers de nos rues, eux, sont toxiques.
+N2|Quelle forme la feuille du ginkgo a-t-elle ?|Un éventail|Une main|Une aiguille|Un cœur|Cet arbre existait déjà au temps des dinosaures.
+N2|Comment distinguer un épicéa d’un sapin ?|Les cônes de l’épicéa pendent|L’épicéa a de larges feuilles|Le sapin est creux|Le sapin pousse dans l’eau|Ceux du sapin se dressent sur les branches comme des bougies.
+N1|Sur quelle plante cueille-t-on les mûres des chemins ?|La ronce|L’églantier|Le houx|L’ortie|Le mûrier, lui, est un arbre : ses feuilles nourrissent le ver à soie.
+N2|De quelles couleurs étaient les premières carottes cultivées ?|Violettes et jaunes|Orange vif|Bleues et vertes|Noires et blanches|La carotte orange s’est répandue à partir des Pays-Bas.
+N1|Quelle plante carnivore referme ses feuilles comme une mâchoire ?|La dionée|La sensitive|Le nénuphar|Le lierre|Elle compte : il faut deux frôlements rapprochés pour la déclencher.
+N1|Comment s’appelle le champignon rouge à points blancs ?|L’amanite tue-mouches|Le bolet|La girolle|Le rosé des prés|Très beau, mais toxique. Les points sont les restes du voile qui l’enveloppait.
+N1|Quel animal aide surtout à trouver les truffes ?|Le chien|Le chat|Le lapin|Le mouton|Le cochon est très doué aussi, mais il a trop envie de les manger.
+N2|Quel est le seul continent sans fourmis ?|L’Antarctique|L’Océanie|L’Asie|L’Europe|Partout ailleurs, on en compterait plus de deux millions par être humain.
+N1|D’où vient la cire des abeilles ?|De leur ventre|Des fleurs|De l’écorce des arbres|De la rosée|Elle en sort par petites écailles, que les ouvrières mâchent avant de bâtir.
+N2|Chez les abeilles, qui peut piquer ?|Les femelles seulement|Les mâles seulement|Les plus jeunes|Toutes sans exception|Le mâle, le faux-bourdon, n’a pas de dard.
+N1|Chez les moustiques, qui pique ?|La femelle|Le mâle|Les deux|Les petits|Le sang l’aide à fabriquer ses œufs. Le mâle, lui, boit du nectar.
+N2|Quel papillon de nuit pousse un petit cri et se glisse dans les ruches ?|Le sphinx tête-de-mort|Le citron|Le paon-du-jour|La piéride du chou|Il vient y boire du miel. Un drôle de dessin orne son dos.
+N2|Quel est le plus grand papillon d’Europe ?|Le grand paon de nuit|Le machaon|Le citron|Le vulcain|Jusqu’à vingt centimètres d’envergure. Adulte, il ne mange plus rien.
+N1|Combien de bras une pieuvre a-t-elle ?|Huit|Six|Dix|Douze|La seiche et le calmar en ont dix, dont deux plus longs.
+N1|Quel mammifère est couvert d’écailles ?|Le pangolin|Le blaireau|Le paresseux|La loutre|En cas de danger, il se roule en boule comme une pomme de pin.
+N2|Quel animal, dit-on à tort, lancerait ses piquants ?|Le porc-épic|Le blaireau|L’oursin|Le castor|Ils se détachent facilement, c’est tout. Et cela suffit bien.
+N1|Quel animal au masque rayé creuse de grands terriers familiaux ?|Le blaireau|Le lapin|La marmotte|La taupe|Certains servent à la même famille depuis des dizaines d’années.
+N2|Combien de temps une éléphante porte-t-elle son petit ?|Vingt-deux mois|Six mois|Neuf mois|Quatre ans|C’est la plus longue attente de tous les mammifères.
+N1|Quel animal grimpe sur les vitres et marche au plafond ?|Le gecko|La salamandre|La tortue|Le crapaud|Des centaines de milliers de poils minuscules l’y accrochent, sans aucune colle.
+N1|Quel animal noir et jaune sort les nuits de pluie ?|La salamandre|Le frelon|La couleuvre|Le hamster|On la croyait capable de vivre dans le feu. Elle préfère les feuilles mouillées.
+N2|Quel est le plus proche cousin vivant de l’hippopotame ?|La baleine|Le cochon|Le rhinocéros|L’éléphant|Baleines et dauphins descendent d’animaux qui marchaient sur la terre.
+N2|De quoi la corne du rhinocéros est-elle faite ?|De kératine|D’ivoire|D’os|De pierre|La même matière que nos ongles.
+N2|Quelle est la plus grande tortue du monde ?|La tortue luth|La tortue d’Hermann|La tortue verte|La tortue des Galápagos|Elle suit les méduses à travers l’océan et dépasse parfois cinq cents kilos.
+N2|Qu’est-ce qui décide si une tortue marine naît mâle ou femelle ?|La température du sable|La Lune|La taille de la mère|La couleur de l’œuf|Dans un sable plus chaud, il naît surtout des femelles.
+N1|Quelle plante couvre les champs de jaune au mois d’avril ?|Le colza|Le lin|La lavande|Le maïs|On en tire de l’huile, et les abeilles beaucoup de nectar.
+N1|Où poussent les fèves de cacao ?|Dans les fruits d’un arbre|Sous la terre|Au bord des étangs|Dans des épis|Les fleurs du cacaoyer, minuscules, s’ouvrent directement sur le tronc.
+N2|Sur quoi les bananes poussent-elles ?|Une herbe géante|Un palmier|Une liane|Un buisson épineux|Le bananier n’a pas de bois : ce n’est donc pas un arbre.
+N1|Où l’ananas pousse-t-il ?|Au ras du sol|En haut d’un arbre|Sous la terre|Sur une liane|Une plante en rosace, et un seul fruit au milieu.
+N1|Que mange-t-on dans l’artichaut ?|Une fleur en bouton|Une racine|Un fruit|Une graine|Oublié au jardin, il s’ouvre en une grosse fleur violette.
+N2|Pour un botaniste, qu’est-ce qu’une pomme de terre ?|Une tige gonflée|Une racine|Un fruit|Une graine|La plante y garde ses réserves. Les « yeux » sont ses bourgeons.
+N2|Quel arbre est le plus répandu dans les forêts de France ?|Le chêne|Le sapin|Le hêtre|Le châtaignier|Toutes espèces de chênes réunies, il est loin devant les autres.
+N2|Quelle part de la France métropolitaine la forêt couvre-t-elle ?|Près d’un tiers|Un dixième|La moitié|Les trois quarts|Sa surface a presque doublé depuis le milieu du XIXe siècle.
+N2|Comment appelle-t-on un arbre qui garde ses feuilles mortes tout l’hiver ?|Marcescent|Persistant|Caduc|Résineux|Le charme et le chêne les laissent souvent bruire jusqu’au printemps.
+N1|Que fait la pâquerette quand le soir tombe ?|Elle se referme|Elle change de couleur|Elle perd ses feuilles|Elle s’allume|Son nom anglais, daisy, veut dire « l’œil du jour ».
+N1|Quelle fleur effeuille-t-on en disant « un peu, beaucoup… » ?|La marguerite|La rose|La tulipe|Le lilas|Pour tomber sur « passionnément », il faut un peu de chance.
+N2|Pour un botaniste, qu’est-ce qu’une marguerite ?|Un bouquet de petites fleurs|Un fruit|Une feuille|Un champignon|Chaque pétale blanc est une fleur, et le cœur jaune en réunit des centaines.
+N2|Quel animal terrestre voyage le plus loin chaque année ?|Le caribou|Le sanglier|Le lion|Le blaireau|Certains troupeaux parcourent plus de mille kilomètres entre l’hiver et l’été.
+N2|Quelle baleine est célèbre pour ses longs chants ?|La baleine à bosse|Le cachalot|L’orque|Le narval|Les mâles d’une même région chantent le même air, qui change au fil des ans.
+N1|Comment le chat retombe-t-il sur ses pattes ?|Il pivote pendant la chute|Il ouvre un parachute de poils|Ses pattes sont plus lourdes|Par hasard|D’abord l’avant du corps, puis l’arrière, en moins d’une seconde.

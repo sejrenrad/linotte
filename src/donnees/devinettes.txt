@@ -1,0 +1,353 @@
+1|ombre|Je te suis partout le jour, je grandis le soir sans rien manger, et je disparais dans le noir.|Il me faut de la lumière pour exister.|Les cadrans solaires comptent sur moi.
+1|écho|Je n’ai pas de bouche, et pourtant je te réponds. Avec moi, tu n’auras jamais le dernier mot.|C’est ta voix qui me fait vivre.|On me trouve facilement en montagne.
+1|bougie|Plus je vieillis, plus je rapetisse. Un souffle d’anniversaire suffit à me faire taire.|Mes larmes sont en cire.|On me pose volontiers sur un gâteau.
+2|trou|Plus on m’enlève de matière, plus je suis grand.|Le pic me creuse, la souris m’habite.|Il vaut mieux ne pas tomber dedans.
+1|oeuf|Je n’ai ni porte ni fenêtre, et pourtant quelqu’un finira par sortir.|Je peux être blanc, bleu ou tacheté.|On me mange à la coque.
+1|nuage|Je vole sans ailes et je pleure sans yeux.|Le vent décide de ma route.|On me trouve souvent une tête de mouton.
+2|silence|Dès qu’on prononce mon nom, je n’existe plus.|On me demande dans les bibliothèques.|La neige m’apporte avec elle.
+2|demain|J’arrive toujours, mais jamais sous mon nom : ce jour-là, on m’appelle aujourd’hui.|On me confie tout ce qu’on n’a pas envie de faire.|Je commence à minuit.
+1|escargot|Je pars en voyage avec ma maison, et je ne suis jamais en avance.|Mes yeux sont au bout de mes cornes.|S’il pleut, je sors.
+1|hérisson|Je porte des milliers de piquants, et pas une seule rose.|En hiver, je dors sous les feuilles.|Au moindre danger, me voilà en boule.
+1|neige|Je tombe sans faire de bruit, je couvre tout le village, et je fonds dès qu’on me prend dans la main.|Je suis de l’eau bien habillée.|On fait de moi des bonshommes.
+1|miroir|Accroché au mur, je montre à chacun un visage différent, et c’est toujours le sien.|Les vampires ne m’intéressent pas.|On me trouve souvent au-dessus du lavabo.
+1|vent|Je claque les portes sans avoir de mains, et personne ne m’a jamais vu.|Les voiliers m’attendent.|Je décoiffe les arbres et les gens.
+1|rivière|J’ai un lit, mais je ne dors jamais.|Mon lit est plein de cailloux.|Avec des diamants, je me porte autour du cou.
+1|éponge|Je suis pleine de trous, et pourtant je retiens l’eau.|On me presse, même quand je ne suis pas en retard.|Je vis au bord de l’évier.
+1|livre|J’ai des feuilles sans être un arbre, et un dos qui ne me fait jamais mal.|On me dévore, mais avec les yeux.|Je peux être de cuisine, de poche ou d’or.
+2|aiguille|Le sapin, l’horloge et la couture ne peuvent pas se passer de moi.|Je suis fine et pointue.|Bon courage pour me retrouver dans une botte de foin.
+1|plume|J’ai d’abord servi à voler, puis à écrire.|Je suis si légère qu’un souffle m’emporte.|L’oreiller en est plein.
+1|nid|Une maison sans toit, construite sans mains, qu’on quitte dès qu’on sait voler.|Je suis fait d’herbe, de mousse et de brindilles.|Le coucou n’en construit jamais.
+2|racine|Je bois sans bouche, dans le noir, et je tiens l’arbre debout.|Un auteur de tragédies porte mon nom.|Les mots et les dents en ont une aussi.
+1|lune|Je change de forme presque chaque nuit, et pourtant je suis toujours la même.|Les marées m’obéissent.|Je suis parfois un croissant, mais sans beurre.
+1|soleil|Je me couche tous les soirs sans jamais dormir, et personne ne peut me regarder en face.|Les lézards m’adorent.|Je suis une étoile, et même la plus proche.
+1|parapluie|Je m’ouvre quand le ciel se fâche, et je me ferme quand il sourit.|J’ai des baleines, mais pas la mer.|On m’oublie dans les trains.
+1|chaussette|Nous étions deux. La machine à laver n’en a rendu qu’une.|J’ai un talon, mais je ne marche pas toute seule.|Je passe mes journées dans un soulier.
+2|clé|Je suis petite, et j’ouvre pourtant de grandes choses. On me trouve aussi au début des partitions.|Sans moi, on reste sur le palier.|On me cherche toujours au fond du sac.
+1|horloge|On me lit de loin, sur la façade de la gare. J’ai des aiguilles, mais je ne sais pas coudre.|Je dis tic, puis je dis tac.|Je peux aussi être parlante, ou biologique.
+1|champignon|J’ai un pied et un chapeau, mais ni jambe ni tête.|Je pousse après la pluie.|On me cueille avec un panier et beaucoup de prudence.
+1|araignée|Je file sans me presser, et je tisse sans rien vendre.|J’ai huit pattes.|Mon ouvrage est très beau quand il a de la rosée.
+1|abeille|Je danse pour donner une adresse, et je fabrique de l’or qui se mange.|Je travaille pour une reine.|Ne me chasse pas à grands gestes, je n’aime pas ça.
+1|papillon|J’ai rampé, puis dormi longtemps, et un matin je me suis envolé.|On me noue parfois autour du cou.|J’ai été chenille.
+1|chenille|Je mange ma maison feuille par feuille, en rêvant d’avoir des ailes.|J’ai beaucoup de pattes, et de l’avenir.|Un jour, je serai papillon.
+2|hibou|Je me lève quand tu te couches, et mon pluriel est entre les genoux et les joujoux.|J’ai deux plumets sur la tête.|Ne me confonds pas avec la chouette.
+1|cigogne|Les pieds dans l’eau et le nid sur les toits. On raconte que je livre des bébés.|Je claque du bec pour dire bonjour.|On me voit beaucoup en Alsace.
+2|coucou|Je répète mon nom toute la journée, et je laisse les autres élever mes enfants.|On me dit pour saluer.|Je sors de l’horloge toutes les heures.
+2|merle|Faute de grives, on se contente de moi.|J’ai le bec orange et l’habit noir.|Quand je suis blanc, je suis introuvable.
+1|paon|J’ai cent yeux dans la traîne, et aucun ne voit.|Il y a une lettre muette dans mon nom.|Je fais la roue.
+1|autruche|Je suis un oiseau, mais ne me demande pas de voler. À la course, par contre…|On m’accuse de me cacher la tête dans le sable.|Je ponds le plus gros œuf du monde.
+1|chêne|J’ai été un gland. J’aurai peut-être un jour cinq cents ans.|La tempête m’a déraciné, le roseau a plié.|Le geai me plante sans le savoir.
+2|arbre|Chêne ou sapin, plus je vieillis, plus j’ai d’anneaux, et pourtant je ne me suis jamais marié.|J’ai un tronc, mais pas de jambes.|Une famille peut en avoir un aussi.
+1|feuille|Je suis verte, puis rousse, puis par terre. Et l’on peut aussi m’écrire dessus.|Le vent de novembre me décroche.|Au printemps, me revoilà.
+1|pluie|Je tombe souvent, je chante dans les gouttières, et je ne me fais jamais mal.|Les escargots m’applaudissent.|Après moi, on cherche l’arc-en-ciel.
+2|arc-en-ciel|J’ai sept couleurs et pas un seul pinceau. Personne n’est jamais passé dessous.|Il me faut à la fois du soleil et de la pluie.|On dit qu’un trésor est caché à mon pied.
+2|flaque|Le ciel se regarde en moi, et les enfants me sautent dessus.|Je suis un souvenir de la pluie.|Le soleil me fait disparaître.
+2|brouillard|Quand je suis là, on ne voit plus que moi.|Je suis un nuage descendu se promener.|Les phares des voitures se méfient de moi.
+1|étoile|Je suis là toute la journée, mais tu ne me vois qu’à la nuit.|On fait un vœu quand je file.|J’ai des cousines dans la mer.
+2|rosée|Chaque matin, je couvre l’herbe de perles, et personne ne me les vole.|Je disparais avant midi.|Mon nom ressemble à celui d’une couleur.
+1|glaçon|Je suis fait d’eau, et je disparais dans l’eau.|J’aime les verres et je redoute l’été.|Je fais cling.
+2|sel|Je viens de la mer, et je me perds dans la soupe.|Sans moi, tout paraît fade.|On m’assoit à côté du poivre.
+2|fumée|Je grimpe au ciel sans ailes ni échelle, et je dénonce le feu.|Je sors du toit sans passer par la porte.|Il n’y en a pas sans feu.
+2|prénom|Il est à toi depuis ta naissance, mais les autres s’en servent bien plus que toi.|On te l’a donné sans te demander ton avis.|On le crie dans la cour de récréation.
+2|temps|Je passe sans marcher, on me perd sans me chercher, et on me tue sans me faire de mal.|L’horloge me découpe en tranches.|Je peux aussi être beau, gris ou à la pluie.
+2|route|Je traverse les bois et les villages sans jamais bouger.|Je tourne, je monte, je descends.|J’ai parfois des nids-de-poule.
+2|pont|Je passe la rivière sans bouger et sans me mouiller.|On danse sur moi, à Avignon.|En mai, on aime bien me faire.
+2|lettre|Il y en a vingt-six dans l’alphabet, mais une seule suffit dans l’enveloppe.|Le facteur me connaît bien.|On me signe à la fin.
+2|timbre|Je fais le tour du monde sans quitter mon coin.|On me colle en haut à droite.|J’ai des dents, mais je ne mords pas.
+1|peigne|J’ai des dents, mais je ne m’en sers que sur les cheveux.|Je vis dans la salle de bains.|Je me bats contre les nœuds.
+2|ciseaux|Nous sommes deux, toujours attachés. Quand on se rapproche, quelque chose se sépare.|Le papier perd contre nous, la pierre gagne.|On nous tient avec deux doigts.
+2|bouton|On me trouve sur la chemise, sur le rosier et sur la radio.|On me coud, on me presse, ou on attend que je m’ouvre.|J’ai une place attitrée : une petite fente dans le tissu.
+2|glace|On me lèche en été, on patine sur moi en hiver, et on se regarde dedans toute l’année.|Je fonds si on m’oublie.|J’existe à la vanille.
+2|avocat|On me mange en salade, ou on m’appelle au tribunal.|J’ai un gros noyau.|Je suis vert, ou bien en robe noire.
+1|souris|Le chat me cherche, et l’ordinateur aussi.|On dit que j’aime le fromage.|Je suis petite, grise, et il m’arrive de cliquer.
+2|grue|Je passe dans le ciel d’automne, ou je soulève des poutres toute l’année.|On fait mon pied quand on attend.|Je voyage en V.
+2|mousse|Je tapisse les sous-bois, je déborde du bain et je peux être au chocolat.|Je suis toute douce.|Pierre qui roule n’en amasse pas.
+1|vague|J’arrive en courant, je m’écrase, et je recommence.|Les surfeurs m’attendent.|Je finis sur le sable.
+2|marée|Deux fois par jour je rends la plage, et deux fois par jour je la reprends.|La Lune me commande.|Je suis haute, ou je suis basse.
+2|coquillage|On m’écoute pour entendre la mer, alors que je suis vide.|On me ramasse en vacances.|Quelqu’un habitait ici.
+2|sablier|Je mesure le temps avec un petit bout de plage.|J’ai la taille très fine.|Quand j’ai fini, on me retourne.
+2|boussole|Je ne pense qu’au nord.|Mon aiguille ne coud pas.|Quand on me perd, on ne sait plus où on en est.
+2|carte|J’ai des plis, des villes sans maisons, des forêts sans arbres et des rivières sans eau.|On me déplie. Me replier, c’est une autre histoire.|Il y en a aussi de postales.
+1|échelle|J’ai des barreaux, mais je n’enferme personne.|On me pose contre le cerisier.|Certains évitent de passer dessous.
+2|girouette|Je tourne la tête au moindre courant d’air, et j’ai souvent la forme d’un coq.|J’habite tout en haut du clocher.|On donne mon nom aux gens qui changent sans cesse d’avis.
+1|épouvantail|J’ai un chapeau, un manteau et les bras ouverts, mais je n’attends personne. Surtout pas les corbeaux.|Je suis bourré de paille.|Je monte la garde au milieu du champ.
+1|cerise|Je vais souvent par deux, on me porte en boucles d’oreilles, et les merles m’adorent.|J’arrive avec le mois de juin.|On me pose tout en haut du gâteau.
+1|noisette|J’ai une coque sans être un bateau, et l’écureuil me cache pour l’hiver.|Des yeux portent ma couleur.|Je suis dans la pâte à tartiner.
+2|citrouille|J’ai été un carrosse le temps d’un bal. À minuit pile, je suis retournée au potager.|Des souris m’ont tirée jusqu’au palais.|On me creuse à la fin d’octobre.
+1|oignon|Je fais pleurer tout le monde, sans jamais rien dire de triste.|Je porte plusieurs robes l’une sur l’autre.|On me rencontre surtout à la cuisine.
+2|artichaut|Il faut m’effeuiller patiemment pour arriver à mon cœur.|Je suis le seul plat qui laisse plus dans l’assiette à la fin qu’au début.|La Bretagne me cultive.
+1|miel|Il a fallu des milliers de fleurs pour me faire, et une tartine suffit à me perdre.|Je suis doré et je colle aux doigts.|Les ours en rêvent.
+2|violon|J’ai une âme et quatre cordes.|On me coince sous le menton.|À plusieurs, il vaut mieux nous accorder avant de parler.
+2|balai|Je fais le tour de la maison, puis je me repose debout dans un coin.|La poussière me fuit.|Les sorcières m’empruntent pour sortir.
+2|oreiller|J’écoute tes rêves toute la nuit, et la petite souris se glisse sous moi pour laisser une pièce.|Les confidences se font volontiers sur moi.|Le matin, je garde la forme de ta tête.
+2|rêve|On me fait les yeux fermés, et je m’efface dès qu’on les ouvre.|Je peux durer une minute et raconter toute une vie.|Quand je tourne mal, on m’appelle cauchemar.
+2|sourire|On me donne sans dire un mot et sans me perdre, et on me rend très souvent.|Je n’ai pas besoin de traduction.|Je fais plisser les yeux.
+2|secret|Si tu me gardes, j’existe. Si tu me partages, je disparais.|On me chuchote à l’oreille.|Certains tiroirs en ont un.
+2|âge|Je monte toujours, et je ne redescends jamais.|On me fête une fois par an.|On me compte en bougies.
+1|luciole|Je me promène la nuit avec ma lampe, et je n’ai jamais changé la pile.|On me voit les soirs d’été.|Je suis la cousine du ver luisant.
+1|chauve-souris|Je dors la tête en bas, je vole sans plumes et je vois avec mes oreilles.|Je suis un mammifère.|J’aime les grottes et les greniers.
+1|grenouille|En grandissant, j’ai perdu ma queue et gagné quatre pattes.|On me croit douée pour la météo.|J’ai voulu me faire aussi grosse que le bœuf.
+1|girafe|Je prends mon petit déjeuner au premier étage.|Mon cou n’a pourtant que sept vertèbres, comme le tien.|Je suis tachetée de la tête aux pieds.
+1|zèbre|On dirait que je me suis sauvé en pyjama.|Je suis un parent du cheval.|Je suis rayé comme un passage piéton.
+1|kangourou|J’ai une poche, mais jamais de monnaie dedans.|J’habite en Australie.|Je me déplace par bonds.
+1|castor|Bûcheron, maçon et nageur, je n’ai que mes dents comme outils.|J’arrête les rivières.|Ma queue est plate comme une pagaie.
+1|renard|Je suis roux, je suis rusé, et je dois un fromage à quelqu’un.|J’habite un terrier.|Un petit prince m’a apprivoisé.
+1|corbeau|J’ai voulu montrer ma belle voix. J’y ai perdu mon déjeuner.|Je suis noir de la tête aux pattes.|Je jurai, mais un peu tard, qu’on ne m’y prendrait plus.
+2|page|On me tourne du bout du doigt, sans me donner le vertige.|J’ai toujours un numéro.|Quand on me corne, les livres n’aiment pas ça.
+2|puits|Plus je suis profond, plus on me regarde de haut.|On jette une pièce au fond de moi, et l’on fait un vœu.|La vérité en sort, paraît-il.
+2|toit|Je protège toute la famille, et je dors dehors.|Les chats se promènent sur moi.|Je porte la cheminée.
+1|sapin|Toute la forêt se déshabille en hiver, mais moi je garde mon manteau.|Mes aiguilles ne savent pas coudre.|En décembre, on m’invite au salon.
+1|luge|Je descends toute seule, mais il faut toujours me remonter.|Je n’aime que la neige.|On s’assoit sur moi pour glisser.
+1|moufle|Chez moi, quatre doigts partagent la même chambre, et le pouce dort à part.|Je ne sors que par grand froid.|Je suis la cousine du gant.
+1|gant|J’ai cinq doigts, mais ni os ni ongles.|Je vais toujours par deux.|Quand quelque chose te convient, il te va comme moi.
+2|chapeau|Je suis toujours au-dessus de tes idées.|Le champignon en porte un.|On me tire pour dire bravo.
+1|chaussure|J’ai une languette et des lacets, mais je ne dis jamais un mot.|Cendrillon en a perdu une.|On trouve la bonne quand elle est à son pied.
+2|lacet|On me noue le matin, on me défait le soir. Les routes de montagne en font aussi.|J’ai une boucle, mais pas d’oreille.|Marche sur moi, et tu tombes.
+1|calendrier|Je perds une page chaque mois, et je prends ma retraite le 31 décembre.|Tous les jours sont chez moi.|On m’accroche dans la cuisine.
+1|année|J’ai douze enfants, et chacun d’eux en a une trentaine.|Je commence en plein hiver.|On me souhaite bonne.
+2|semaine|J’en ai sept, toujours dans le même ordre, et le dernier fait la grasse matinée.|Je commence souvent par un soupir.|Il y en a cinquante-deux dans l’année.
+2|nuit|Je tombe tous les soirs, et je ne me fais jamais mal.|Le hibou m’attend avec impatience.|Je porte conseil, dit-on.
+1|orage|Je gronde très fort, et pourtant je n’ai pas de dents.|Je préfère les soirs d’été.|On compte les secondes pour savoir si je m’approche.
+2|éclair|Je traverse le ciel en un instant, mais je reste toute la journée dans la vitrine du pâtissier.|Le tonnerre me suit partout.|Au café ou au chocolat ?
+1|tonnerre|Je fais beaucoup de bruit, et j’arrive toujours en retard sur la lumière.|On m’entend, on ne me voit jamais.|Je roule sans avoir de roues.
+2|parasol|Je fais de l’ombre à tout le monde, et tout le monde me dit merci.|Mon cousin préfère les jours de pluie.|On me plante dans le sable.
+1|volcan|Je suis une montagne qui fume.|Je dors parfois pendant des siècles.|En Auvergne, la chaîne des Puys en aligne environ quatre-vingts.
+1|île|Je suis entourée d’eau, et je ne sais pas nager.|Robinson m’a trouvée bien calme.|La Corse en est une.
+2|mer|Tous les fleuves me versent à boire, et je ne déborde jamais.|Je suis bien trop salée.|On me voit danser le long des golfes clairs.
+2|montagne|J’ai un pied et pas de jambe, un col et pas de chemise.|Une petite souris est née de moi, dans une fable.|La marmotte habite chez moi.
+1|plage|On trouve chez moi beaucoup de châteaux, mais pas un seul roi.|La marée efface tout.|On y va avec une pelle et un seau.
+1|phare|Toute la nuit, je fais des clins d’œil aux bateaux.|Je suis grand et je vis au bord de l’eau.|La voiture en a deux.
+2|ancre|On me jette quand on a besoin de moi, et on me remonte quand c’est fini.|Je suis lourde, et j’aime le fond.|Certains marins me portent sur le bras.
+1|bateau|J’ai une coque, un pont et une cabine, et j’ai très peur des trous.|Je laisse un sillage derrière moi.|Les enfants me plient dans du papier.
+2|voile|Je me gonfle sans être fière, et je tire le bateau.|Sans le vent, je pends tristement.|Je suis souvent un triangle blanc.
+2|moulin|J’ai des ailes, et je ne m’envole jamais.|Don Quichotte m’a pris pour un géant.|Je transforme le blé en farine.
+1|avion|J’ai un nez et des ailes, mais ni bec ni plumes.|Je dessine de longs traits blancs dans le ciel.|Mon nom vient du mot « oiseau » en latin.
+1|cerf-volant|Tu me tiens au bout d’un fil, et c’est le vent qui joue avec moi.|J’ai une longue queue et pas de pattes.|Mon nom contient un animal des forêts.
+1|ballon|On me donne des coups de pied, et je rebondis.|Je suis gonflé, mais pas prétentieux.|Onze contre onze, et un seul pour tout le monde.
+1|train|Je siffle, j’ai des voitures, et je ne prends jamais la route.|Je pars d’un quai, comme les bateaux.|Les vaches aiment me regarder passer.
+2|tunnel|On entre chez moi pour en sortir le plus vite possible.|La taupe en creuse de très petits.|Je traverse la montagne sans grimper.
+1|vélo|J’ai deux roues et une selle, et je tombe si tu t’arrêtes.|Je n’ai jamais fait le plein d’essence.|En juillet, je fais le tour de la France.
+2|roue|Je tourne toute la journée sans avoir le vertige. Le paon sait me faire aussi.|On m’a inventée il y a plus de cinq mille ans.|La brouette n’en a qu’une.
+1|valise|On me remplit avant de partir, on me vide en rentrant.|J’ai une poignée et souvent des roulettes.|On me fait la veille des vacances.
+1|porte|Je m’ouvre et je me ferme toute la journée, sans jamais sortir de la maison.|On me frappe, et je ne me fâche pas.|J’ai une poignée et une serrure.
+2|fenêtre|Grâce à moi, on peut voir à travers les murs.|J’ai des carreaux, mais je ne porte pas de lunettes.|On m’ouvre pour entendre les oiseaux.
+1|escalier|Je monte et je descends sans jamais bouger.|J’ai des marches et parfois une rampe.|L’ascenseur me remplace, mais tes jambes me préfèrent.
+2|cheminée|Je fume depuis toujours, et je n’ai jamais toussé.|La cigogne me choisit pour son nid.|Le ramoneur me connaît bien.
+2|feu|Donne-moi à manger, je vis. Donne-moi à boire, je meurs.|Je suis rouge, orange et bleu.|Il n’y a pas de fumée sans moi.
+2|allumette|Je perds la tête dès qu’on me gratte.|Je vis dans une petite boîte, avec mes sœurs.|La marchande d’Andersen en vendait.
+2|ampoule|J’éclaire la maison, et je pousse aussi au pied des marcheurs.|Je suis en verre, ou bien pleine d’eau.|Dans les bandes dessinées, je veux dire « j’ai une idée ».
+1|robinet|Quand on me ferme mal, je pleure goutte à goutte.|Il y a de l’eau chaude d’un côté, froide de l’autre.|Je vis au-dessus de l’évier.
+2|savon|Plus je travaille, plus je rétrécis.|Je glisse des mains comme un poisson.|À Marseille, je suis un cube.
+2|serviette|Plus je sèche, plus je suis mouillée.|À table, on me met sur les genoux.|Je t’attends à la sortie du bain.
+1|bulle|Je suis ronde et légère, et le moindre doigt me fait disparaître.|Je suis faite d’eau, de savon et d’un souffle.|Dans les bandes dessinées, je suis pleine de mots.
+2|lit|J’ai quatre pieds, et pourtant c’est couché qu’on voyage avec moi.|La rivière en a un aussi.|On me fait le matin et on me défait le soir.
+1|chaise|J’ai quatre pieds et un dos, et je ne me suis jamais couchée.|On me tire pour t’inviter.|Quand la musique s’arrête, il en manque une.
+2|table|On me dresse sans être dompteur, et on me quitte le ventre plein.|J’ai des pieds et une nappe.|On me connaît aussi pour mes multiplications.
+1|assiette|Je suis toujours servie la première, et je ne mange jamais.|Je peux être creuse ou plate.|La cigogne n’a rien pu manger dans celle du renard.
+1|fourchette|J’ai des dents, et pourtant c’est toi qui manges.|Je suis à gauche, le couteau est à droite.|Les spaghettis s’enroulent autour de moi.
+2|cuillère|Regarde dans mon creux : tu as la tête en bas.|Je tourne dans les tasses.|Je suis petite pour le café, grande pour la soupe.
+2|couteau|Je coupe le pain à table, et je me cache aussi dans le sable des plages.|J’ai un manche et une lame.|Au cinéma, les seconds n’ont que de petits rôles.
+2|bouteille|J’ai un cou, mais pas de tête, et il m’arrive de porter un message en mer.|On me bouche avec l’écorce d’un arbre.|Je peux être en verre ou en plastique.
+2|pain|J’ai une croûte, et pourtant je ne me suis jamais fait mal.|Ma mie n’est pas mon amie.|Je peux être complet, rassis ou perdu.
+1|fromage|J’ai une croûte, parfois des trous, et un corbeau m’a laissé tomber.|Je commence par du lait.|La France en compte plusieurs centaines.
+2|lait|Je monte sans échelle dès qu’on m’oublie sur le feu.|Je suis la première chose que tu as bue.|Perrette m’a renversé en sautant de joie.
+2|confiture|Je garde l’été en pot jusqu’au milieu de l’hiver.|Il me faut des fruits, du sucre et de la patience.|Ma tartine tombe toujours du mauvais côté.
+1|crêpe|Je saute en l’air et je retombe sur le dos.|Je suis ronde, fine et bretonne.|La Chandeleur est mon jour de gloire.
+2|gâteau|Plus il y a d’invités, plus mes parts sont petites.|On me plante des bougies dans le dos.|Un jour, quelqu’un a posé une cerise sur moi.
+1|noix|Je ressemble à un petit cerveau enfermé dans une boîte.|La corneille et l’écureuil savent m’ouvrir.|Celle de coco est ma grande cousine.
+1|châtaigne|Je dors dans une boule de piquants, et je finis dans un cornet de papier.|Je tombe en octobre.|On me fait griller dans une poêle à trous.
+2|gland|Je suis tout petit, mais j’ai un chêne entier dans le ventre.|Je porte un petit béret.|Le geai m’enterre, puis il m’oublie.
+1|pomme|Je suis tombée près de Newton, et Blanche-Neige aurait dû se méfier de moi.|Je deviens tarte, jus ou compote.|On en croque une par jour pour éviter le médecin.
+1|orange|Je suis un fruit et une couleur, et je porte la mienne sur la peau.|Je suis pleine de quartiers sans être une ville.|On me presse le matin.
+2|fraise|Au jardin, on me cueille avec plaisir. Chez le dentiste, on m’entend avec horreur.|Je suis rouge et je porte mes grains dehors.|Avec de la crème, je suis parfaite.
+1|pastèque|Je suis verte dehors, rouge dedans, et pleine de pépins.|Une seule suffit pour toute la famille.|Je suis presque entièrement faite d’eau.
+2|carotte|J’ai la tête sous la terre et les cheveux au vent.|Le bonhomme de neige m’emprunte pour son nez.|On me promet au bout d’un bâton.
+2|radis|Je suis rose, je pique un peu, et quand tu n’en as plus un seul, tu n’as plus un sou.|On me croque avec du beurre et du sel.|Je pousse en trois semaines.
+2|haricot|Jack a grimpé jusqu’au ciel grâce à moi.|Je peux être vert, blanc ou rouge.|Ma fin, c’est la fin de tout.
+2|poireau|Quand tu attends longtemps debout, on dit que tu me fais.|Je suis blanc d’un côté et vert de l’autre.|Je donne du goût à la soupe.
+2|ortie|Je ne mords pas, je pique, et les chenilles du paon-du-jour m’adorent.|Il vaut mieux me cueillir avec des gants.|On fait une très bonne soupe avec moi.
+1|rose|J’ai des épines, et pourtant tout le monde veut m’offrir.|Je suis une fleur et une couleur.|Le Petit Prince m’a mise sous un globe.
+2|pissenlit|Je suis jaune quand je suis jeune, blanc quand je suis vieux, et un souffle m’emporte.|On mange mes feuilles en salade.|Mon nom parle de faire pipi.
+2|coquelicot|Je suis rouge et froissé comme du papier, et je me fane dès qu’on me cueille.|Je pousse au bord des blés.|Monet m’a peint au milieu d’un champ, avec une ombrelle.
+2|tournesol|Van Gogh m’a mis dans un vase, et un professeur un peu sourd porte mon nom.|Les mésanges adorent mes graines.|Jeune, je suis la lumière toute la journée.
+1|marguerite|On m’arrache les pétales un à un pour savoir si l’on est aimé.|J’ai un cœur jaune.|Un peu, beaucoup, passionnément…
+2|graine|Je suis minuscule, et pourtant je connais déjà tout de l’arbre.|Il me faut de la terre, de l’eau et du temps.|Le chardonneret me cherche dans les chardons.
+2|buisson|Je suis trop petit pour être un arbre, et l’école porte mon nom quand on n’y va pas.|Le merle y cache son nid.|Je suis plein de branches, et parfois d’épines.
+2|forêt|Un seul arbre suffit à me cacher.|Le Petit Poucet s’est perdu chez moi.|Je suis pleine de troncs, de mousse et de bruits.
+2|écureuil|Ma queue me sert de balancier, de parasol et de couverture.|Je grimpe mieux que je ne marche.|Je cache des noisettes et j’en oublie.
+1|taupe|Je creuse sans pelle, et le jardinier trouve que je travaille trop.|Je porte un manteau de velours noir.|On dit que je suis myope, et c’est à peine exagéré.
+2|lapin|On me sort d’un chapeau, et on me pose quand on ne vient pas.|J’ai de grandes oreilles et une petite queue blanche.|Alice m’a suivi dans mon terrier.
+2|lièvre|J’étais bien plus rapide, et j’ai perdu quand même.|Je ne suis pas un lapin, même si je lui ressemble.|Rien ne sert de courir…
+1|tortue|Partie à point, j’ai gagné la course la plus célèbre des fables.|Je porte ma carapace partout.|Je peux vivre plus de cent ans.
+2|cheval|J’ai quatre fers, et je ne sais pas repasser.|Je marche, je trotte, je galope.|Sur les vieux manèges, je suis en bois.
+1|mouton|On me compte pour s’endormir.|Je donne mon manteau chaque printemps.|Le Petit Prince voulait qu’on me dessine.
+1|vache|J’ai quatre poches dans l’estomac, et j’adore regarder passer les trains.|Mon petit est un veau.|Le lait, c’est moi.
+2|poule|Suis-je arrivée avant l’œuf ? On en discute encore.|J’ai la chair de moi-même quand j’ai froid.|Je me couche très tôt.
+1|coq|Je réveille tout le village, sauf quand je suis en métal, en haut du clocher.|Je me prends pour le patron de la basse-cour.|Je suis aussi sur les maillots de l’équipe de France.
+2|canard|Je suis un oiseau, un journal, un sucre trempé et une fausse note.|Je me dandine en marchant.|Mon froid à moi est très piquant.
+2|cygne|Quand j’étais petit, tout le monde me trouvait laid.|Tchaïkovski m’a donné un lac.|Mon cou dessine un deux sur l’eau.
+2|oie|J’ai sauvé Rome, j’ai prêté mes plumes aux écrivains, et on me suit de case en case.|Je cacarde.|Mon mari s’appelle le jars.
+1|pigeon|Je retrouve toujours ma maison, même avec un message à la patte.|Je hoche la tête en marchant.|Les places des villes sont à moi.
+1|perroquet|Je répète tout ce qu’on dit, sans toujours comprendre.|Je suis souvent sur l’épaule des pirates.|J’ai un bec crochu et des plumes vives.
+2|hirondelle|On m’attend au printemps, mais je ne suffis pas à le faire toute seule.|Mon nid est maçonné de boue.|Je passe l’hiver en Afrique.
+2|pie|Je suis en noir et blanc, et on m’accuse de voler les bijoux.|Rossini a écrit un opéra sur moi.|Je suis très bavarde.
+1|moineau|Les miettes des terrasses sont à moi.|Je me déplace par petits sauts.|En argot, on m’appelle piaf.
+2|rossignol|Je chante en pleine nuit, et j’aide aussi les cambrioleurs à ouvrir les serrures.|Je suis brun, discret, et ma voix est célèbre.|Un empereur de Chine m’écoutait, chez Andersen.
+1|manchot|Je suis en habit de soirée toute l’année, et je n’ai jamais volé.|Je préfère nager.|On me confond toujours avec le pingouin.
+2|flamant|Je dors sur une patte, et je prends la couleur de mon déjeuner.|La Camargue est l’un de mes endroits préférés.|Mon nom finit par un t, pas par un d.
+2|aigle|Mon œil est célèbre, et mon nid s’appelle une aire.|Je tiens la foudre pour Zeus.|Je plane très haut, royal, au-dessus des montagnes.
+2|chouette|Quand quelque chose est bien, on dit mon nom.|Je tourne la tête presque tout autour.|Je n’ai pas d’aigrettes, contrairement au hibou.
+1|libellule|Je suis un petit hélicoptère au-dessus de l’étang.|J’ai quatre ailes transparentes.|Je patrouille au-dessus des nénuphars.
+2|coccinelle|On me donne un âge en comptant mes points, et on se trompe.|Je mange les pucerons des rosiers.|Une petite voiture ronde porte mon nom.
+2|fourmi|Une chanteuse m’a demandé à manger. Je lui ai conseillé de danser.|Je porte bien plus lourd que moi.|Quand je suis dans tes jambes, il faut bouger.
+1|cigale|J’ai chanté tout l’été, et je n’ai rien mis de côté.|On m’entend dans les pins, en Provence.|Ma voisine n’est pas prêteuse.
+2|moustique|La nuit, je chante à ton oreille, et tu m’applaudis pour me faire taire.|Seules les femelles piquent.|J’adore les eaux dormantes.
+2|mouche|Quand on me prend, on se vexe. Quand on me fait, on vise bien.|Je marche au plafond.|J’ai deux ailes et des yeux énormes.
+2|puce|Je saute très haut, et mon nom sert aussi au cœur des téléphones.|Le chat ne m’aime pas du tout.|Mets-moi à l’oreille de quelqu’un : il se méfiera.
+2|ver|Dans une pomme, il vaut mieux me trouver entier qu’à moitié.|Le merle me tire de la pelouse.|On me tire aussi du nez de ceux qui gardent un secret.
+1|poisson|Je n’ai jamais soif, et le 1er avril, on me colle dans ton dos.|Je dors les yeux ouverts.|J’ai des écailles et des nageoires.
+2|baleine|Je suis géante dans l’océan, et toute fine dans les parapluies.|Je chante sous l’eau.|Au cinéma, Pinocchio s’est retrouvé dans mon ventre.
+2|crabe|Je marche de travers, et cela me paraît tout à fait normal.|J’ai deux pinces.|Je me cache sous les rochers.
+1|pieuvre|J’ai huit bras, et pas une seule manche.|Je me cache derrière un nuage d’encre.|J’ai trois cœurs.
+2|méduse|J’ai l’air d’un parapluie, mais il ne faut pas me prendre par le manche.|Je suis faite presque uniquement d’eau.|Celle du mythe avait des serpents sur la tête.
+2|crocodile|Personne ne croit à mes larmes.|Une chanson raconte mon départ, sur les bords du Nil.|On me coud sur des chemises de tennis.
+1|dragon|Je crache du feu, je garde des trésors, et personne n’a jamais trouvé mes os.|Le Nouvel An chinois me fait danser.|Les chevaliers me cherchent toujours des ennuis.
+1|fantôme|Je traverse les murs sans me cogner.|On me dessine avec un drap.|Je hante les vieux châteaux.
+2|photo|J’arrête le temps sans arrêter les horloges.|Souris !|On me regarde des années plus tard.
+2|musique|On me lit sur cinq lignes, et on m’écoute les yeux fermés.|J’adoucis les mœurs.|On me fête le 21 juin.
+2|piano|J’ai une queue, des marteaux et des touches noires et blanches.|Le mot veut aussi dire « doucement ».|Chopin ne me quittait pas.
+1|tambour|On me bat, et c’est pour la musique.|Ma peau est bien tendue.|Je marche en tête des fanfares.
+1|crayon|Plus j’écris, plus je raccourcis.|J’ai une mine, mais je ne suis pas malade.|La gomme efface mes erreurs.
+2|gomme|Je mange les fautes des autres, et j’y laisse ma peau.|Je vis dans la trousse.|Le crayon me donne du travail.
+2|dictionnaire|Chez moi, dimanche vient en premier et vendredi en dernier.|Je connais presque tous les mots.|Je vais de A à Z.
+2|devinette|C’est moi que tu es en train de lire.|Je pose une question en faisant semblant de rien.|Le sphinx en posait une aux voyageurs.
+2|promesse|On me donne, et pourtant il faut encore me tenir.|Je ne suis faite que de mots.|On me fait parfois la main sur le cœur.
+2|rire|Je suis contagieux, et personne n’a envie de guérir.|Le chatouilleux me connaît bien.|On croit m’entendre quand le pic vert crie.
+2|bâillement|Je suis si contagieux qu’il suffit parfois de lire mon nom.|On me cache derrière la main.|Je sors quand tu as sommeil.
+2|ongle|On me coupe sans me faire mal, et je reviens toujours.|Tu en as vingt.|Certains me peignent de toutes les couleurs.
+1|dent|On me perd enfant, et une petite souris m’achète.|J’ai une couronne sans être reine.|La sagesse en a quatre.
+2|langue|Je suis toujours mouillée, et quand on ne trouve pas, on me donne au chat.|J’ai des papilles.|Le français en est une.
+2|oreille|Ma sœur habite de l’autre côté de la tête, et nous ne nous sommes jamais vues.|Les murs en auraient aussi.|Je cache le plus petit os du corps.
+2|nez|Je suis au milieu de la figure, et il m’arrive de couler.|Pinocchio a du mal à cacher le sien.|Cyrano en parlait très bien.
+1|anniversaire|Je viens une fois par an, et je n’oublie jamais de t’ajouter une bougie.|On chante la même chanson à tout le monde.|Je fête le jour de ta naissance.
+2|cadeau|On m’emballe avec soin, pour que quelqu’un me déballe à toute vitesse.|J’ai souvent un nœud sur le dos.|Je t’attends au pied du sapin.
+2|fleuve|Je suis une rivière qui a réussi à voir la mer.|La Loire en est un.|J’ai une source et une embouchure.
+2|source|Je suis le tout premier pas de la rivière.|Mon eau est fraîche et claire.|Manon avait la sienne, chez Pagnol.
+2|cascade|Je suis une rivière qui a pris l’escalier.|Je fais beaucoup de bruit et des arcs-en-ciel.|Au cinéma, les casse-cou en font beaucoup.
+2|iceberg|Je ne montre qu’un petit bout de moi. Le reste est sous l’eau.|Le Titanic ne m’a pas vu à temps.|Je suis une montagne de glace.
+2|givre|Je dessine des fougères sur les vitres, sans crayon.|Je viens les nuits très froides.|Un petit rayon de soleil, et je m’en vais.
+2|automne|Je mets le feu aux arbres sans les brûler.|Je suis la saison des champignons.|Verlaine entendait mes longs sanglots.
+2|reflet|Penche-toi sur l’étang : je me pencherai aussi.|Narcisse est tombé amoureux de moi.|Le miroir en est plein.
+2|horizon|Tu peux marcher vers moi toute ta vie : je resterai toujours aussi loin.|Le soleil passe derrière moi chaque soir.|Je sépare le ciel et la mer.
+2|labyrinthe|Il est très facile d’entrer chez moi. Pour sortir, demande le fil d’Ariane.|J’ai logé le Minotaure.|On en taille dans les haies et dans les champs de maïs.
+1|trésor|On me cherche avec une carte, et je dors souvent sous une croix.|Les pirates m’enterrent.|Dans la fable, je suis caché dans le champ du laboureur.
+2|aimant|J’attire les clous, et dans mon nom il y a de l’amour.|J’ai un nord et un sud.|Je tiens tes dessins sur le réfrigérateur.
+2|toupie|Je ne tiens debout que si je tourne.|On me lance avec une ficelle ou du bout des doigts.|Quand je me fatigue, je me couche.
+2|puzzle|On m’a coupé en morceaux exprès, pour le plaisir de me réparer.|On commence souvent par les bords.|Il manque toujours une pièce, sous le canapé.
+2|échecs|On trouve chez nous des rois, des fous, des tours, et tout cela tient sur une table.|Une moitié de nous est noire, l’autre est blanche.|La dame y est la plus forte.
+2|fil|Je passe par le chas, et aucune souris n’a peur de moi.|Quand je suis électrique, les hirondelles se posent sur moi.|Je vis enroulé sur une bobine.
+2|pelote|Le chat joue avec moi, et la chouette en rejette une après son repas.|Je suis souvent de laine.|Au Pays basque, on me lance contre un mur.
+2|tente|Je suis une maison qui tient dans un sac.|J’ai des piquets et pas de fondations.|On dort chez moi l’été, au camping.
+1|hamac|Je suis un lit accroché entre deux arbres.|Il n’est pas toujours facile de monter dans moi.|Je me balance doucement à l’heure de la sieste.
+1|fusée|Je pars toujours après avoir compté à l’envers.|Je n’ai pas peur des étoiles.|Tintin est allé sur la Lune avec moi.
+2|comète|J’ai une chevelure et une très longue queue, et je ne passe pas souvent.|La plus célèbre s’appelle Halley.|Je tourne autour du Soleil, de très loin.
+1|loupe|Avec moi, une fourmi devient un monstre.|Je suis ronde, avec un manche.|Les détectives et les timbres m’aiment beaucoup.
+2|virgule|Je suis toute petite, et je donne le temps de respirer.|J’ai une queue et je vis dans les phrases.|Le point s’arrête, moi je continue.
+2|adresse|On m’écrit sur l’enveloppe, et le jongleur en a beaucoup.|J’ai un numéro et une rue.|Je suis aussi l’habileté.
+2|ticket|On me composte sans me mettre au jardin.|Je suis un petit bout de papier.|J’ai longtemps ouvert les portillons du métro.
+1|berceuse|On me chante pour que tu cesses d’écouter.|Je suis très douce, et je parle souvent de la lune.|« Fais dodo, Colas mon p’tit frère… »
+2|bibliothèque|Chez moi, des milliers de personnages dorment debout.|Le silence y est demandé.|On emprunte chez moi, et il faut rendre.
+2|carillon|Je compte les heures à voix haute.|J’habite souvent un clocher.|Mes cloches chantent ensemble.
+2|cocon|Je suis une chambre qu’on file soi-même et qu’on quitte avec des ailes.|Celui du bombyx donne la soie.|On dit qu’on est bien au chaud dans le sien.
+2|bourgeon|Je suis une feuille qui n’a pas encore ouvert les yeux.|J’arrive avant les hirondelles.|Au bout des branches, je gonfle à la fin de l’hiver.
+2|tige|Je tiens la fleur par le pied.|Je suis souvent verte et droite.|La sève monte à travers moi.
+2|loup|Je suis le grand méchant des contes, et pourtant je fuis tout le monde.|Je vis en meute.|Quand on parle de moi, on en voit la queue.
+2|ours|Je dors tout l’hiver, je raffole du miel, et les enfants dorment avec moi.|Il ne faut pas vendre ma peau trop tôt.|Boucle d’or a mangé ma soupe.
+1|éléphant|Je n’oublie rien, et je bois avec mon nez.|Je barris.|Je trompe énormément, dit la chanson.
+2|souvenir|Je suis dans ta tête, et tu peux aussi me rapporter de vacances.|Chez Proust, une madeleine a suffi à me réveiller.|Je vis dans le passé.
+1|clou|On me tape sur la tête pour que je rentre.|Je tiens les tableaux au mur.|Le marteau est mon meilleur ennemi.
+1|marteau|J’ai la tête dure et un long manche, et je passe ma vie à cogner.|Les clous me craignent.|J’habite dans la boîte à outils.
+1|ascenseur|Je monte et je descends toute la journée, sans jamais faire un pas.|On me partage en regardant ses chaussures.|Mes boutons portent des numéros.
+1|rideau|Je m’ouvre le matin et je me ferme le soir, sans poignée ni serrure.|Au théâtre, je me lève.|Je vis devant la fenêtre.
+1|couverture|Je te tiens chaud la nuit, et j’habille aussi les livres.|On me tire souvent chacun de son côté.|Je vis sur le lit.
+1|tapis|On me marche dessus toute la journée, et je ne dis rien.|Dans les contes, il m’arrive de voler.|On me secoue par la fenêtre.
+1|casserole|J’ai une queue, mais je ne suis pas un animal. Et je vais au feu sans peur.|Le lait chauffe dans mon ventre.|Je vis dans la cuisine.
+2|théière|J’ai un bec, mais je ne chante pas. J’ai une anse, mais aucun bateau n’y dort.|Des feuilles infusent dans mon ventre.|On me sort à l’heure du goûter, surtout en Angleterre.
+2|passoire|Je suis pleine de trous, et c’est pour cela que l’on m’aime.|Je retiens les pâtes et je laisse filer l’eau.|Une mémoire comme moi oublie tout.
+1|squelette|Tu ne m’as jamais vu, et pourtant c’est moi qui te tiens debout.|Sans moi, tu serais tout mou.|Je compte environ deux cents morceaux.
+1|coeur|Je frappe toute la journée, et je n’ouvre aucune porte.|Je m’emballe quand tu cours.|L’artichaut en a un aussi.
+1|pied|J’ai une plante, mais aucun jardin.|Je passe mes journées dans une chaussure.|J’ai cinq doigts que l’on appelle orteils.
+1|main|On me serre pour dire bonjour, et l’on m’agite pour dire au revoir.|J’ai cinq doigts.|Je tiens le crayon.
+2|oeil|Je vois tout, sauf moi.|Je me ferme pour dormir.|Je suis bleu, vert, gris ou marron.
+1|larme|Je suis salée, et pourtant je ne viens pas de la mer.|Je coule quand on a de la peine, ou quand on rit trop.|L’oignon sait me faire venir.
+1|voix|Tu peux m’entendre, mais jamais me voir. Un simple rhume me casse.|Au téléphone, on te reconnaît grâce à moi.|Je sers à chanter.
+1|dos|Je te suis partout, et tu ne m’as jamais vu en face.|On me tourne quand on est fâché.|Le sac d’école s’accroche à moi.
+1|ventre|Je gargouille quand je suis vide.|On a parfois des papillons dans moi.|J’ai un nombril.
+2|empreinte|Plus tu marches, plus tu en laisses derrière toi.|La neige me garde bien.|Les détectives me cherchent partout.
+1|alphabet|J’ai vingt-six enfants, toujours rangés dans le même ordre.|Avec eux, on écrit tous les livres.|Je commence par A.
+1|zéro|Tout seul, je ne vaux rien. Derrière un autre, je le multiplie par dix.|Je suis tout rond.|Personne n’aime me voir sur sa copie.
+2|question|On me pose, mais jamais sur une table.|J’attends toujours une réponse.|Je finis par un crochet et un point.
+2|hier|J’ai été demain, puis aujourd’hui. Je ne reviendrai plus.|Le journal raconte ce qui s’est passé chez moi.|Je ne suis pas loin : une nuit en arrière.
+1|saisons|Nous sommes quatre sœurs, et nous ne nous croisons jamais longtemps.|L’une de nous est blanche, une autre est rousse.|Vivaldi nous a mises en musique.
+1|printemps|Je réveille les bourgeons et je ramène les hirondelles.|J’arrive au mois de mars.|Une hirondelle ne suffit pas à me faire.
+2|été|Je suis une saison, et aussi le verbe être quand il est passé.|Mes soirées sont longues.|Les cigales m’adorent.
+1|hiver|J’habille les gens et je déshabille les arbres.|Je fais fumer les cheminées.|J’arrive en décembre.
+1|traîneau|Je glisse sans roues, et ce sont des chiens ou des rennes qui me tirent.|Je ne sers à rien sans neige.|Le Père Noël me gare sur les toits.
+1|flocon|J’ai six branches et je fonds dans la main.|On ne trouve pas mon jumeau, dit-on.|Je tombe sans faire de bruit.
+1|bûche|En hiver, je finis au feu ou au dessert.|Je crépite.|À Noël, on me coupe en tranches.
+2|galette|Je cache un tout petit trésor. Celui qui le trouve porte une couronne.|On me partage en janvier.|Attention aux dents !
+2|coquille|L’escargot me porte sur le dos, le poussin me casse pour sortir.|Je suis dure et fragile à la fois.|Dans un texte, je suis une petite faute.
+2|perle|Un grain de sable me fait naître, une huître m’habille.|On m’enfile sur un collier.|Je vaux cher quand je suis fine.
+2|banc|Les poissons nagent en moi, les promeneurs s’assoient sur moi.|On me trouve dans les parcs.|J’ai souvent un dossier.
+1|domino|Quand le premier de nous tombe, tous les autres suivent.|J’ai des points, douze au maximum.|Je suis noir et blanc.
+1|balançoire|Je vais et je viens, sans jamais avancer.|Je pends à une grosse branche.|On me pousse pour aller plus haut.
+1|toboggan|On me monte par l’échelle et on me descend assis.|Je vis dans les jardins d’enfants.|En été, on me trouve aussi à la piscine.
+1|trottinette|J’ai deux roues, mais pas de selle.|On me pousse d’un pied.|Je rentre pliée sous le bras.
+1|fauteuil|J’ai deux bras et quatre pieds, mais je ne sais ni saluer ni marcher.|On s’enfonce en moi avec un livre.|Je vis au salon.
+1|armoire|Je suis pleine d’habits, et je n’en porte aucun.|Mes portes grincent un peu.|Celle de grand-mère sent la lavande.
+1|tiroir|On me tire, mais je ne vais jamais bien loin.|Je vis dans la commode.|Les chaussettes dorment chez moi.
+1|téléphone|Je n’ai pas d’oreilles, et pourtant on me parle toute la journée.|Je sonne ou je vibre.|Je tiens dans une poche.
+1|journal|Je nais chaque matin, et le soir je suis déjà vieux.|On me lit au petit déjeuner.|Je raconte ce qui se passe dans le monde.
+1|stylo|Je cours sur la feuille, et mon sang est souvent bleu.|J’ai un capuchon, mais pas de manteau.|Je vis dans la trousse.
+2|règle|Je suis bien droite et je sais compter jusqu’à trente.|Il y en a une dans la trousse, et une dans chaque jeu.|On me respecte, ou on triche.
+1|tableau|Je suis noir à l’école et de toutes les couleurs au musée.|On m’accroche au mur.|La craie me connaît bien.
+2|cloche|Je n’ai pas de bouche, et pourtant toute la ville m’entend.|J’habite tout en haut de l’église.|Au jardin, je protège les salades.
+1|guitare|J’ai un manche et une rosace, et je chante quand on me gratte.|J’ai six cordes.|J’aime les feux de camp.
+2|accordéon|Je respire sans poumons et je me plie sans me casser.|J’ai des touches et des boutons.|Je fais danser les bals.
+2|cendre|Je suis ce qui reste quand le feu s’en va.|Je suis grise et légère.|Une héroïne de conte me doit son nom.
+2|bois|Je suis une forêt, une bûche, et la coiffure du cerf.|On me touche pour avoir de la chance.|Je brûle bien quand je suis sec.
+1|écorce|Je suis le manteau de l’arbre, hiver comme été.|Le bouleau me porte blanche.|L’orange en a une aussi.
+2|fougère|Je déroule mes crosses au printemps, et je n’ai jamais fait de fleur.|J’aime l’ombre des bois.|Je vivais déjà avant les dinosaures.
+1|lierre|Je grimpe aux murs sans échelle, et je reste vert tout l’hiver.|Les merles mangent mes baies noires.|Je m’accroche.
+1|houx|Mes feuilles piquent, mes boules sont rouges, et l’on m’invite à Noël.|Je reste vert en hiver.|Le rouge-gorge pose souvent avec moi sur les cartes.
+2|gui|Je pousse dans les arbres sans jamais toucher terre.|On s’embrasse sous moi au Nouvel An.|Je forme de grosses boules vertes.
+1|muguet|J’ai des clochettes, mais je ne sonne jamais.|On m’offre le premier mai.|Je sens bon, mais il ne faut pas me manger.
+1|jonquille|Je porte une trompette, mais je n’ai jamais joué une note.|Je suis toute jaune.|J’annonce le printemps.
+1|lavande|Je suis bleue dans les champs, et je parfume les armoires.|Les abeilles m’adorent.|Je pousse en Provence.
+1|nénuphar|Je suis le radeau des grenouilles.|J’ai les pieds dans l’eau et la fleur au soleil.|Claude Monet m’a peint pendant des années.
+2|roseau|Je plie, et ne romps pas.|Je pousse au bord de l’eau.|Un chêne s’est moqué de moi, dans une fable.
+1|maïs|J’ai des cheveux et un épi. Quand j’ai trop chaud, je saute.|Mes grains sont jaunes.|On me mange au cinéma.
+1|raisin|On me cueille en grappes, et l’on m’écrase pour me boire.|Les grives m’aiment autant que toi.|Les vendanges sont ma fête.
+1|citron|On me presse, et pourtant je ne suis jamais en retard.|Je fais faire la grimace.|Je suis tout jaune.
+1|banane|On m’enlève mon manteau jaune avant de me croquer.|Ma peau fait glisser les gens dans les films.|Les singes m’adorent, dit-on.
+1|poire|On me coupe en deux pour faire la paix.|Je suis la voisine de la pomme.|Belle-Hélène est mon dessert.
+1|melon|Je suis un fruit, et aussi un chapeau.|Je suis rond et orange à l’intérieur.|On me tapote pour savoir si je suis mûr.
+1|sucre|Je disparais dans le café, mais tout le monde sait que j’y suis passé.|Je suis souvent en morceaux.|Les fourmis me trouvent toujours.
+1|beurre|Je suis du lait que l’on a beaucoup secoué.|Je fonds pour toi dans la poêle.|Le matin, on m’étale.
+1|sable|On bâtit des châteaux avec moi, mais personne n’y habite.|Je suis fait de millions de grains.|Je me glisse dans tes chaussures.
+1|mouette|On dit que je ris, au-dessus du port.|Je suis plus petite que le goéland.|Je suis blanche et grise.
+2|héron|Je pêche debout dans l’eau, sans canne et sans un mot.|On me prend souvent pour un piquet.|La Fontaine m’a fait un long bec emmanché d’un long cou.
+2|corneille|Je suis un oiseau noir, et aussi l’auteur du Cid.|On baye en me regardant.|On me confond souvent avec le corbeau.
+2|pic|J’ai un marteau au bout du nez, et je creuse ma maison dans un arbre.|Je tambourine au printemps.|Je suis vert, noir ou épeiche.
+1|mésange|Je mange la tête en bas, accrochée à une boule de graisse.|Je suis petite et jaune, avec une calotte bleue ou noire.|Les nichoirs du jardin sont pour moi.
+1|rouge-gorge|J’ai toujours l’air d’avoir renversé du jus d’orange sur ma chemise.|Je chante même en hiver.|Je suis la personne qui bêche, pour les vers.
+2|pélican|J’ai toujours mon filet de pêche sous le bec.|Je suis grand et blanc.|Chez le poète Desnos, celui de Jonathan pond un œuf tout blanc.
+1|poussin|Je sors de ma première maison en la cassant.|Je suis jaune et tout doux.|Ma mère caquette.
+1|chat|J’ai des moustaches, et je retombe toujours sur mes pattes.|On m’attribue plusieurs vies.|Je ronronne.
+1|chien|Je garde la maison sans avoir la clé.|Je remue la queue quand tu rentres.|J’adore les os.
+1|cochon|J’ai la queue en tire-bouchon, et je sers de tirelire.|Je me roule dans la boue.|Mes oreilles sont roses.
+2|âne|On mettait mon bonnet aux mauvais élèves, et pourtant je suis malin.|J’ai de très longues oreilles.|On me dit têtu.
+1|lion|J’ai une crinière, mais personne ne me selle.|On m’appelle le roi des animaux.|Je dors vingt heures par jour.
+2|serpent|Je n’ai ni bras ni jambes, et je change de peau quand je grandis.|Je tire souvent la langue.|Je me faufile dans l’herbe.
+2|dauphin|Je vis dans la mer, mais je monte respirer. Autrefois, j’étais le futur roi.|Je saute hors de l’eau.|Je parle en sifflant.
+2|hippocampe|Je suis un cheval qui n’a jamais galopé.|Je nage debout.|Chez nous, c’est papa qui porte les petits.
+2|sardine|En boîte, on est très serrées. Au camping, je tiens la tente.|Je suis un petit poisson argenté.|On me mange à l’huile.

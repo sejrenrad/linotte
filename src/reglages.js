@@ -1,0 +1,25 @@
+import {h,maj} from './noyau/dom.js'; import {bouton,buvard,choix,interrupteur} from './noyau/ui.js'; import {reglages,regler,toutEffacer} from './noyau/memoire.js'; import {TABLEAUX} from './donnees/saisons.js'; import {OISEAUX} from './donnees/oiseaux.js'; import {CRIS} from './donnees/cris.js'; import {PLUMES} from './donnees/plumes.js';
+export function ouvrirReglages(){ buvard({nom:'Réglages',contenu:f=>[h('h2','Réglages'),
+  interrupteur('Petits sons','Bois pincé, papier, graines',reglages.sons,v=>regler('sons',v)),
+  interrupteur('Bruits du jardin','Un peu de vent, un oiseau de temps en temps',reglages.ambiance,v=>regler('ambiance',v)),
+  interrupteur('Vibrations','Très légères, sous le doigt',reglages.vibrations,v=>regler('vibrations',v)),
+  interrupteur('Sablier','Limite le temps de certains jeux de lettres et de nombres',reglages.sablier,v=>regler('sablier',v)),
+  interrupteur('Pause nature','Après 25 minutes, une invitation à lever le nez',reglages.pause,v=>regler('pause',v)),
+  h('p',{style:{fontWeight:600,margin:'14px 0 8px'}},'Couleurs'),choix('Couleurs',[{id:'jour',nom:'Papier'},{id:'nuit',nom:'Tableau noir'},{id:'auto',nom:'Comme le téléphone'}],reglages.theme,v=>regler('theme',v)),
+  h('div.suite',bouton('Fermer',()=>f(),'large'),bouton('Crédits et sources',()=>{f().then(credits)},'nu large'),bouton('Tout remettre à zéro',()=>{f().then(effacer)},'nu large'))]}) }
+function effacer(){ buvard({nom:'Remettre à zéro',contenu:f=>[h('h2','Tout remettre à zéro ?'),h('p','Les parties en cours, les niveaux atteints et les réglages seront effacés de ce téléphone.'),h('div.suite',bouton('Tout effacer',()=>{toutEffacer();location.reload()},'large'),bouton('Garder',()=>f(),'clair large'))]}) }
+export function credits(){ const p=(t,...x)=>[h('h3',{style:{fontSize:'18px',fontWeight:600,margin:'18px 0 4px'}},t),...x.map(y=>h('p',{style:{fontSize:'16px'}},y))];
+  const avecCris=Object.keys(CRIS).length, avecPlumes=Object.keys(PLUMES).length;
+  buvard({nom:'Crédits',contenu:f=>{const qui=(texte,titre,L)=>h('div.qui',bouton(texte,()=>{f().then(()=>liste(titre,L))},'clair large'));return [h('h2','Crédits et sources'),
+  p('Oiseaux','Planches de Magnus, Wilhelm et Ferdinand von Wright pour « Svenska fåglar », numérisées et partagées par rawpixel sur Wikimedia Commons, licence CC BY-SA 4.0. Elles ont été détourées et retouchées pour ce jeu ; ces versions sont partagées sous la même licence.','Rouge-gorge et mésange bleue : planches de John Gould, « The Birds of Great Britain », domaine public. Merle : George Graves, « British Ornithology », 1821, domaine public.'),
+  p('Tableaux',`${TABLEAUX.length} œuvres du domaine public, d’après des reproductions de Wikimedia Commons et de musées qui les partagent.`),qui('Qui a peint quoi','Tableaux',TABLEAUX.map(t=>[t.titre,{a:t.auteur,l:t.an,p:maj(t.ou)}])),
+  avecCris&&[p('Cris et chants',`${avecCris} enregistrements d’oiseaux, choisis sur Wikimedia Commons, raccourcis et mis au même niveau sonore. Les extraits sont partagés sous la même licence que l’original.`),qui('Qui a enregistré quoi','Cris et chants',OISEAUX.filter(o=>CRIS[o.id]).map(o=>[o.complet,CRIS[o.id]]))],
+  avecPlumes&&[p('Plumes','Photos de vraies plumes, prises par des naturalistes sur iNaturalist et Wikimedia Commons. Elles ont été détourées et redressées pour ce jeu, et quelques couleurs corrigées ; ces versions gardent la licence de l’original.'),qui('D’où viennent les plumes','Plumes',OISEAUX.flatMap(o=>(PLUMES[o.id]||[]).map(x=>[o.complet,x])))],
+  p('Mots','Lexique 3.83, Boris New et Christophe Pallier, lexique.org, CC BY-SA 4.0. Liste complémentaire : an-array-of-french-words, licence MIT.','Petit bac : Wiktionnaire (CC BY-SA 4.0), Wikidata (CC0), fichier des prénoms de l’Insee et communes de geo.api.gouv.fr (Licence Ouverte).'),
+  p('Caractères','Jost* (indestructible type*) et Playwrite FR Moderne (TypeTogether), SIL Open Font License 1.1.'),
+  p('Vie privée','Aucune publicité, aucun achat, aucune connexion. Tout ce que tu fais reste sur ce téléphone.'),
+  h('div.suite',bouton('Fermer',()=>f(),'large'))]}}) }
+// Un auteur par ligne, avec la licence et la page d'origine.
+function liste(titre,L){ buvard({nom:titre,contenu:f=>[h('h2',titre),h('ul.sources',L.map(([n,x])=>h('li',h('b',n),`${x.a}, ${x.l.replace(/ /g,'\u00a0')}`,h('small',x.p)))),h('div.suite',bouton('Retour aux crédits',()=>{f().then(credits)},'large'))]}) }
+export function bienvenue(){ let b=reglages.ambiance; buvard({nom:'Bienvenue',fermable:false,surFermer:()=>{},contenu:f=>[h('div',h('span.remarque.ecrit','Bienvenue dehors')),h('p','Vingt-huit cahiers de petits jeux : oiseaux, mémoire, lettres, nombres, logique, patience et curiosité. Seize peuvent se jouer contre un oiseau.'),h('p','Ici, pas de vies à racheter, pas de série à tenir, pas de sonnerie. Tu fermes un cahier quand tu veux, il garde ta page.'),
+  h('div',{style:{marginTop:'10px'}},interrupteur('Bruits du jardin','Un peu de vent, un oiseau de temps en temps',b,v=>regler('ambiance',v))),h('div.suite',bouton('Entrer',()=>{regler('bienvenue',true);f()},'large'))]}) }

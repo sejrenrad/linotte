@@ -1,0 +1,11 @@
+// Mah-jong solitaire : règles et tirage toujours soluble, sans interface.
+export function poser(plan){ const T=[]; plan.split('\n').forEach((l,y)=>[...l].forEach((c,x)=>{for(let z=0;z<(+c||0);z++)T.push({x,y,z})})); return T }
+// Une tuile est libre si rien ne la recouvre et si un de ses côtés (gauche ou droit) est dégagé.
+export function libre(T,la,i){ const t=T[i]; let g=false,d=false; for(let k=0;k<T.length;k++){if(!la[k]||k===i)continue;const u=T[k];if(u.y!==t.y)continue;if(u.x===t.x&&u.z>t.z)return false;if(u.z===t.z){if(u.x===t.x-1)g=true;if(u.x===t.x+1)d=true}} return !(g&&d) }
+export const libres=(T,la)=>T.map((_,i)=>i).filter(i=>la[i]&&libre(T,la,i));
+// On défait la disposition au hasard, paire par paire : l'ordre trouvé est une solution, il suffit d'y poser les visages.
+export function solution(T,la,rng,essais=200){ const n=la.filter(Boolean).length; for(let e=0;e<essais;e++){ const L=la.slice(), P=[]; while(P.length*2<n){ const F=libres(T,L); if(F.length<2)break; const w=rng.tirer(F,2), h=F.reduce((m,i)=>Math.max(m,T[i].z),0); if(rng()<.55){const hautes=F.filter(i=>T[i].z===h);w[0]=rng.un(hautes);const r=F.filter(i=>i!==w[0]);w[1]=rng.un(r)} L[w[0]]=L[w[1]]=false; P.push(w) } if(P.length*2===n)return P } return null }
+export function distribuer(T,la,visages,rng){ const P=solution(T,la,rng); if(!P)return null; const b=Array(T.length).fill(null), V=rng.melange(visages); P.forEach(([i,j],k)=>{b[i]=b[j]=V[k]}); return b }
+export function paires(T,la,b){ const F=libres(T,la),R=[]; for(let i=0;i<F.length;i++)for(let j=i+1;j<F.length;j++)if(b[F[i]]===b[F[j]])R.push([F[i],F[j]]); return R }
+// Cherche une paire qui laisse la partie gagnable (recherche bornée) ; à défaut, la première paire venue.
+export function conseil(T,la,b,budget=2500){ let reste=budget; const vu=new Set(); function va(L,n){ if(!n)return true; if(--reste<0)return false; const c=L.map(v=>v?1:0).join(''); if(vu.has(c))return false; vu.add(c); for(const [i,j] of paires(T,L,b)){const M=L.slice();M[i]=M[j]=false;if(va(M,n-2))return true} return false } const P=paires(T,la,b), n=la.filter(Boolean).length; for(const p of P){const M=la.slice();M[p[0]]=M[p[1]]=false;if(va(M,n-2))return p;if(reste<0)break} return P.length?P.sort((p,q)=>T[q[0]].z+T[q[1]].z-T[p[0]].z-T[p[1]].z)[0]:null }

@@ -1,0 +1,12 @@
+.cartes{display:grid;grid-template-columns:repeat(var(--c),1fr);grid-template-rows:repeat(var(--l),1fr);gap:9px;max-height:calc((min(100vw,600px) - 42px)/var(--c)*1.5*var(--l) + 60px);margin:auto 0;width:100%}
+.carte{position:relative;min-width:0;min-height:0;perspective:900px;border-radius:12px}
+.carte>span{position:absolute;inset:0;border-radius:12px;-webkit-backface-visibility:hidden;backface-visibility:hidden;transition:transform .38s cubic-bezier(.4,.1,.2,1);box-shadow:inset 0 0 0 3.5px #fff,0 5px 9px -3px rgba(30,20,60,.45),0 1px 2px rgba(30,20,60,.3)}
+.carte .dos{background-size:60px;background-position:50% 50%;display:flex;align-items:center;justify-content:center}.carte .dos i{width:58%;aspect-ratio:1;max-height:52%;border-radius:50%;background:#FBFAF6;color:#4B3391;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px #3A2A6B,0 0 0 4.5px #F2BFC0}.carte .dos .ico{width:62%;height:62%}
+.carte .face{background:var(--v);transform:rotateY(180deg);display:flex;align-items:center;justify-content:center;padding:8px}
+.carte .face img{width:100%;height:100%;object-fit:contain}.carte .nom{color:#2B2160;font:600 16.5px/1.2 Jost,sans-serif;text-align:center;overflow-wrap:anywhere;hyphens:auto}
+.carte.la .dos{transform:rotateY(-180deg)}.carte.la .face{transform:rotateY(0)}.carte:active .dos{filter:brightness(1.12)}
+/* Une paire gagnée garde ses couleurs, à plat dans un cadre */
+.carte.prise>span{transition:transform .38s cubic-bezier(.4,.1,.2,1),box-shadow .4s .3s}.carte.prise .face{box-shadow:inset 0 0 0 3.5px #2F9467}.carte.sienne-p .face{box-shadow:inset 0 0 0 3.5px var(--trait)}
+/* À qui la paire ? */
+.pris-p{position:absolute;right:-4px;bottom:-5px;width:32px;height:32px;border-radius:50%;box-shadow:0 0 0 2.5px var(--fond);animation:pris-p .35s var(--sortie)}.pris-p .tete{width:32px;height:32px}.pris-p.ok{background:#1F6B4A;color:#fff;display:flex;align-items:center;justify-content:center}.pris-p.ok .ico{width:21px;height:21px;stroke-width:3}@keyframes pris-p{from{transform:scale(0)}}
+.demo .carte{width:64px;height:84px}

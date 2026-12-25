@@ -1,0 +1,10 @@
+node_modules/
+.cache/
+.sortie/
+# clé de signature : à garder précieusement, jamais dans un dépôt
+android/cle/
+# fabriqués par build.sh
+/Buissonniere.apk
+/web/app.js
+/web/app.css
+__pycache__/
